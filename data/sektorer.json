@@ -4,7 +4,7 @@
  "borsen": {
   "antall": 288,
   "med_tall": 178,
-  "verdsatt": 11,
+  "verdsatt": 12,
   "markedsverdi_mrd": 5058.9,
   "andel_av_borsen": 1.0,
   "median": {
@@ -57,8 +57,8 @@
     "antall": 79
    },
    "kursendring_1aar": {
-    "verdi": 0.03122,
-    "antall": 270
+    "verdi": 0.04802,
+    "antall": 269
    }
   }
  },
@@ -106,7 +106,7 @@
    ],
    "antall": 57,
    "med_tall": 37,
-   "verdsatt": 4,
+   "verdsatt": 5,
    "markedsverdi_mrd": 1588.8,
    "andel_av_borsen": 0.314,
    "median": {
@@ -159,8 +159,8 @@
      "antall": 20
     },
     "kursendring_1aar": {
-     "verdi": 0.09612,
-     "antall": 54
+     "verdi": 0.1893,
+     "antall": 53
     }
    },
    "bransjer": [
@@ -170,7 +170,7 @@
      "navn_icb": "Oil, Gas and Coal",
      "antall": 49,
      "med_tall": 32,
-     "verdsatt": 3,
+     "verdsatt": 4,
      "markedsverdi_mrd": 1581.3,
      "andel_av_borsen": 0.3126,
      "median": {
@@ -223,8 +223,8 @@
        "antall": 18
       },
       "kursendring_1aar": {
-       "verdi": 0.1893,
-       "antall": 46
+       "verdi": 0.258,
+       "antall": 45
       }
      }
     },
@@ -287,13 +287,477 @@
        "antall": 2
       },
       "kursendring_1aar": {
-       "verdi": -0.1954,
+       "verdi": -0.1957,
        "antall": 8
       }
      }
     }
    ],
    "bransjetall": [
+    {
+     "tittel": "Produksjonen på norsk sokkel",
+     "tekst": "Netto produksjon fra alle felt per år, i millioner standard kubikkmeter oljeekvivalenter.",
+     "enhet": "mill. Sm³ o.e.",
+     "format": "tall",
+     "serier": [
+      {
+       "navn": "Olje, NGL og kondensat",
+       "punkter": [
+        [
+         1971,
+         0.4
+        ],
+        [
+         1972,
+         1.9
+        ],
+        [
+         1973,
+         1.9
+        ],
+        [
+         1974,
+         2.0
+        ],
+        [
+         1975,
+         11.0
+        ],
+        [
+         1976,
+         16.2
+        ],
+        [
+         1977,
+         16.6
+        ],
+        [
+         1978,
+         20.7
+        ],
+        [
+         1979,
+         23.6
+        ],
+        [
+         1980,
+         30.7
+        ],
+        [
+         1981,
+         29.7
+        ],
+        [
+         1982,
+         30.9
+        ],
+        [
+         1983,
+         38.4
+        ],
+        [
+         1984,
+         43.8
+        ],
+        [
+         1985,
+         47.8
+        ],
+        [
+         1986,
+         52.7
+        ],
+        [
+         1987,
+         61.1
+        ],
+        [
+         1988,
+         69.6
+        ],
+        [
+         1989,
+         90.9
+        ],
+        [
+         1990,
+         99.6
+        ],
+        [
+         1991,
+         113.5
+        ],
+        [
+         1992,
+         129.0
+        ],
+        [
+         1993,
+         137.8
+        ],
+        [
+         1994,
+         155.8
+        ],
+        [
+         1995,
+         167.9
+        ],
+        [
+         1996,
+         187.5
+        ],
+        [
+         1997,
+         189.4
+        ],
+        [
+         1998,
+         181.2
+        ],
+        [
+         1999,
+         181.2
+        ],
+        [
+         2000,
+         193.8
+        ],
+        [
+         2001,
+         197.5
+        ],
+        [
+         2002,
+         192.8
+        ],
+        [
+         2003,
+         188.7
+        ],
+        [
+         2004,
+         185.1
+        ],
+        [
+         2005,
+         171.9
+        ],
+        [
+         2006,
+         160.9
+        ],
+        [
+         2007,
+         148.0
+        ],
+        [
+         2008,
+         143.5
+        ],
+        [
+         2009,
+         136.4
+        ],
+        [
+         2010,
+         124.1
+        ],
+        [
+         2011,
+         118.4
+        ],
+        [
+         2012,
+         111.6
+        ],
+        [
+         2013,
+         106.6
+        ],
+        [
+         2014,
+         109.5
+        ],
+        [
+         2015,
+         112.9
+        ],
+        [
+         2016,
+         116.2
+        ],
+        [
+         2017,
+         114.4
+        ],
+        [
+         2018,
+         107.4
+        ],
+        [
+         2019,
+         100.9
+        ],
+        [
+         2020,
+         116.6
+        ],
+        [
+         2021,
+         117.7
+        ],
+        [
+         2022,
+         110.4
+        ],
+        [
+         2023,
+         117.3
+        ],
+        [
+         2024,
+         116.4
+        ],
+        [
+         2025,
+         118.7
+        ]
+       ]
+      },
+      {
+       "navn": "Gass",
+       "punkter": [
+        [
+         1971,
+         0.0
+        ],
+        [
+         1972,
+         0.0
+        ],
+        [
+         1973,
+         0.0
+        ],
+        [
+         1974,
+         0.0
+        ],
+        [
+         1975,
+         0.0
+        ],
+        [
+         1976,
+         0.0
+        ],
+        [
+         1977,
+         2.7
+        ],
+        [
+         1978,
+         14.2
+        ],
+        [
+         1979,
+         20.7
+        ],
+        [
+         1980,
+         25.1
+        ],
+        [
+         1981,
+         25.0
+        ],
+        [
+         1982,
+         24.0
+        ],
+        [
+         1983,
+         23.6
+        ],
+        [
+         1984,
+         26.0
+        ],
+        [
+         1985,
+         26.2
+        ],
+        [
+         1986,
+         26.1
+        ],
+        [
+         1987,
+         28.2
+        ],
+        [
+         1988,
+         28.3
+        ],
+        [
+         1989,
+         28.7
+        ],
+        [
+         1990,
+         25.5
+        ],
+        [
+         1991,
+         25.0
+        ],
+        [
+         1992,
+         25.8
+        ],
+        [
+         1993,
+         24.8
+        ],
+        [
+         1994,
+         26.8
+        ],
+        [
+         1995,
+         27.8
+        ],
+        [
+         1996,
+         37.4
+        ],
+        [
+         1997,
+         42.9
+        ],
+        [
+         1998,
+         44.2
+        ],
+        [
+         1999,
+         48.5
+        ],
+        [
+         2000,
+         49.8
+        ],
+        [
+         2001,
+         54.0
+        ],
+        [
+         2002,
+         65.6
+        ],
+        [
+         2003,
+         73.0
+        ],
+        [
+         2004,
+         79.3
+        ],
+        [
+         2005,
+         85.8
+        ],
+        [
+         2006,
+         88.7
+        ],
+        [
+         2007,
+         90.3
+        ],
+        [
+         2008,
+         100.1
+        ],
+        [
+         2009,
+         104.2
+        ],
+        [
+         2010,
+         107.0
+        ],
+        [
+         2011,
+         101.3
+        ],
+        [
+         2012,
+         114.7
+        ],
+        [
+         2013,
+         108.7
+        ],
+        [
+         2014,
+         108.3
+        ],
+        [
+         2015,
+         117.0
+        ],
+        [
+         2016,
+         116.8
+        ],
+        [
+         2017,
+         124.7
+        ],
+        [
+         2018,
+         122.2
+        ],
+        [
+         2019,
+         115.2
+        ],
+        [
+         2020,
+         112.3
+        ],
+        [
+         2021,
+         115.2
+        ],
+        [
+         2022,
+         124.2
+        ],
+        [
+         2023,
+         117.3
+        ],
+        [
+         2024,
+         126.2
+        ],
+        [
+         2025,
+         121.8
+        ]
+       ]
+      }
+     ],
+     "note": "Gassen er regnet om med 1 000 Sm³ gass = 1 Sm³ o.e. 2026 er ikke med før året er omme.",
+     "kilde": {
+      "navn": "Sokkeldirektoratet, FactPages (produksjon per felt og år)",
+      "url": "https://factpages.sodir.no/public?/Factpages/external/tableview/field_production_yearly&rs:Command=Render&rc:Toolbar=false&rc:Parameters=f&IpAddress=not_used&CultureCode=en&rs:Format=CSV&Top100=false",
+      "oppdatert": "2026-11-24"
+     }
+    },
     {
      "tittel": "Oljeprisen",
      "tekst": "Snittprisen på råolje per år, i dollar per fat. Fra 2026 er tallene SSBs anslag, ikke målt.",
@@ -471,6 +935,221 @@
      "kilde": {
       "navn": "SSB, tabell 12880",
       "url": "https://www.ssb.no/statbank/table/12880",
+      "oppdatert": "2026-11-25"
+     }
+    },
+    {
+     "tittel": "Gassprisen fra norsk sokkel",
+     "tekst": "Eksportverdien av naturgass delt på salgsgassen fra alle felt, i kroner per standard kubikkmeter. Prisen er regnet, ikke oppgitt, og er et snitt for året.",
+     "enhet": "kr per Sm³",
+     "format": "kr",
+     "serier": [
+      {
+       "navn": "Regnet pris",
+       "punkter": [
+        [
+         1977,
+         0.31
+        ],
+        [
+         1978,
+         0.34
+        ],
+        [
+         1979,
+         0.35
+        ],
+        [
+         1980,
+         0.51
+        ],
+        [
+         1981,
+         0.68
+        ],
+        [
+         1982,
+         0.9
+        ],
+        [
+         1983,
+         0.98
+        ],
+        [
+         1984,
+         1.03
+        ],
+        [
+         1985,
+         1.12
+        ],
+        [
+         1986,
+         0.94
+        ],
+        [
+         1987,
+         0.59
+        ],
+        [
+         1988,
+         0.52
+        ],
+        [
+         1989,
+         0.49
+        ],
+        [
+         1990,
+         0.55
+        ],
+        [
+         1991,
+         0.65
+        ],
+        [
+         1992,
+         0.56
+        ],
+        [
+         1993,
+         0.59
+        ],
+        [
+         1994,
+         0.53
+        ],
+        [
+         1995,
+         0.55
+        ],
+        [
+         1996,
+         0.56
+        ],
+        [
+         1997,
+         0.64
+        ],
+        [
+         1998,
+         0.62
+        ],
+        [
+         1999,
+         0.53
+        ],
+        [
+         2000,
+         0.96
+        ],
+        [
+         2001,
+         1.13
+        ],
+        [
+         2002,
+         0.91
+        ],
+        [
+         2003,
+         0.85
+        ],
+        [
+         2004,
+         0.93
+        ],
+        [
+         2005,
+         1.2
+        ],
+        [
+         2006,
+         1.66
+        ],
+        [
+         2007,
+         1.49
+        ],
+        [
+         2008,
+         2.13
+        ],
+        [
+         2009,
+         1.59
+        ],
+        [
+         2010,
+         1.49
+        ],
+        [
+         2011,
+         1.98
+        ],
+        [
+         2012,
+         2.2
+        ],
+        [
+         2013,
+         2.29
+        ],
+        [
+         2014,
+         2.06
+        ],
+        [
+         2015,
+         1.89
+        ],
+        [
+         2016,
+         1.38
+        ],
+        [
+         2017,
+         1.63
+        ],
+        [
+         2018,
+         2.17
+        ],
+        [
+         2019,
+         1.55
+        ],
+        [
+         2020,
+         1.05
+        ],
+        [
+         2021,
+         4.96
+        ],
+        [
+         2022,
+         11.34
+        ],
+        [
+         2023,
+         5.35
+        ],
+        [
+         2024,
+         4.4
+        ],
+        [
+         2025,
+         4.69
+        ]
+       ]
+      }
+     ],
+     "note": "Eksportverdien er fra SSB (tabell 08800), salgsgassen fra Sokkeldirektoratet.",
+     "kilde": {
+      "navn": "SSB, tabell 08800, og Sokkeldirektoratet",
+      "url": "https://www.ssb.no/statbank/table/08800",
       "oppdatert": "2026-11-25"
      }
     },
@@ -1107,7 +1786,7 @@
      "antall": 17
     },
     "kursendring_1aar": {
-     "verdi": 0.2999,
+     "verdi": 0.3568,
      "antall": 60
     }
    },
@@ -1171,7 +1850,7 @@
        "antall": 11
       },
       "kursendring_1aar": {
-       "verdi": 0.4403,
+       "verdi": 0.3917,
        "antall": 22
       }
      }
@@ -1235,7 +1914,7 @@
        "antall": 1
       },
       "kursendring_1aar": {
-       "verdi": 0.2054,
+       "verdi": 0.2586,
        "antall": 6
       }
      }
@@ -1299,7 +1978,7 @@
        "antall": 1
       },
       "kursendring_1aar": {
-       "verdi": 0.3544,
+       "verdi": 0.349,
        "antall": 10
       }
      }
@@ -1363,7 +2042,7 @@
        "antall": 2
       },
       "kursendring_1aar": {
-       "verdi": 0.3602,
+       "verdi": 0.4933,
        "antall": 8
       }
      }
@@ -1427,7 +2106,7 @@
        "antall": 2
       },
       "kursendring_1aar": {
-       "verdi": 0.05333,
+       "verdi": 0.3538,
        "antall": 11
       }
      }
@@ -1645,7 +2324,7 @@
      "antall": 15
     },
     "kursendring_1aar": {
-     "verdi": 0.05511,
+     "verdi": 0.06784,
      "antall": 45
     }
    },
@@ -1709,7 +2388,7 @@
        "antall": 10
       },
       "kursendring_1aar": {
-       "verdi": 0.05511,
+       "verdi": 0.06784,
        "antall": 31
       }
      }
@@ -1837,7 +2516,7 @@
        "antall": 3
       },
       "kursendring_1aar": {
-       "verdi": -0.07059,
+       "verdi": 0.032,
        "antall": 9
       }
      }
@@ -2486,7 +3165,7 @@
      "antall": 5
     },
     "kursendring_1aar": {
-     "verdi": -0.2817,
+     "verdi": -0.2794,
      "antall": 24
     }
    },
@@ -2550,7 +3229,7 @@
        "antall": 5
       },
       "kursendring_1aar": {
-       "verdi": -0.2781,
+       "verdi": -0.2303,
        "antall": 23
       }
      }
@@ -3356,7 +4035,7 @@
      "antall": 3
     },
     "kursendring_1aar": {
-     "verdi": 0.03091,
+     "verdi": -0.05792,
      "antall": 13
     }
    },
@@ -3420,7 +4099,7 @@
        "antall": 1
       },
       "kursendring_1aar": {
-       "verdi": -0.3491,
+       "verdi": -0.2827,
        "antall": 4
       }
      }
@@ -3484,7 +4163,7 @@
        "antall": 2
       },
       "kursendring_1aar": {
-       "verdi": 0.0481,
+       "verdi": 0.05505,
        "antall": 5
       }
      }
@@ -3548,7 +4227,7 @@
        "antall": 0
       },
       "kursendring_1aar": {
-       "verdi": 1.175,
+       "verdi": 1.006,
        "antall": 3
       }
      }
@@ -3707,7 +4386,7 @@
      "antall": 1
     },
     "kursendring_1aar": {
-     "verdi": -0.1977,
+     "verdi": -0.03503,
      "antall": 6
     }
    },
@@ -3835,7 +4514,7 @@
        "antall": 0
       },
       "kursendring_1aar": {
-       "verdi": -0.4195,
+       "verdi": -0.273,
        "antall": 4
       }
      }
@@ -3930,7 +4609,7 @@
      "antall": 4
     },
     "kursendring_1aar": {
-     "verdi": -0.1812,
+     "verdi": -0.1333,
      "antall": 20
     }
    },
@@ -3994,7 +4673,7 @@
        "antall": 4
       },
       "kursendring_1aar": {
-       "verdi": -0.1972,
+       "verdi": -0.1366,
        "antall": 17
       }
      }
@@ -4058,7 +4737,7 @@
        "antall": 0
       },
       "kursendring_1aar": {
-       "verdi": 0.317,
+       "verdi": 0.3692,
        "antall": 3
       }
      }
@@ -4153,7 +4832,7 @@
      "antall": 7
     },
     "kursendring_1aar": {
-     "verdi": -0.129,
+     "verdi": -0.05854,
      "antall": 14
     }
    },
@@ -4217,7 +4896,7 @@
        "antall": 2
       },
       "kursendring_1aar": {
-       "verdi": -0.0744,
+       "verdi": -0.02233,
        "antall": 3
       }
      }
@@ -4281,7 +4960,7 @@
        "antall": 2
       },
       "kursendring_1aar": {
-       "verdi": -0.2233,
+       "verdi": -0.1429,
        "antall": 3
       }
      }
@@ -4670,7 +5349,7 @@
      "antall": 2
     },
     "kursendring_1aar": {
-     "verdi": -0.02042,
+     "verdi": -0.006105,
      "antall": 4
     }
    },
@@ -4734,7 +5413,7 @@
        "antall": 2
       },
       "kursendring_1aar": {
-       "verdi": -0.02042,
+       "verdi": -0.006105,
        "antall": 4
       }
      }
@@ -4829,7 +5508,7 @@
      "antall": 1
     },
     "kursendring_1aar": {
-     "verdi": -0.02077,
+     "verdi": -0.06471,
      "antall": 9
     }
    },
@@ -4893,7 +5572,7 @@
        "antall": 1
       },
       "kursendring_1aar": {
-       "verdi": -0.02077,
+       "verdi": -0.06471,
        "antall": 5
       }
      }
@@ -5106,7 +5785,7 @@
      "antall": 4
     },
     "kursendring_1aar": {
-     "verdi": -0.05376,
+     "verdi": 0.1335,
      "antall": 19
     }
    },
@@ -5170,7 +5849,7 @@
        "antall": 3
       },
       "kursendring_1aar": {
-       "verdi": -0.07193,
+       "verdi": 0.05292,
        "antall": 14
       }
      }
@@ -5298,7 +5977,7 @@
        "antall": 0
       },
       "kursendring_1aar": {
-       "verdi": -0.05376,
+       "verdi": -0.05957,
        "antall": 3
       }
      }
