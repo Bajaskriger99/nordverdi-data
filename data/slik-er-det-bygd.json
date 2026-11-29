@@ -1,0 +1,180 @@
+{
+ "laget": "2026-11-28",
+ "tittel": "Slik er det bygd",
+ "ingress": "NordVerdi er fundamental analyse av de mest omsatte selskapene på Oslo Børs, og regnskapstall for resten av Oslo Børs, Euronext Expand og Euronext Growth. Tallene hentes fra selskapenes egne rapporter, hvert tall kan følges til siden det står på, og alt som er skjønn i en verdsettelse, er merket som skjønn.",
+ "status": "Nå: 288 selskaper, 178 med regnskapstall og 11 verdsatt. Kurser per 27.11.2026. Vi analyserer selskapene i OBX-indeksen og noen til; de andre har regnskapstall og multipler, uten verdi.",
+ "flyt": [
+  {
+   "steg": "Kildene",
+   "merke": "primærkilder",
+   "tekst": "Selskapenes egne årsrapporter, kvartalsrapporter og børsmeldinger, og offentlige kilder for kurser, renter og bransjetall. Aldri meglerestimater, konsensus eller nyhetsartikler."
+  },
+  {
+   "steg": "Tallene",
+   "merke": "agenter",
+   "tekst": "AI-agenter leser dokumentene og henter hvert tall med dokument og side. Regnskapet kontrolleres mot selskapets egne summer."
+  },
+  {
+   "steg": "Analysen",
+   "merke": "agent",
+   "tekst": "Skrevet av en agent, fra bunnen for hvert selskap, etter at kildene er lest: hva verdien består av, hva som driver den, og hva som kan gå galt. Fakta har kilde; vurderinger er merket som skjønn."
+  },
+  {
+   "steg": "Verdsettelsen",
+   "merke": "empiri",
+   "tekst": "En modell etter metoden for bransjen, med forutsetninger som bygger på empiri: avkastningskravet fra bransjens beta og markedsrentene, prisene fra terminkurver og forskning, og historikken over en hel syklus. Scenarioer og følsomhet viser hvor mye verdien flytter seg."
+  },
+  {
+   "steg": "Det du får",
+   "tekst": "Oversikten, en side per selskap, rapporten «Analyse og verdsettelse» som PDF og Excel-modellen med utregningene."
+  }
+ ],
+ "kontroll": [
+  {
+   "navn": "Kontrollest",
+   "steg": [
+    2,
+    3
+   ],
+   "tekst": "En egen agent sjekker tallene og påstandene mot kildene, uavhengig av den som skrev dem. Avvikene rettes før noe går videre."
+  },
+  {
+   "navn": "Motlest",
+   "steg": [
+    4
+   ],
+   "tekst": "En annen agent leser verdsettelsen som en kritisk toppanalytiker i bransjen og leter etter feil i utregningene og i skjønnet."
+  },
+  {
+   "navn": "Regnet to ganger",
+   "steg": [
+    4
+   ],
+   "tekst": "Utregningene har håndregnede tester, og Excel-modellen må gi samme verdi som modellen bak siden."
+  },
+  {
+   "navn": "Godkjent av et menneske",
+   "steg": [
+    3,
+    4
+   ],
+   "tekst": "Hver analyse fra bunnen legges fram og godkjennes to ganger: etter analysen og når verdien er ferdig."
+  }
+ ],
+ "deler": [
+  {
+   "tittel": "Bare primærkilder",
+   "avsnitt": [
+    "Tallene kommer fra selskapenes egne dokumenter: årsrapportene, også i det maskinlesbare formatet ESEF, kvartalsrapportene og børsmeldingene på NewsWeb. Kurser og antall aksjer er fra Euronext, renter og valutakurser fra sentralbankene, og bransjetallene fra offentlige kilder som Sokkeldirektoratet, Fiskeridirektoratet og SSB.",
+    "Vi bruker aldri aggregatorer, nyhetsartikler, meglerestimater eller konsensus. Klikk på et tall i historikken på en selskapsside, så ser du hvilken rapport og hvilken side det står på, med lenke til originalen."
+   ],
+   "punkter": null,
+   "lenke": null
+  },
+  {
+   "tittel": "Samme tall i sektoren, modellen etter forretningsmodellen",
+   "avsnitt": [
+    "Alle selskapene i en sektor får de samme nøkkeltallene og multiplene, så de kan sammenlignes. Hvordan et selskap verdsettes, følger av hvordan det tjener penger: selskapene er delt inn i 21 analysetyper etter forretningsmodellen, som bank, rederi, rigg og offshorefartøy, sjømat og olje og gass. Selskaper av samme type får de samme egne tallene og det samme utgangspunktet for verdsettelsen. Hvordan hver type verdsettes, står under «Analysetypene» lenger ned."
+   ],
+   "punkter": null,
+   "lenke": null
+  },
+  {
+   "tittel": "Slik verdsettes et selskap",
+   "avsnitt": [
+    "Verdien bygges fra bunnen for hvert selskap. Metoden for typen er utgangspunktet, for eksempel kontantstrømmen for et industriselskap, flåten for et rederi, feltene for et oljeselskap eller egenkapitalavkastningen for en bank. Hva verdien består av, og forutsetningene, velges etter at kildene er lest.",
+    "Avkastningskravet regnes likt for alle: risikofri rente (10-årig statsrente i valutaen selskapet rapporterer i), markedets risikopremie fra PwC og Forening for Finansfag Norges årlige undersøkelse, og som utgangspunkt en beta for bransjen fra Damodaran, justert for selskapets egen gjeld etter at kontantene er trukket fra. Lånerenten er selskapets egen, men aldri under risikofri rente pluss 1,5 prosentpoeng, siden kravet gjelder penger som reises i dag. Et avvik fra utgangspunktet er merket som skjønn, med begrunnelse.",
+    "Modellen regner verdien per siste balansedag, og kursen er fra en senere dag. Verdien per aksje regnes derfor fram til dagen kursen er fra, med kravet til egenkapitalen.",
+    "Olje- og gassprisen er den samme for alle oljeselskapene, fordi den bestemmer det meste av verdien. Prisbanen er Norges Banks terminpriser de første årene, og deretter medianen av de langsiktige prisene selskapene på sokkelen selv bruker i regnskapene sine. Selskapene regner på samme måte. Verdien med terminprisene alene, med dagens pris holdt fast og med selskapets egne priser står ved siden av.",
+    "Verdien avstemmes mot selskapets egne tall: målene og veiledningen, nedskrivningstesten og egne kjøp og salg. Kursen brukes ikke til å sette verdien; til slutt regnes hva kursen forutsetter, og scenarioene viser hvor mye verdien flytter seg når en forutsetning endres. Før den publiseres, leses verdsettelsen kritisk på nytt."
+   ],
+   "punkter": null,
+   "lenke": null
+  },
+  {
+   "tittel": "Fakta har kilde, skjønn er merket",
+   "avsnitt": [
+    "Alt som er målt, har kilde. Alt som er vurdert, som framtidige rater, marginer eller levetiden til et skip, er merket «skjønn» med begrunnelse. Da ser du hva som er fakta, og hva som er vår vurdering."
+   ],
+   "punkter": null,
+   "lenke": null
+  },
+  {
+   "tittel": "Hva du kan bruke det til",
+   "avsnitt": null,
+   "punkter": [
+    "Forstå et selskap på få minutter med «Kort fortalt»: hva selskapet er, verdien mot kursen, de største risikoene og de neste hendelsene.",
+    "Se hva kursen forutsetter, og vurdere om du er enig.",
+    "Laste ned Excel-modellen, endre forutsetningene og se verdien regnes på nytt.",
+    "Sammenligne et selskap med de andre i samme sektor og bransje, og sektoren med hele børsen.",
+    "Følge hvert tall tilbake til rapporten det står i."
+   ],
+   "lenke": {
+    "tekst": "Se sektorene",
+    "til": "/sektorer"
+   }
+  },
+  {
+   "tittel": "Hva NordVerdi ikke er",
+   "avsnitt": null,
+   "punkter": [
+    "Ikke personlige råd om kjøp eller salg. Verdien er et anslag med usikkerhet, og scenarioene viser hvor stor den er.",
+    "Ikke teknisk analyse: kursmønstre og signaler er ikke med.",
+    "Ikke kursmål fra meglerhus eller konsensus."
+   ],
+   "lenke": null
+  }
+ ],
+ "kilder": [
+  {
+   "navn": "NewsWeb (Oslo Børs)",
+   "hva": "børsmeldinger, årsrapporter, kvartalsrapporter og ESEF",
+   "url": "https://newsweb.oslobors.no"
+  },
+  {
+   "navn": "Euronext",
+   "hva": "sluttkurser, antall aksjer og kurshistorikk",
+   "url": "https://live.euronext.com"
+  },
+  {
+   "navn": "Norges Bank",
+   "hva": "valutakurser og statsrenter i kroner",
+   "url": "https://data.norges-bank.no"
+  },
+  {
+   "navn": "Den europeiske sentralbanken",
+   "hva": "statsrenter i euro",
+   "url": "https://data.ecb.europa.eu"
+  },
+  {
+   "navn": "US Treasury",
+   "hva": "statsrenter i dollar",
+   "url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates"
+  },
+  {
+   "navn": "PwC og Forening for Finansfag Norge",
+   "hva": "markedets risikopremie i Norge",
+   "url": "https://www.pwc.no/no/nyheter/risikopremien-i-det-norske-markedet-2025.pdf"
+  },
+  {
+   "navn": "Aswath Damodaran, NYU Stern",
+   "hva": "beta per bransje",
+   "url": "https://pages.stern.nyu.edu/~adamodar/"
+  },
+  {
+   "navn": "Sokkeldirektoratet",
+   "hva": "produksjon og reserver på norsk sokkel",
+   "url": "https://factpages.sodir.no"
+  },
+  {
+   "navn": "Fiskeridirektoratet",
+   "hva": "lønnsomheten i lakseoppdrett",
+   "url": "https://www.fiskeridir.no/statistikk-tall-og-analyse/data-og-statistikk-om-akvakultur/lonnsomhetsundersokelse-for-laks-og-regnbueorret"
+  },
+  {
+   "navn": "SSB",
+   "hva": "eksporten av laks",
+   "url": "https://www.ssb.no/statbank/table/03024"
+  }
+ ]
+}

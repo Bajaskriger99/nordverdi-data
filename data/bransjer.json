@@ -1,0 +1,2891 @@
+{
+ "laget": "2026-11-28",
+ "typer": [
+  {
+   "id": "olje_gass",
+   "navn": "Olje og gass",
+   "antall": 16,
+   "med_tall": 11,
+   "verdsatt": 1,
+   "markedsverdi_mrd": 1282.3,
+   "sektor": "Energi",
+   "regel": "Integrated Oil and Gas, Crude Producers",
+   "tall": "produksjon, reserver (2P) og ressurser (2C) per felt, produksjonskost per fat, investeringer per felt, oppnådd pris, skattesaldo; utenfor Norge: avtalene (andel, kostnadsolje og profittolje, royalty)",
+   "multipler": "EV/DACF, EV/2P, kurs/NAV",
+   "metode": "Verdien del for del: 2P per felt og risikojustert 2C, uten terminalverdi; videre drift for seg; skatten og avtalene i hvert land",
+   "hviler_paa": "olje- og gasspris, profil per felt, investeringer",
+   "median": {
+    "ev_ebitda": 3.168,
+    "p_e": 12.72,
+    "pris_bok": null,
+    "ebitda_margin": 0.5142,
+    "ek_avkastning": 0.07753,
+    "kursendring_1aar": 0.337
+   },
+   "bransjetall": [
+    {
+     "tittel": "Produksjonen på norsk sokkel",
+     "tekst": "Netto produksjon fra alle felt per år, i millioner standard kubikkmeter oljeekvivalenter.",
+     "enhet": "mill. Sm³ o.e.",
+     "format": "tall",
+     "serier": [
+      {
+       "navn": "Olje, NGL og kondensat",
+       "punkter": [
+        [
+         1971,
+         0.4
+        ],
+        [
+         1972,
+         1.9
+        ],
+        [
+         1973,
+         1.9
+        ],
+        [
+         1974,
+         2.0
+        ],
+        [
+         1975,
+         11.0
+        ],
+        [
+         1976,
+         16.2
+        ],
+        [
+         1977,
+         16.6
+        ],
+        [
+         1978,
+         20.7
+        ],
+        [
+         1979,
+         23.6
+        ],
+        [
+         1980,
+         30.7
+        ],
+        [
+         1981,
+         29.7
+        ],
+        [
+         1982,
+         30.9
+        ],
+        [
+         1983,
+         38.4
+        ],
+        [
+         1984,
+         43.8
+        ],
+        [
+         1985,
+         47.8
+        ],
+        [
+         1986,
+         52.7
+        ],
+        [
+         1987,
+         61.1
+        ],
+        [
+         1988,
+         69.6
+        ],
+        [
+         1989,
+         90.9
+        ],
+        [
+         1990,
+         99.6
+        ],
+        [
+         1991,
+         113.5
+        ],
+        [
+         1992,
+         129.0
+        ],
+        [
+         1993,
+         137.8
+        ],
+        [
+         1994,
+         155.8
+        ],
+        [
+         1995,
+         167.9
+        ],
+        [
+         1996,
+         187.5
+        ],
+        [
+         1997,
+         189.4
+        ],
+        [
+         1998,
+         181.2
+        ],
+        [
+         1999,
+         181.2
+        ],
+        [
+         2000,
+         193.8
+        ],
+        [
+         2001,
+         197.5
+        ],
+        [
+         2002,
+         192.8
+        ],
+        [
+         2003,
+         188.7
+        ],
+        [
+         2004,
+         185.1
+        ],
+        [
+         2005,
+         171.9
+        ],
+        [
+         2006,
+         160.9
+        ],
+        [
+         2007,
+         148.0
+        ],
+        [
+         2008,
+         143.5
+        ],
+        [
+         2009,
+         136.4
+        ],
+        [
+         2010,
+         124.1
+        ],
+        [
+         2011,
+         118.4
+        ],
+        [
+         2012,
+         111.6
+        ],
+        [
+         2013,
+         106.6
+        ],
+        [
+         2014,
+         109.5
+        ],
+        [
+         2015,
+         112.9
+        ],
+        [
+         2016,
+         116.2
+        ],
+        [
+         2017,
+         114.4
+        ],
+        [
+         2018,
+         107.4
+        ],
+        [
+         2019,
+         100.9
+        ],
+        [
+         2020,
+         116.6
+        ],
+        [
+         2021,
+         117.7
+        ],
+        [
+         2022,
+         110.4
+        ],
+        [
+         2023,
+         117.3
+        ],
+        [
+         2024,
+         116.4
+        ],
+        [
+         2025,
+         118.7
+        ]
+       ]
+      },
+      {
+       "navn": "Gass",
+       "punkter": [
+        [
+         1971,
+         0.0
+        ],
+        [
+         1972,
+         0.0
+        ],
+        [
+         1973,
+         0.0
+        ],
+        [
+         1974,
+         0.0
+        ],
+        [
+         1975,
+         0.0
+        ],
+        [
+         1976,
+         0.0
+        ],
+        [
+         1977,
+         2.7
+        ],
+        [
+         1978,
+         14.2
+        ],
+        [
+         1979,
+         20.7
+        ],
+        [
+         1980,
+         25.1
+        ],
+        [
+         1981,
+         25.0
+        ],
+        [
+         1982,
+         24.0
+        ],
+        [
+         1983,
+         23.6
+        ],
+        [
+         1984,
+         26.0
+        ],
+        [
+         1985,
+         26.2
+        ],
+        [
+         1986,
+         26.1
+        ],
+        [
+         1987,
+         28.2
+        ],
+        [
+         1988,
+         28.3
+        ],
+        [
+         1989,
+         28.7
+        ],
+        [
+         1990,
+         25.5
+        ],
+        [
+         1991,
+         25.0
+        ],
+        [
+         1992,
+         25.8
+        ],
+        [
+         1993,
+         24.8
+        ],
+        [
+         1994,
+         26.8
+        ],
+        [
+         1995,
+         27.8
+        ],
+        [
+         1996,
+         37.4
+        ],
+        [
+         1997,
+         42.9
+        ],
+        [
+         1998,
+         44.2
+        ],
+        [
+         1999,
+         48.5
+        ],
+        [
+         2000,
+         49.8
+        ],
+        [
+         2001,
+         54.0
+        ],
+        [
+         2002,
+         65.6
+        ],
+        [
+         2003,
+         73.0
+        ],
+        [
+         2004,
+         79.3
+        ],
+        [
+         2005,
+         85.8
+        ],
+        [
+         2006,
+         88.7
+        ],
+        [
+         2007,
+         90.3
+        ],
+        [
+         2008,
+         100.1
+        ],
+        [
+         2009,
+         104.2
+        ],
+        [
+         2010,
+         107.0
+        ],
+        [
+         2011,
+         101.3
+        ],
+        [
+         2012,
+         114.7
+        ],
+        [
+         2013,
+         108.7
+        ],
+        [
+         2014,
+         108.3
+        ],
+        [
+         2015,
+         117.0
+        ],
+        [
+         2016,
+         116.8
+        ],
+        [
+         2017,
+         124.7
+        ],
+        [
+         2018,
+         122.2
+        ],
+        [
+         2019,
+         115.2
+        ],
+        [
+         2020,
+         112.3
+        ],
+        [
+         2021,
+         115.2
+        ],
+        [
+         2022,
+         124.2
+        ],
+        [
+         2023,
+         117.3
+        ],
+        [
+         2024,
+         126.2
+        ],
+        [
+         2025,
+         121.8
+        ]
+       ]
+      }
+     ],
+     "note": "Gassen er regnet om med 1 000 Sm³ gass = 1 Sm³ o.e. 2026 er ikke med før året er omme.",
+     "kilde": {
+      "navn": "Sokkeldirektoratet, FactPages (produksjon per felt og år)",
+      "url": "https://factpages.sodir.no/public?/Factpages/external/tableview/field_production_yearly&rs:Command=Render&rc:Toolbar=false&rc:Parameters=f&IpAddress=not_used&CultureCode=en&rs:Format=CSV&Top100=false",
+      "oppdatert": "2026-11-24"
+     }
+    },
+    {
+     "tittel": "Oljeprisen",
+     "tekst": "Snittprisen på råolje per år, i dollar per fat. Fra 2026 er tallene SSBs anslag, ikke målt.",
+     "enhet": "dollar per fat",
+     "format": "tall",
+     "serier": [
+      {
+       "navn": "Målt",
+       "punkter": [
+        [
+         1991,
+         20
+        ],
+        [
+         1992,
+         19
+        ],
+        [
+         1993,
+         17
+        ],
+        [
+         1994,
+         16
+        ],
+        [
+         1995,
+         17
+        ],
+        [
+         1996,
+         21
+        ],
+        [
+         1997,
+         19
+        ],
+        [
+         1998,
+         13
+        ],
+        [
+         1999,
+         17
+        ],
+        [
+         2000,
+         26
+        ],
+        [
+         2001,
+         23
+        ],
+        [
+         2002,
+         25
+        ],
+        [
+         2003,
+         29
+        ],
+        [
+         2004,
+         38
+        ],
+        [
+         2005,
+         55
+        ],
+        [
+         2006,
+         66
+        ],
+        [
+         2007,
+         72
+        ],
+        [
+         2008,
+         99
+        ],
+        [
+         2009,
+         62
+        ],
+        [
+         2010,
+         80
+        ],
+        [
+         2011,
+         111
+        ],
+        [
+         2012,
+         112
+        ],
+        [
+         2013,
+         109
+        ],
+        [
+         2014,
+         100
+        ],
+        [
+         2015,
+         53
+        ],
+        [
+         2016,
+         45
+        ],
+        [
+         2017,
+         55
+        ],
+        [
+         2018,
+         72
+        ],
+        [
+         2019,
+         64
+        ],
+        [
+         2020,
+         43
+        ],
+        [
+         2021,
+         71
+        ],
+        [
+         2022,
+         99
+        ],
+        [
+         2023,
+         82
+        ],
+        [
+         2024,
+         80
+        ],
+        [
+         2025,
+         68
+        ]
+       ]
+      },
+      {
+       "navn": "SSBs anslag",
+       "punkter": [
+        [
+         2026,
+         89
+        ],
+        [
+         2027,
+         81
+        ],
+        [
+         2028,
+         75
+        ],
+        [
+         2029,
+         72
+        ]
+       ]
+      }
+     ],
+     "note": "Anslaget er fra Konjunkturtendensene, publisert 15.09.2026.",
+     "kilde": {
+      "navn": "SSB, tabell 12880",
+      "url": "https://www.ssb.no/statbank/table/12880",
+      "oppdatert": "2026-11-25"
+     }
+    },
+    {
+     "tittel": "Gassprisen fra norsk sokkel",
+     "tekst": "Eksportverdien av naturgass delt på salgsgassen fra alle felt, i kroner per standard kubikkmeter. Prisen er regnet, ikke oppgitt, og er et snitt for året.",
+     "enhet": "kr per Sm³",
+     "format": "kr",
+     "serier": [
+      {
+       "navn": "Regnet pris",
+       "punkter": [
+        [
+         1977,
+         0.31
+        ],
+        [
+         1978,
+         0.34
+        ],
+        [
+         1979,
+         0.35
+        ],
+        [
+         1980,
+         0.51
+        ],
+        [
+         1981,
+         0.68
+        ],
+        [
+         1982,
+         0.9
+        ],
+        [
+         1983,
+         0.98
+        ],
+        [
+         1984,
+         1.03
+        ],
+        [
+         1985,
+         1.12
+        ],
+        [
+         1986,
+         0.94
+        ],
+        [
+         1987,
+         0.59
+        ],
+        [
+         1988,
+         0.52
+        ],
+        [
+         1989,
+         0.49
+        ],
+        [
+         1990,
+         0.55
+        ],
+        [
+         1991,
+         0.65
+        ],
+        [
+         1992,
+         0.56
+        ],
+        [
+         1993,
+         0.59
+        ],
+        [
+         1994,
+         0.53
+        ],
+        [
+         1995,
+         0.55
+        ],
+        [
+         1996,
+         0.56
+        ],
+        [
+         1997,
+         0.64
+        ],
+        [
+         1998,
+         0.62
+        ],
+        [
+         1999,
+         0.53
+        ],
+        [
+         2000,
+         0.96
+        ],
+        [
+         2001,
+         1.13
+        ],
+        [
+         2002,
+         0.91
+        ],
+        [
+         2003,
+         0.85
+        ],
+        [
+         2004,
+         0.93
+        ],
+        [
+         2005,
+         1.2
+        ],
+        [
+         2006,
+         1.66
+        ],
+        [
+         2007,
+         1.49
+        ],
+        [
+         2008,
+         2.13
+        ],
+        [
+         2009,
+         1.59
+        ],
+        [
+         2010,
+         1.49
+        ],
+        [
+         2011,
+         1.98
+        ],
+        [
+         2012,
+         2.2
+        ],
+        [
+         2013,
+         2.29
+        ],
+        [
+         2014,
+         2.06
+        ],
+        [
+         2015,
+         1.89
+        ],
+        [
+         2016,
+         1.38
+        ],
+        [
+         2017,
+         1.63
+        ],
+        [
+         2018,
+         2.17
+        ],
+        [
+         2019,
+         1.55
+        ],
+        [
+         2020,
+         1.05
+        ],
+        [
+         2021,
+         4.96
+        ],
+        [
+         2022,
+         11.34
+        ],
+        [
+         2023,
+         5.35
+        ],
+        [
+         2024,
+         4.4
+        ],
+        [
+         2025,
+         4.69
+        ]
+       ]
+      }
+     ],
+     "note": "Eksportverdien er fra SSB (tabell 08800), salgsgassen fra Sokkeldirektoratet.",
+     "kilde": {
+      "navn": "SSB, tabell 08800, og Sokkeldirektoratet",
+      "url": "https://www.ssb.no/statbank/table/08800",
+      "oppdatert": "2026-11-25"
+     }
+    },
+    {
+     "tittel": "Investeringene i olje og gass",
+     "tekst": "Påløpte investeringer på sokkelen per år, i milliarder kroner, og SSBs siste anslag for årene som ikke er omme.",
+     "enhet": "mrd. kr",
+     "format": "tall",
+     "serier": [
+      {
+       "navn": "I alt",
+       "punkter": [
+        [
+         1985,
+         32.4
+        ],
+        [
+         1986,
+         33.5
+        ],
+        [
+         1987,
+         34.6
+        ],
+        [
+         1988,
+         29.7
+        ],
+        [
+         1989,
+         32.0
+        ],
+        [
+         1990,
+         32.1
+        ],
+        [
+         1991,
+         43.1
+        ],
+        [
+         1992,
+         49.3
+        ],
+        [
+         1993,
+         57.6
+        ],
+        [
+         1994,
+         54.6
+        ],
+        [
+         1995,
+         48.6
+        ],
+        [
+         1996,
+         47.9
+        ],
+        [
+         1997,
+         62.5
+        ],
+        [
+         1998,
+         79.2
+        ],
+        [
+         1999,
+         69.1
+        ],
+        [
+         2000,
+         53.6
+        ],
+        [
+         2001,
+         57.1
+        ],
+        [
+         2002,
+         54.9
+        ],
+        [
+         2003,
+         65.2
+        ],
+        [
+         2004,
+         72.7
+        ],
+        [
+         2005,
+         90.5
+        ],
+        [
+         2006,
+         97.0
+        ],
+        [
+         2007,
+         113.9
+        ],
+        [
+         2008,
+         129.4
+        ],
+        [
+         2009,
+         140.5
+        ],
+        [
+         2010,
+         131.8
+        ],
+        [
+         2011,
+         153.2
+        ],
+        [
+         2012,
+         179.3
+        ],
+        [
+         2013,
+         218.7
+        ],
+        [
+         2014,
+         224.4
+        ],
+        [
+         2015,
+         201.2
+        ],
+        [
+         2016,
+         164.5
+        ],
+        [
+         2017,
+         148.8
+        ],
+        [
+         2018,
+         151.8
+        ],
+        [
+         2019,
+         177.5
+        ],
+        [
+         2020,
+         179.3
+        ],
+        [
+         2021,
+         177.7
+        ],
+        [
+         2022,
+         176.8
+        ],
+        [
+         2023,
+         215.3
+        ],
+        [
+         2024,
+         251.2
+        ],
+        [
+         2025,
+         272.9
+        ]
+       ]
+      },
+      {
+       "navn": "Feltutbygging",
+       "punkter": [
+        [
+         1985,
+         19.1
+        ],
+        [
+         1986,
+         21.8
+        ],
+        [
+         1987,
+         21.0
+        ],
+        [
+         1988,
+         19.7
+        ],
+        [
+         1989,
+         22.6
+        ],
+        [
+         1990,
+         19.5
+        ],
+        [
+         1991,
+         22.3
+        ],
+        [
+         1992,
+         28.9
+        ],
+        [
+         1993,
+         35.2
+        ],
+        [
+         1994,
+         28.6
+        ],
+        [
+         1995,
+         27.0
+        ],
+        [
+         1996,
+         25.3
+        ],
+        [
+         1997,
+         35.3
+        ],
+        [
+         1998,
+         45.1
+        ],
+        [
+         1999,
+         35.2
+        ],
+        [
+         2000,
+         22.8
+        ],
+        [
+         2001,
+         20.2
+        ],
+        [
+         2002,
+         17.9
+        ],
+        [
+         2003,
+         16.8
+        ],
+        [
+         2004,
+         13.7
+        ],
+        [
+         2005,
+         19.5
+        ],
+        [
+         2006,
+         21.3
+        ],
+        [
+         2007,
+         30.8
+        ],
+        [
+         2008,
+         35.2
+        ],
+        [
+         2009,
+         36.6
+        ],
+        [
+         2010,
+         30.4
+        ],
+        [
+         2011,
+         37.5
+        ],
+        [
+         2012,
+         52.0
+        ],
+        [
+         2013,
+         63.2
+        ],
+        [
+         2014,
+         72.7
+        ],
+        [
+         2015,
+         59.5
+        ],
+        [
+         2016,
+         55.2
+        ],
+        [
+         2017,
+         52.8
+        ],
+        [
+         2018,
+         62.0
+        ],
+        [
+         2019,
+         77.7
+        ],
+        [
+         2020,
+         76.5
+        ],
+        [
+         2021,
+         62.4
+        ],
+        [
+         2022,
+         62.3
+        ],
+        [
+         2023,
+         94.5
+        ],
+        [
+         2024,
+         113.1
+        ],
+        [
+         2025,
+         111.9
+        ]
+       ]
+      },
+      {
+       "navn": "Leting",
+       "punkter": [
+        [
+         1985,
+         7.8
+        ],
+        [
+         1986,
+         6.7
+        ],
+        [
+         1987,
+         5.0
+        ],
+        [
+         1988,
+         4.2
+        ],
+        [
+         1989,
+         5.0
+        ],
+        [
+         1990,
+         5.1
+        ],
+        [
+         1991,
+         8.1
+        ],
+        [
+         1992,
+         7.7
+        ],
+        [
+         1993,
+         5.4
+        ],
+        [
+         1994,
+         5.0
+        ],
+        [
+         1995,
+         4.6
+        ],
+        [
+         1996,
+         5.5
+        ],
+        [
+         1997,
+         8.3
+        ],
+        [
+         1998,
+         7.6
+        ],
+        [
+         1999,
+         5.0
+        ],
+        [
+         2000,
+         5.3
+        ],
+        [
+         2001,
+         6.8
+        ],
+        [
+         2002,
+         4.5
+        ],
+        [
+         2003,
+         4.1
+        ],
+        [
+         2004,
+         4.0
+        ],
+        [
+         2005,
+         7.5
+        ],
+        [
+         2006,
+         11.7
+        ],
+        [
+         2007,
+         20.4
+        ],
+        [
+         2008,
+         28.1
+        ],
+        [
+         2009,
+         31.3
+        ],
+        [
+         2010,
+         30.0
+        ],
+        [
+         2011,
+         33.0
+        ],
+        [
+         2012,
+         32.8
+        ],
+        [
+         2013,
+         39.5
+        ],
+        [
+         2014,
+         40.7
+        ],
+        [
+         2015,
+         34.5
+        ],
+        [
+         2016,
+         23.0
+        ],
+        [
+         2017,
+         21.8
+        ],
+        [
+         2018,
+         25.4
+        ],
+        [
+         2019,
+         27.8
+        ],
+        [
+         2020,
+         21.4
+        ],
+        [
+         2021,
+         27.3
+        ],
+        [
+         2022,
+         28.4
+        ],
+        [
+         2023,
+         24.3
+        ],
+        [
+         2024,
+         32.1
+        ],
+        [
+         2025,
+         33.7
+        ]
+       ]
+      },
+      {
+       "navn": "Anslag i alt",
+       "punkter": [
+        [
+         2026,
+         265.5
+        ],
+        [
+         2027,
+         236.6
+        ]
+       ]
+      }
+     ],
+     "note": "Anslagene er fra SSBs investeringsundersøkelse (november 2026) og endres gjennom året.",
+     "kilde": {
+      "navn": "SSB, tabell 04170 og 08050",
+      "url": "https://www.ssb.no/statbank/table/04170",
+      "oppdatert": "2026-11-25"
+     }
+    }
+   ]
+  },
+  {
+   "id": "rigg_offshore",
+   "navn": "Rigg og offshorefartøy",
+   "antall": 21,
+   "med_tall": 10,
+   "verdsatt": 1,
+   "markedsverdi_mrd": 179.9,
+   "sektor": "Energi, Industri",
+   "regel": "Offshore Drilling; eiere av rigger og fartøy etter egen beskrivelse",
+   "tall": "enhetene (antall, type, alder), dagrate, utnyttelse, kontraktsreserve per enhet, driftskost per døgn, kostnad for å ta enheter i drift igjen",
+   "multipler": "EV per enhet, kurs/NAV når verdiene er oppgitt",
+   "metode": "DCF per enhet: kontraktene først, så forutsatt dagrate og utnyttelse over levetiden; NAV ved siden av når verdiene er oppgitt",
+   "hviler_paa": "dagraten etter kontraktene, utnyttelse, levetid",
+   "median": {
+    "ev_ebitda": 5.998,
+    "p_e": 9.171,
+    "pris_bok": null,
+    "ebitda_margin": 0.4718,
+    "ek_avkastning": 0.1174,
+    "kursendring_1aar": 0.307
+   },
+   "bransjetall": []
+  },
+  {
+   "id": "oljeservice",
+   "navn": "Oljeservice",
+   "antall": 10,
+   "med_tall": 10,
+   "verdsatt": 1,
+   "markedsverdi_mrd": 155.1,
+   "sektor": "Energi",
+   "regel": "Oil Equipment and Services som ikke eier rigger eller fartøy",
+   "tall": "ordreinngang, ordrereserve, omsetning og margin per segment; seismikk: investeringene i datalageret og forhåndssalget",
+   "multipler": "EV/EBIT, FCF-yield",
+   "metode": "DCF av fri kontantstrøm; de første årene fra ordrereserven, så oljeselskapenes investeringer; marginen over syklusen",
+   "hviler_paa": "investeringene i bransjen, margin, arbeidskapital",
+   "median": {
+    "ev_ebitda": 4.131,
+    "p_e": 10.8,
+    "pris_bok": null,
+    "ebitda_margin": 0.1034,
+    "ek_avkastning": 0.09256,
+    "kursendring_1aar": 0.05635
+   },
+   "bransjetall": []
+  },
+  {
+   "id": "klimateknologi",
+   "navn": "Klimateknologi",
+   "antall": 12,
+   "med_tall": 7,
+   "verdsatt": 1,
+   "markedsverdi_mrd": 10.1,
+   "sektor": "Energi, Forsyning",
+   "regel": "Alternative Fuels, Renewable Energy Equipment; i Forsyning det som ikke er kraft",
+   "tall": "ordreinngang, ordrereserve, kapasitet, kontanter, kontantforbruk, måneder til pengene er brukt opp; utviklere: prosjektene per fase",
+   "multipler": "EV/omsetning, kontanter per aksje",
+   "metode": "DCF med kontantbanen for selskaper der driften ikke finansierer seg selv (felles for alle maler, under)",
+   "hviler_paa": "når selskapet tjener penger, margin i moden fase, ny kapital",
+   "median": {
+    "ev_ebitda": null,
+    "p_e": null,
+    "pris_bok": null,
+    "ebitda_margin": -0.4811,
+    "ek_avkastning": -0.7459,
+    "kursendring_1aar": -0.1764
+   },
+   "bransjetall": []
+  },
+  {
+   "id": "rederi",
+   "navn": "Rederi",
+   "antall": 27,
+   "med_tall": 14,
+   "verdsatt": 1,
+   "markedsverdi_mrd": 523.6,
+   "sektor": "Industri, Energi, Finans",
+   "regel": "Marine Transportation; skipseiere etter egen beskrivelse",
+   "tall": "flåten per segment (antall, alder, eid og innleid), TCE per segment, andelen på spot og på tidsbefraktning, kontraktsreserve, driftskost per døgn, raten som gir null i resultat, skipsverdier der de er oppgitt, nybygg; andre segmenter (logistikk, terminaler) for seg",
+   "multipler": "kurs/NAV",
+   "metode": "DCF av flåten: inngåtte kontrakter først, så en forutsatt rate; NAV ved siden av når skipsverdiene er oppgitt; andre segmenter med DCF for seg",
+   "hviler_paa": "rate, utnyttelse, flåtens levetid",
+   "median": {
+    "ev_ebitda": 7.306,
+    "p_e": 7.085,
+    "pris_bok": null,
+    "ebitda_margin": 0.49,
+    "ek_avkastning": 0.1258,
+    "kursendring_1aar": 0.4188
+   },
+   "bransjetall": []
+  },
+  {
+   "id": "industri",
+   "navn": "Industri",
+   "antall": 39,
+   "med_tall": 29,
+   "verdsatt": 0,
+   "markedsverdi_mrd": 613.8,
+   "sektor": "Industri",
+   "regel": "resten av Industri",
+   "tall": "ordreinngang, ordrereserve, omsetning og margin per segment, arbeidskapital",
+   "multipler": "FCF-yield",
+   "metode": "DCF av fri kontantstrøm, per segment når segmentene er ulike (summen av delene); de første årene fra ordrereserven",
+   "hviler_paa": "vekst, margin, arbeidskapital",
+   "median": {
+    "ev_ebitda": 9.08,
+    "p_e": 23.44,
+    "pris_bok": null,
+    "ebitda_margin": 0.07834,
+    "ek_avkastning": 0.08996,
+    "kursendring_1aar": 0.3075
+   },
+   "bransjetall": []
+  },
+  {
+   "id": "bank",
+   "navn": "Bank",
+   "antall": 33,
+   "med_tall": 16,
+   "verdsatt": 2,
+   "markedsverdi_mrd": 719.3,
+   "sektor": "Finans",
+   "regel": "Banks",
+   "tall": "rentenetto, provisjoner, kostnadsgrad, tap, utlån, innskudd, ren kjernekapital, kravet til den og bankens eget mål, egenkapitalbevisbrøken",
+   "multipler": "–",
+   "metode": "Rentenetto, kostnader og tap år for år de første årene, så egenkapitalavkastning mot krav (pris/bok = (ROE − g) / (k − g)) på kapitalen banken trenger etter sitt eget mål for ren kjernekapital; kapitalen over målet legges til",
+   "hviler_paa": "egenkapitalavkastning, tap, kapitalmålet, avkastningskrav",
+   "median": {
+    "ev_ebitda": null,
+    "p_e": 12.94,
+    "pris_bok": 1.169,
+    "ebitda_margin": null,
+    "ek_avkastning": 0.098,
+    "kursendring_1aar": 0.08811
+   },
+   "bransjetall": [
+    {
+     "tittel": "Styringsrenten",
+     "tekst": "Snittet av styringsrenten per år, og Norges Banks anslag (rentebanen). Bankenes rentenetto følger pengemarkedsrentene, og NOWA har fulgt styringsrenten.",
+     "enhet": "prosent",
+     "format": "tall",
+     "serier": [
+      {
+       "navn": "Snitt per år",
+       "punkter": [
+        [
+         2015,
+         1.05
+        ],
+        [
+         2016,
+         0.55
+        ],
+        [
+         2017,
+         0.5
+        ],
+        [
+         2018,
+         0.57
+        ],
+        [
+         2019,
+         1.15
+        ],
+        [
+         2020,
+         0.36
+        ],
+        [
+         2021,
+         0.08
+        ],
+        [
+         2022,
+         1.33
+        ],
+        [
+         2023,
+         3.54
+        ],
+        [
+         2024,
+         4.5
+        ],
+        [
+         2025,
+         4.29
+        ]
+       ]
+      },
+      {
+       "navn": "Norges Banks anslag",
+       "punkter": [
+        [
+         2026,
+         4.2
+        ],
+        [
+         2027,
+         4.6
+        ],
+        [
+         2028,
+         4.2
+        ],
+        [
+         2029,
+         3.7
+        ]
+       ]
+      }
+     ],
+     "note": "Siste styringsrente 4,5 % (24.11.2026). Anslaget er fra Pengepolitisk rapport 3/2026, publisert 24.09.2026.",
+     "kilde": {
+      "navn": "Norges Bank, åpne data (styringsrenten)",
+      "url": "https://data.norges-bank.no/api/data/IR/B.KPRA.SD.R?format=csv&startPeriod=2015-01-01&locale=en",
+      "oppdatert": "2026-11-25"
+     }
+    },
+    {
+     "tittel": "Kredittveksten",
+     "tekst": "Tolvmånedersveksten i innenlandsk lånegjeld (kredittindikatoren K2) i desember hvert år, for husholdningene og foretakene, og Norges Banks anslag for husholdningene.",
+     "enhet": "prosent",
+     "format": "tall",
+     "serier": [
+      {
+       "navn": "Husholdninger",
+       "punkter": [
+        [
+         2010,
+         6.5
+        ],
+        [
+         2011,
+         7.2
+        ],
+        [
+         2012,
+         7.2
+        ],
+        [
+         2013,
+         7
+        ],
+        [
+         2014,
+         6.1
+        ],
+        [
+         2015,
+         6.1
+        ],
+        [
+         2016,
+         6.3
+        ],
+        [
+         2017,
+         6.4
+        ],
+        [
+         2018,
+         5.6
+        ],
+        [
+         2019,
+         5
+        ],
+        [
+         2020,
+         4.9
+        ],
+        [
+         2021,
+         5.1
+        ],
+        [
+         2022,
+         4.1
+        ],
+        [
+         2023,
+         3.4
+        ],
+        [
+         2024,
+         3.8
+        ],
+        [
+         2025,
+         4.8
+        ]
+       ]
+      },
+      {
+       "navn": "Foretak",
+       "punkter": [
+        [
+         2010,
+         3.7
+        ],
+        [
+         2011,
+         5.6
+        ],
+        [
+         2012,
+         5.1
+        ],
+        [
+         2013,
+         3.8
+        ],
+        [
+         2014,
+         3.4
+        ],
+        [
+         2015,
+         3.2
+        ],
+        [
+         2016,
+         1.8
+        ],
+        [
+         2017,
+         6.7
+        ],
+        [
+         2018,
+         5.5
+        ],
+        [
+         2019,
+         5.1
+        ],
+        [
+         2020,
+         3.8
+        ],
+        [
+         2021,
+         4.9
+        ],
+        [
+         2022,
+         8.1
+        ],
+        [
+         2023,
+         3
+        ],
+        [
+         2024,
+         1.4
+        ],
+        [
+         2025,
+         3.1
+        ]
+       ]
+      },
+      {
+       "navn": "Husholdninger, Norges Banks anslag",
+       "punkter": [
+        [
+         2026,
+         4.6
+        ],
+        [
+         2027,
+         4.6
+        ],
+        [
+         2028,
+         4.6
+        ],
+        [
+         2029,
+         4.5
+        ]
+       ]
+      }
+     ],
+     "note": "Siste måned (2026M10): 4,9 % for publikum i alt. Anslaget er fra Pengepolitisk rapport 3/2026, publisert 24.09.2026.",
+     "kilde": {
+      "navn": "SSB, tabell 11599, og Norges Bank",
+      "url": "https://www.ssb.no/statbank/table/11599",
+      "oppdatert": "2026-11-25"
+     }
+    },
+    {
+     "tittel": "Boligprisene",
+     "tekst": "Veksten i prisene på brukte boliger fra året før (snittet av de fire kvartalene), og Norges Banks anslag.",
+     "enhet": "prosent",
+     "format": "tall",
+     "serier": [
+      {
+       "navn": "Vekst",
+       "punkter": [
+        [
+         2010,
+         8.2
+        ],
+        [
+         2011,
+         8
+        ],
+        [
+         2012,
+         6.8
+        ],
+        [
+         2013,
+         4
+        ],
+        [
+         2014,
+         2.7
+        ],
+        [
+         2015,
+         6.1
+        ],
+        [
+         2016,
+         7
+        ],
+        [
+         2017,
+         5
+        ],
+        [
+         2018,
+         1.4
+        ],
+        [
+         2019,
+         2.5
+        ],
+        [
+         2020,
+         4.3
+        ],
+        [
+         2021,
+         10.5
+        ],
+        [
+         2022,
+         5.2
+        ],
+        [
+         2023,
+         -0.5
+        ],
+        [
+         2024,
+         2.7
+        ],
+        [
+         2025,
+         5.5
+        ]
+       ]
+      },
+      {
+       "navn": "Norges Banks anslag",
+       "punkter": [
+        [
+         2026,
+         3
+        ],
+        [
+         2027,
+         3.6
+        ],
+        [
+         2028,
+         6.2
+        ],
+        [
+         2029,
+         6.9
+        ]
+       ]
+      }
+     ],
+     "note": "Siste kvartal (2026K3): indeksen 158,3 (2015 = 100). Anslaget er fra Pengepolitisk rapport 3/2026, publisert 24.09.2026, som bygger på tall fra Eiendom Norge.",
+     "kilde": {
+      "navn": "SSB, tabell 07221, og Norges Bank",
+      "url": "https://www.ssb.no/statbank/table/07221",
+      "oppdatert": "2026-11-25"
+     }
+    }
+   ]
+  },
+  {
+   "id": "forsikring",
+   "navn": "Forsikring",
+   "antall": 3,
+   "med_tall": 2,
+   "verdsatt": 1,
+   "markedsverdi_mrd": 268.7,
+   "sektor": "Finans",
+   "regel": "Insurance",
+   "tall": "premier, skadeprosent, kostnadsprosent, kombinert prosent, avviklingsgevinster, finansavkastning, solvensgrad og solvensmålet; livsforsikring: kontraktsmarginen (CSM), kapitalgenereringen og forvaltningskapitalen",
+   "multipler": "–",
+   "metode": "Forsikrings- og finansresultatet år for år, så egenkapitalavkastning mot krav på kapitalen selskapet trenger etter solvensmålet; kapitalen over målet legges til; livsforsikring: egenkapital pluss kontraktsmarginen etter skatt, eller utbytte fra kapitalgenereringen, og kapitalforvaltningen for seg",
+   "hviler_paa": "kombinert prosent, finansavkastning, solvensmålet",
+   "median": {
+    "ev_ebitda": null,
+    "p_e": 19.72,
+    "pris_bok": 4.824,
+    "ebitda_margin": null,
+    "ek_avkastning": 0.325,
+    "kursendring_1aar": 0.02746
+   },
+   "bransjetall": []
+  },
+  {
+   "id": "investeringsselskap",
+   "navn": "Investeringsselskap",
+   "antall": 12,
+   "med_tall": 10,
+   "verdsatt": 1,
+   "markedsverdi_mrd": 247.4,
+   "sektor": "Finans, Energi, Industri, Råvarer, Konsumvarer",
+   "regel": "Diversified Financial Services, investeringsfond; holdingselskaper etter egen beskrivelse",
+   "tall": "verdien av hver post, NAV per aksje, nettogjeld og driftskostnader i morselskapet",
+   "multipler": "kurs/NAV",
+   "metode": "NAV: børsnoterte poster til kurs, de store unoterte med sin egen modell, minus nettogjeld og kapitaliserte kostnader i morselskapet",
+   "hviler_paa": "verdien av de største postene",
+   "median": {
+    "ev_ebitda": 22.57,
+    "p_e": 14.46,
+    "pris_bok": null,
+    "ebitda_margin": 0.1382,
+    "ek_avkastning": 0.04804,
+    "kursendring_1aar": -0.03274
+   },
+   "bransjetall": []
+  },
+  {
+   "id": "finanstjenester",
+   "navn": "Finanstjenester",
+   "antall": 5,
+   "med_tall": 3,
+   "verdsatt": 1,
+   "markedsverdi_mrd": 16.6,
+   "sektor": "Finans, Industri",
+   "regel": "resten av Finans",
+   "tall": "inkasso: porteføljekjøp, forventet gjenværende innkreving, innkreving mot prognosen; megling: inntektene per forretningsområde, kostnadsgrad",
+   "multipler": "–",
+   "metode": "Inkasso: egenkapitalavkastning mot krav, bygd på forventet innkreving; megling: inntjening over syklusen og utdeling",
+   "hviler_paa": "innkreving mot prognosen, finansieringskost; aktiviteten i markedet",
+   "median": {
+    "ev_ebitda": 8.451,
+    "p_e": 9.66,
+    "pris_bok": null,
+    "ebitda_margin": 0.4854,
+    "ek_avkastning": 0.1088,
+    "kursendring_1aar": -0.00746
+   },
+   "bransjetall": []
+  },
+  {
+   "id": "eiendom",
+   "navn": "Eiendom",
+   "antall": 6,
+   "med_tall": 3,
+   "verdsatt": 0,
+   "markedsverdi_mrd": 37.9,
+   "sektor": "Eiendom",
+   "regel": "Real Estate",
+   "tall": "leieinntekter, eiendomsverdi, netto yield i verdivurderingen, ledighet, gjenværende leietid, rentesikring, NAV (EPRA NTA); utviklere: prosjektene og tomtene",
+   "multipler": "P/kontantinntjening",
+   "metode": "NAV: eiendomsverdiene vurdert mot egen yield, minus gjeld og utsatt skatt slik markedet priser den; kontantinntjening og implisitt yield som kontroll; prosjekter og tomter: verdien når de er ferdige, minus det som gjenstår å bruke",
+   "hviler_paa": "yield, renter, ledighet",
+   "median": {
+    "ev_ebitda": null,
+    "p_e": 7.219,
+    "pris_bok": null,
+    "ebitda_margin": null,
+    "ek_avkastning": 0.05192,
+    "kursendring_1aar": -0.006105
+   },
+   "bransjetall": []
+  },
+  {
+   "id": "forbruk",
+   "navn": "Forbruk",
+   "antall": 17,
+   "med_tall": 11,
+   "verdsatt": 0,
+   "markedsverdi_mrd": 64.5,
+   "sektor": "Forbruksvarer, Forsyning",
+   "regel": "Forbruksvarer",
+   "tall": "vekst i sammenlignbare butikker, antall butikker, bruttomargin; fly: setekapasitet, kabinfaktor, inntekt og kostnad per setekilometer, drivstoff; bolig: boliger solgt og i produksjon, tomtebanken",
+   "multipler": "EV/EBITDA",
+   "metode": "DCF av fri kontantstrøm; boligbyggere: prosjektene og tomtebanken",
+   "hviler_paa": "volum, bruttomargin, kostnader og leie",
+   "median": {
+    "ev_ebitda": 8.235,
+    "p_e": 20.18,
+    "pris_bok": null,
+    "ebitda_margin": 0.07045,
+    "ek_avkastning": 0.08379,
+    "kursendring_1aar": -0.06103
+   },
+   "bransjetall": []
+  },
+  {
+   "id": "sjomat",
+   "navn": "Sjømat",
+   "antall": 19,
+   "med_tall": 7,
+   "verdsatt": 1,
+   "markedsverdi_mrd": 288.9,
+   "sektor": "Konsumvarer",
+   "regel": "Farming, Fishing",
+   "tall": "slaktevolum per region, EBIT per kg (selskapets eget), kostnad per kg, biomasse, konsesjoner",
+   "multipler": "EV per tonn slaktet",
+   "metode": "DCF del for del, bygd på slaktevolum og EBIT per kg",
+   "hviler_paa": "laksepris, kostnad per kg, volum",
+   "median": {
+    "ev_ebitda": 12.98,
+    "p_e": 36.11,
+    "pris_bok": null,
+    "ebitda_margin": 0.1774,
+    "ek_avkastning": 0.05142,
+    "kursendring_1aar": -0.1096
+   },
+   "bransjetall": [
+    {
+     "tittel": "Salgspris og kostnad per kilo laks",
+     "tekst": "Snittprisen oppdretterne i Norge fikk per kilo solgt laks, og hva det kostet dem per kilo. Avstanden mellom linjene er det de tjente per kilo.",
+     "enhet": "kr per kg",
+     "format": "kr",
+     "serier": [
+      {
+       "navn": "Salgspris",
+       "punkter": [
+        [
+         1986,
+         34.72
+        ],
+        [
+         1987,
+         38.13
+        ],
+        [
+         1988,
+         36.43
+        ],
+        [
+         1989,
+         31.03
+        ],
+        [
+         1990,
+         29.26
+        ],
+        [
+         1991,
+         27.92
+        ],
+        [
+         1992,
+         29.73
+        ],
+        [
+         1993,
+         27.76
+        ],
+        [
+         1994,
+         27.88
+        ],
+        [
+         1995,
+         23.08
+        ],
+        [
+         1996,
+         20.35
+        ],
+        [
+         1997,
+         20.53
+        ],
+        [
+         1998,
+         21.25
+        ],
+        [
+         1999,
+         21.62
+        ],
+        [
+         2000,
+         25.54
+        ],
+        [
+         2001,
+         18.73
+        ],
+        [
+         2002,
+         17.06
+        ],
+        [
+         2003,
+         16.4
+        ],
+        [
+         2004,
+         18.33
+        ],
+        [
+         2005,
+         21.62
+        ],
+        [
+         2006,
+         26.18
+        ],
+        [
+         2007,
+         21.26
+        ],
+        [
+         2008,
+         22.16
+        ],
+        [
+         2009,
+         25.02
+        ],
+        [
+         2010,
+         31.43
+        ],
+        [
+         2011,
+         25.81
+        ],
+        [
+         2012,
+         22.93
+        ],
+        [
+         2013,
+         33.13
+        ],
+        [
+         2014,
+         33.19
+        ],
+        [
+         2015,
+         34.57
+        ],
+        [
+         2016,
+         51.02
+        ],
+        [
+         2017,
+         50.51
+        ],
+        [
+         2018,
+         50.25
+        ],
+        [
+         2019,
+         50.28
+        ],
+        [
+         2020,
+         47.21
+        ],
+        [
+         2021,
+         48.38
+        ],
+        [
+         2022,
+         63.69
+        ],
+        [
+         2023,
+         69.22
+        ],
+        [
+         2024,
+         68.26
+        ],
+        [
+         2025,
+         61.31
+        ]
+       ]
+      },
+      {
+       "navn": "Kostnad",
+       "punkter": [
+        [
+         1986,
+         36.94
+        ],
+        [
+         1987,
+         34.45
+        ],
+        [
+         1988,
+         30.77
+        ],
+        [
+         1989,
+         30.83
+        ],
+        [
+         1990,
+         31.51
+        ],
+        [
+         1991,
+         33.29
+        ],
+        [
+         1992,
+         30.58
+        ],
+        [
+         1993,
+         25.9
+        ],
+        [
+         1994,
+         22.74
+        ],
+        [
+         1995,
+         20.93
+        ],
+        [
+         1996,
+         19.06
+        ],
+        [
+         1997,
+         18.53
+        ],
+        [
+         1998,
+         18.49
+        ],
+        [
+         1999,
+         18.51
+        ],
+        [
+         2000,
+         17.42
+        ],
+        [
+         2001,
+         17.34
+        ],
+        [
+         2002,
+         18.82
+        ],
+        [
+         2003,
+         18.46
+        ],
+        [
+         2004,
+         17.58
+        ],
+        [
+         2005,
+         16.19
+        ],
+        [
+         2006,
+         16.83
+        ],
+        [
+         2007,
+         18.16
+        ],
+        [
+         2008,
+         20.98
+        ],
+        [
+         2009,
+         20.11
+        ],
+        [
+         2010,
+         22.87
+        ],
+        [
+         2011,
+         22.18
+        ],
+        [
+         2012,
+         21.98
+        ],
+        [
+         2013,
+         25.33
+        ],
+        [
+         2014,
+         25.83
+        ],
+        [
+         2015,
+         29.1
+        ],
+        [
+         2016,
+         33.86
+        ],
+        [
+         2017,
+         33.84
+        ],
+        [
+         2018,
+         33.88
+        ],
+        [
+         2019,
+         38.26
+        ],
+        [
+         2020,
+         40.15
+        ],
+        [
+         2021,
+         41.65
+        ],
+        [
+         2022,
+         49.12
+        ],
+        [
+         2023,
+         64.68
+        ],
+        [
+         2024,
+         64.64
+        ],
+        [
+         2025,
+         61.79
+        ]
+       ]
+      }
+     ],
+     "note": "Hele landet. Salgsprisen gjelder laks (1986–1994 også regnbueørret), kostnaden all fisk i utvalget. Fra 2023 er utvalget påvirket av omorganiseringene før grunnrenteskatten.",
+     "kilde": {
+      "navn": "Fiskeridirektoratet, lønnsomhetsundersøkelsen for laks og regnbueørret",
+      "url": "https://www.fiskeridir.no/statistikk-tall-og-analyse/data-og-statistikk-om-akvakultur/lonnsomhetsundersokelse-for-laks-og-regnbueorret",
+      "oppdatert": "2026-11-23"
+     }
+    },
+    {
+     "tittel": "Driftsmarginen i oppdrett",
+     "tekst": "Driftsmarginen for oppdretterne i Fiskeridirektoratets undersøkelse, per år.",
+     "enhet": "prosent",
+     "format": "prosent",
+     "serier": [
+      {
+       "navn": "Driftsmargin",
+       "punkter": [
+        [
+         1986,
+         0.1353
+        ],
+        [
+         1987,
+         0.2382
+        ],
+        [
+         1988,
+         0.2277
+        ],
+        [
+         1989,
+         0.0257
+        ],
+        [
+         1990,
+         0.0656
+        ],
+        [
+         1991,
+         -0.0277
+        ],
+        [
+         1992,
+         0.0859
+        ],
+        [
+         1993,
+         0.1382
+        ],
+        [
+         1994,
+         0.2242
+        ],
+        [
+         1995,
+         0.1426
+        ],
+        [
+         1996,
+         0.0376
+        ],
+        [
+         1997,
+         0.0775
+        ],
+        [
+         1998,
+         0.1345
+        ],
+        [
+         1999,
+         0.2091
+        ],
+        [
+         2000,
+         0.2865
+        ],
+        [
+         2001,
+         0.0366
+        ],
+        [
+         2002,
+         -0.0802
+        ],
+        [
+         2003,
+         -0.0563
+        ],
+        [
+         2004,
+         0.0786
+        ],
+        [
+         2005,
+         0.23
+        ],
+        [
+         2006,
+         0.3001
+        ],
+        [
+         2007,
+         0.1339
+        ],
+        [
+         2008,
+         0.1015
+        ],
+        [
+         2009,
+         0.2086
+        ],
+        [
+         2010,
+         0.3286
+        ],
+        [
+         2011,
+         0.1643
+        ],
+        [
+         2012,
+         0.0648
+        ],
+        [
+         2013,
+         0.2644
+        ],
+        [
+         2014,
+         0.254
+        ],
+        [
+         2015,
+         0.1944
+        ],
+        [
+         2016,
+         0.3602
+        ],
+        [
+         2017,
+         0.3389
+        ],
+        [
+         2018,
+         0.3244
+        ],
+        [
+         2019,
+         0.2761
+        ],
+        [
+         2020,
+         0.1705
+        ],
+        [
+         2021,
+         0.1803
+        ],
+        [
+         2022,
+         0.2908
+        ],
+        [
+         2023,
+         0.1829
+        ],
+        [
+         2024,
+         0.1089
+        ],
+        [
+         2025,
+         0.0531
+        ]
+       ]
+      }
+     ],
+     "note": "Fra 2023 er utvalget påvirket av omorganiseringene før grunnrenteskatten.",
+     "kilde": {
+      "navn": "Fiskeridirektoratet, lønnsomhetsundersøkelsen for laks og regnbueørret",
+      "url": "https://www.fiskeridir.no/statistikk-tall-og-analyse/data-og-statistikk-om-akvakultur/lonnsomhetsundersokelse-for-laks-og-regnbueorret",
+      "oppdatert": "2026-11-23"
+     }
+    },
+    {
+     "tittel": "Eksportprisen for fersk laks",
+     "tekst": "Snittprisen per kilo for eksport av fersk oppalen laks fra Norge, veid med volumet, per år.",
+     "enhet": "kr per kg",
+     "format": "kr",
+     "serier": [
+      {
+       "navn": "Eksportpris",
+       "punkter": [
+        [
+         2000,
+         31.67
+        ],
+        [
+         2001,
+         25.84
+        ],
+        [
+         2002,
+         23.36
+        ],
+        [
+         2003,
+         21.2
+        ],
+        [
+         2004,
+         22.46
+        ],
+        [
+         2005,
+         26.31
+        ],
+        [
+         2006,
+         31.88
+        ],
+        [
+         2007,
+         26.49
+        ],
+        [
+         2008,
+         26.94
+        ],
+        [
+         2009,
+         30.74
+        ],
+        [
+         2010,
+         37.49
+        ],
+        [
+         2011,
+         31.97
+        ],
+        [
+         2012,
+         27.63
+        ],
+        [
+         2013,
+         39.7
+        ],
+        [
+         2014,
+         41.03
+        ],
+        [
+         2015,
+         42.89
+        ],
+        [
+         2016,
+         60.06
+        ],
+        [
+         2017,
+         60.33
+        ],
+        [
+         2018,
+         60.74
+        ],
+        [
+         2019,
+         60.09
+        ],
+        [
+         2020,
+         56.37
+        ],
+        [
+         2021,
+         58.76
+        ],
+        [
+         2022,
+         78.68
+        ],
+        [
+         2023,
+         92.57
+        ],
+        [
+         2024,
+         89.63
+        ],
+        [
+         2025,
+         79.81
+        ]
+       ]
+      }
+     ],
+     "note": "2026 er ikke med før året er omme (47 uker så langt).",
+     "kilde": {
+      "navn": "SSB, tabell 03024",
+      "url": "https://www.ssb.no/statbank/table/03024",
+      "oppdatert": "2026-11-25"
+     }
+    }
+   ]
+  },
+  {
+   "id": "konsum",
+   "navn": "Mat og merkevarer",
+   "antall": 4,
+   "med_tall": 3,
+   "verdsatt": 0,
+   "markedsverdi_mrd": 1.5,
+   "sektor": "Konsumvarer",
+   "regel": "Food Products, Personal Products",
+   "tall": "organisk vekst fordelt på pris og volum, bruttomargin, margin per segment",
+   "multipler": "EV/EBITDA",
+   "metode": "DCF av fri kontantstrøm; summen av delene når selskapet er en portefølje av virksomheter",
+   "hviler_paa": "pris og volum, råvarekost, margin",
+   "median": {
+    "ev_ebitda": null,
+    "p_e": null,
+    "pris_bok": null,
+    "ebitda_margin": -0.2867,
+    "ek_avkastning": null,
+    "kursendring_1aar": -0.4055
+   },
+   "bransjetall": []
+  },
+  {
+   "id": "teknologi",
+   "navn": "Teknologi",
+   "antall": 25,
+   "med_tall": 19,
+   "verdsatt": 0,
+   "markedsverdi_mrd": 162.0,
+   "sektor": "Teknologi, Telekommunikasjon",
+   "regel": "Teknologi, og Telecommunications Equipment",
+   "tall": "gjentakende inntekter, organisk vekst, kundefrafall, balanseført utvikling; IT-tjenester: konsulenter, utnyttelse, timepris",
+   "multipler": "FCF-yield",
+   "metode": "DCF der vekst og margin går mot et modent nivå; balanseført utvikling regnes som investering",
+   "hviler_paa": "hvor lenge veksten varer, margin i moden fase",
+   "median": {
+    "ev_ebitda": 17.55,
+    "p_e": 21.32,
+    "pris_bok": null,
+    "ebitda_margin": 0.08147,
+    "ek_avkastning": 0.01942,
+    "kursendring_1aar": -0.13
+   },
+   "bransjetall": []
+  },
+  {
+   "id": "telekom",
+   "navn": "Telekom",
+   "antall": 1,
+   "med_tall": 1,
+   "verdsatt": 0,
+   "markedsverdi_mrd": 183.6,
+   "sektor": "Telekommunikasjon",
+   "regel": "Telecommunications Services",
+   "tall": "abonnenter, inntekt per abonnent, kundefrafall, investeringer, spektrum",
+   "multipler": "FCF-yield",
+   "metode": "DCF av EBITDA minus investeringer, per land når selskapet er i flere (summen av delene)",
+   "hviler_paa": "inntekt per abonnent, investeringsnivå",
+   "median": {
+    "ev_ebitda": null,
+    "p_e": null,
+    "pris_bok": null,
+    "ebitda_margin": null,
+    "ek_avkastning": null,
+    "kursendring_1aar": null
+   },
+   "bransjetall": []
+  },
+  {
+   "id": "bioteknologi",
+   "navn": "Bioteknologi",
+   "antall": 6,
+   "med_tall": 4,
+   "verdsatt": 0,
+   "markedsverdi_mrd": 5.4,
+   "sektor": "Helse",
+   "regel": "Biotechnology, når selskapet utvikler legemidler i klinisk fase etter egen beskrivelse",
+   "tall": "kandidatene med fase og neste milepæl, partneravtalene (milepæler og royalty), kontanter, kontantforbruk, måneder til pengene er brukt opp",
+   "multipler": "EV",
+   "metode": "Risikojustert nåverdi per kandidat i klinisk fase: inntektene og kostnadene i hver fase ganget med sannsynligheten for å nå fasen; felleskostnadene som ikke hører til en kandidat, trukket fra som nåverdi; prekliniske kandidater uten verdi utenom inngåtte avtaler; pluss kontanter og fremførbart underskudd",
+   "hviler_paa": "sannsynligheten per fase, toppsalg, tid til markedet",
+   "median": {
+    "ev_ebitda": null,
+    "p_e": null,
+    "pris_bok": null,
+    "ebitda_margin": null,
+    "ek_avkastning": null,
+    "kursendring_1aar": 0.511
+   },
+   "bransjetall": []
+  },
+  {
+   "id": "helse",
+   "navn": "Helse",
+   "antall": 13,
+   "med_tall": 9,
+   "verdsatt": 0,
+   "markedsverdi_mrd": 14.4,
+   "sektor": "Helse",
+   "regel": "resten av Helse",
+   "tall": "vekst per produkt og marked, bruttomargin, forskning og utvikling",
+   "multipler": "EV/EBIT",
+   "metode": "DCF av fri kontantstrøm",
+   "hviler_paa": "vekst, margin, godkjenninger",
+   "median": {
+    "ev_ebitda": 23.57,
+    "p_e": 43.02,
+    "pris_bok": null,
+    "ebitda_margin": 0.02931,
+    "ek_avkastning": null,
+    "kursendring_1aar": -0.02985
+   },
+   "bransjetall": []
+  },
+  {
+   "id": "ravarer",
+   "navn": "Råvarer",
+   "antall": 9,
+   "med_tall": 6,
+   "verdsatt": 0,
+   "markedsverdi_mrd": 263.3,
+   "sektor": "Råvarer",
+   "regel": "resten av Råvarer",
+   "tall": "produksjon og kapasitet, oppnådd pris, kostnad per tonn (energi og innsatsvarer), energikontraktene",
+   "multipler": "EV/EBIT",
+   "metode": "DCF med volum, pris og kostnad per tonn; for råvarer med børspris en prisbane (terminprisene, så en langsiktig pris), ellers prisen ut fra selskapets egne priser gjennom syklusen; EBITDA midt i syklusen som kontroll",
+   "hviler_paa": "råvarepris, energikost, syklus",
+   "median": {
+    "ev_ebitda": 6.159,
+    "p_e": 13.71,
+    "pris_bok": null,
+    "ebitda_margin": 0.1189,
+    "ek_avkastning": 0.06272,
+    "kursendring_1aar": 0.168
+   },
+   "bransjetall": []
+  },
+  {
+   "id": "gruve",
+   "navn": "Gruve",
+   "antall": 6,
+   "med_tall": 1,
+   "verdsatt": 0,
+   "markedsverdi_mrd": 1.0,
+   "sektor": "Råvarer",
+   "regel": "General Mining, Gold Mining",
+   "tall": "ressurser og reserver (JORC eller NI 43-101), hvor langt studiene er kommet, investeringsbehovet, kontanter, kontantforbruk",
+   "multipler": "EV per tonn eller unse i ressursen",
+   "metode": "Gruveplanen i selskapets egen studie regnet om med vår prisbane og vårt avkastningskrav, uten vekting, med hvor langt studien er kommet ved siden av, og finansieringen med kontantbanen (under); uten studie: kontanter og hvor lenge de rekker",
+   "hviler_paa": "metallpris, investeringer, finansiering",
+   "median": {
+    "ev_ebitda": null,
+    "p_e": null,
+    "pris_bok": null,
+    "ebitda_margin": null,
+    "ek_avkastning": null,
+    "kursendring_1aar": -0.4904
+   },
+   "bransjetall": []
+  },
+  {
+   "id": "kraft",
+   "navn": "Kraft",
+   "antall": 4,
+   "med_tall": 2,
+   "verdsatt": 0,
+   "markedsverdi_mrd": 19.5,
+   "sektor": "Forsyning, Finans",
+   "regel": "Alternative og Conventional Electricity, når selskapet produserer kraft selv",
+   "tall": "produksjon (GWh), kapasitet (MW, egen andel), oppnådd kraftpris, avtalene per anlegg, prosjektgjelden og partnernes andel, prosjektene per fase",
+   "multipler": "EV per MW i drift (egen andel, per teknologi)",
+   "metode": "DCF per kraftverk over levetiden, med avtalene, prosjektgjelden og partnernes andel per anlegg; prosjekter i bygging med investeringene som gjenstår; utviklingsporteføljen per MW etter fase",
+   "hviler_paa": "produksjon, kraftpris og kontrakter, levetid",
+   "median": {
+    "ev_ebitda": null,
+    "p_e": null,
+    "pris_bok": null,
+    "ebitda_margin": null,
+    "ek_avkastning": null,
+    "kursendring_1aar": -0.0647
+   },
+   "bransjetall": []
+  }
+ ]
+}
