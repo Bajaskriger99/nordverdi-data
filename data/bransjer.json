@@ -1,5 +1,5 @@
 {
- "laget": "2026-11-28",
+ "laget": "2026-11-29",
  "typer": [
   {
    "id": "olje_gass",
@@ -20,473 +20,9 @@
     "pris_bok": null,
     "ebitda_margin": 0.5142,
     "ek_avkastning": 0.07753,
-    "kursendring_1aar": 0.337
+    "kursendring_1aar": 0.2745
    },
    "bransjetall": [
-    {
-     "tittel": "Produksjonen på norsk sokkel",
-     "tekst": "Netto produksjon fra alle felt per år, i millioner standard kubikkmeter oljeekvivalenter.",
-     "enhet": "mill. Sm³ o.e.",
-     "format": "tall",
-     "serier": [
-      {
-       "navn": "Olje, NGL og kondensat",
-       "punkter": [
-        [
-         1971,
-         0.4
-        ],
-        [
-         1972,
-         1.9
-        ],
-        [
-         1973,
-         1.9
-        ],
-        [
-         1974,
-         2.0
-        ],
-        [
-         1975,
-         11.0
-        ],
-        [
-         1976,
-         16.2
-        ],
-        [
-         1977,
-         16.6
-        ],
-        [
-         1978,
-         20.7
-        ],
-        [
-         1979,
-         23.6
-        ],
-        [
-         1980,
-         30.7
-        ],
-        [
-         1981,
-         29.7
-        ],
-        [
-         1982,
-         30.9
-        ],
-        [
-         1983,
-         38.4
-        ],
-        [
-         1984,
-         43.8
-        ],
-        [
-         1985,
-         47.8
-        ],
-        [
-         1986,
-         52.7
-        ],
-        [
-         1987,
-         61.1
-        ],
-        [
-         1988,
-         69.6
-        ],
-        [
-         1989,
-         90.9
-        ],
-        [
-         1990,
-         99.6
-        ],
-        [
-         1991,
-         113.5
-        ],
-        [
-         1992,
-         129.0
-        ],
-        [
-         1993,
-         137.8
-        ],
-        [
-         1994,
-         155.8
-        ],
-        [
-         1995,
-         167.9
-        ],
-        [
-         1996,
-         187.5
-        ],
-        [
-         1997,
-         189.4
-        ],
-        [
-         1998,
-         181.2
-        ],
-        [
-         1999,
-         181.2
-        ],
-        [
-         2000,
-         193.8
-        ],
-        [
-         2001,
-         197.5
-        ],
-        [
-         2002,
-         192.8
-        ],
-        [
-         2003,
-         188.7
-        ],
-        [
-         2004,
-         185.1
-        ],
-        [
-         2005,
-         171.9
-        ],
-        [
-         2006,
-         160.9
-        ],
-        [
-         2007,
-         148.0
-        ],
-        [
-         2008,
-         143.5
-        ],
-        [
-         2009,
-         136.4
-        ],
-        [
-         2010,
-         124.1
-        ],
-        [
-         2011,
-         118.4
-        ],
-        [
-         2012,
-         111.6
-        ],
-        [
-         2013,
-         106.6
-        ],
-        [
-         2014,
-         109.5
-        ],
-        [
-         2015,
-         112.9
-        ],
-        [
-         2016,
-         116.2
-        ],
-        [
-         2017,
-         114.4
-        ],
-        [
-         2018,
-         107.4
-        ],
-        [
-         2019,
-         100.9
-        ],
-        [
-         2020,
-         116.6
-        ],
-        [
-         2021,
-         117.7
-        ],
-        [
-         2022,
-         110.4
-        ],
-        [
-         2023,
-         117.3
-        ],
-        [
-         2024,
-         116.4
-        ],
-        [
-         2025,
-         118.7
-        ]
-       ]
-      },
-      {
-       "navn": "Gass",
-       "punkter": [
-        [
-         1971,
-         0.0
-        ],
-        [
-         1972,
-         0.0
-        ],
-        [
-         1973,
-         0.0
-        ],
-        [
-         1974,
-         0.0
-        ],
-        [
-         1975,
-         0.0
-        ],
-        [
-         1976,
-         0.0
-        ],
-        [
-         1977,
-         2.7
-        ],
-        [
-         1978,
-         14.2
-        ],
-        [
-         1979,
-         20.7
-        ],
-        [
-         1980,
-         25.1
-        ],
-        [
-         1981,
-         25.0
-        ],
-        [
-         1982,
-         24.0
-        ],
-        [
-         1983,
-         23.6
-        ],
-        [
-         1984,
-         26.0
-        ],
-        [
-         1985,
-         26.2
-        ],
-        [
-         1986,
-         26.1
-        ],
-        [
-         1987,
-         28.2
-        ],
-        [
-         1988,
-         28.3
-        ],
-        [
-         1989,
-         28.7
-        ],
-        [
-         1990,
-         25.5
-        ],
-        [
-         1991,
-         25.0
-        ],
-        [
-         1992,
-         25.8
-        ],
-        [
-         1993,
-         24.8
-        ],
-        [
-         1994,
-         26.8
-        ],
-        [
-         1995,
-         27.8
-        ],
-        [
-         1996,
-         37.4
-        ],
-        [
-         1997,
-         42.9
-        ],
-        [
-         1998,
-         44.2
-        ],
-        [
-         1999,
-         48.5
-        ],
-        [
-         2000,
-         49.8
-        ],
-        [
-         2001,
-         54.0
-        ],
-        [
-         2002,
-         65.6
-        ],
-        [
-         2003,
-         73.0
-        ],
-        [
-         2004,
-         79.3
-        ],
-        [
-         2005,
-         85.8
-        ],
-        [
-         2006,
-         88.7
-        ],
-        [
-         2007,
-         90.3
-        ],
-        [
-         2008,
-         100.1
-        ],
-        [
-         2009,
-         104.2
-        ],
-        [
-         2010,
-         107.0
-        ],
-        [
-         2011,
-         101.3
-        ],
-        [
-         2012,
-         114.7
-        ],
-        [
-         2013,
-         108.7
-        ],
-        [
-         2014,
-         108.3
-        ],
-        [
-         2015,
-         117.0
-        ],
-        [
-         2016,
-         116.8
-        ],
-        [
-         2017,
-         124.7
-        ],
-        [
-         2018,
-         122.2
-        ],
-        [
-         2019,
-         115.2
-        ],
-        [
-         2020,
-         112.3
-        ],
-        [
-         2021,
-         115.2
-        ],
-        [
-         2022,
-         124.2
-        ],
-        [
-         2023,
-         117.3
-        ],
-        [
-         2024,
-         126.2
-        ],
-        [
-         2025,
-         121.8
-        ]
-       ]
-      }
-     ],
-     "note": "Gassen er regnet om med 1 000 Sm³ gass = 1 Sm³ o.e. 2026 er ikke med før året er omme.",
-     "kilde": {
-      "navn": "Sokkeldirektoratet, FactPages (produksjon per felt og år)",
-      "url": "https://factpages.sodir.no/public?/Factpages/external/tableview/field_production_yearly&rs:Command=Render&rc:Toolbar=false&rc:Parameters=f&IpAddress=not_used&CultureCode=en&rs:Format=CSV&Top100=false",
-      "oppdatert": "2026-11-24"
-     }
-    },
     {
      "tittel": "Oljeprisen",
      "tekst": "Snittprisen på råolje per år, i dollar per fat. Fra 2026 er tallene SSBs anslag, ikke målt.",
@@ -664,221 +200,6 @@
      "kilde": {
       "navn": "SSB, tabell 12880",
       "url": "https://www.ssb.no/statbank/table/12880",
-      "oppdatert": "2026-11-25"
-     }
-    },
-    {
-     "tittel": "Gassprisen fra norsk sokkel",
-     "tekst": "Eksportverdien av naturgass delt på salgsgassen fra alle felt, i kroner per standard kubikkmeter. Prisen er regnet, ikke oppgitt, og er et snitt for året.",
-     "enhet": "kr per Sm³",
-     "format": "kr",
-     "serier": [
-      {
-       "navn": "Regnet pris",
-       "punkter": [
-        [
-         1977,
-         0.31
-        ],
-        [
-         1978,
-         0.34
-        ],
-        [
-         1979,
-         0.35
-        ],
-        [
-         1980,
-         0.51
-        ],
-        [
-         1981,
-         0.68
-        ],
-        [
-         1982,
-         0.9
-        ],
-        [
-         1983,
-         0.98
-        ],
-        [
-         1984,
-         1.03
-        ],
-        [
-         1985,
-         1.12
-        ],
-        [
-         1986,
-         0.94
-        ],
-        [
-         1987,
-         0.59
-        ],
-        [
-         1988,
-         0.52
-        ],
-        [
-         1989,
-         0.49
-        ],
-        [
-         1990,
-         0.55
-        ],
-        [
-         1991,
-         0.65
-        ],
-        [
-         1992,
-         0.56
-        ],
-        [
-         1993,
-         0.59
-        ],
-        [
-         1994,
-         0.53
-        ],
-        [
-         1995,
-         0.55
-        ],
-        [
-         1996,
-         0.56
-        ],
-        [
-         1997,
-         0.64
-        ],
-        [
-         1998,
-         0.62
-        ],
-        [
-         1999,
-         0.53
-        ],
-        [
-         2000,
-         0.96
-        ],
-        [
-         2001,
-         1.13
-        ],
-        [
-         2002,
-         0.91
-        ],
-        [
-         2003,
-         0.85
-        ],
-        [
-         2004,
-         0.93
-        ],
-        [
-         2005,
-         1.2
-        ],
-        [
-         2006,
-         1.66
-        ],
-        [
-         2007,
-         1.49
-        ],
-        [
-         2008,
-         2.13
-        ],
-        [
-         2009,
-         1.59
-        ],
-        [
-         2010,
-         1.49
-        ],
-        [
-         2011,
-         1.98
-        ],
-        [
-         2012,
-         2.2
-        ],
-        [
-         2013,
-         2.29
-        ],
-        [
-         2014,
-         2.06
-        ],
-        [
-         2015,
-         1.89
-        ],
-        [
-         2016,
-         1.38
-        ],
-        [
-         2017,
-         1.63
-        ],
-        [
-         2018,
-         2.17
-        ],
-        [
-         2019,
-         1.55
-        ],
-        [
-         2020,
-         1.05
-        ],
-        [
-         2021,
-         4.96
-        ],
-        [
-         2022,
-         11.34
-        ],
-        [
-         2023,
-         5.35
-        ],
-        [
-         2024,
-         4.4
-        ],
-        [
-         2025,
-         4.69
-        ]
-       ]
-      }
-     ],
-     "note": "Eksportverdien er fra SSB (tabell 08800), salgsgassen fra Sokkeldirektoratet.",
-     "kilde": {
-      "navn": "SSB, tabell 08800, og Sokkeldirektoratet",
-      "url": "https://www.ssb.no/statbank/table/08800",
       "oppdatert": "2026-11-25"
      }
     },
@@ -1437,7 +758,7 @@
     "pris_bok": null,
     "ebitda_margin": 0.4718,
     "ek_avkastning": 0.1174,
-    "kursendring_1aar": 0.307
+    "kursendring_1aar": 0.2198
    },
    "bransjetall": []
   },
@@ -1460,7 +781,7 @@
     "pris_bok": null,
     "ebitda_margin": 0.1034,
     "ek_avkastning": 0.09256,
-    "kursendring_1aar": 0.05635
+    "kursendring_1aar": 0.06005
    },
    "bransjetall": []
   },
@@ -1483,7 +804,7 @@
     "pris_bok": null,
     "ebitda_margin": -0.4811,
     "ek_avkastning": -0.7459,
-    "kursendring_1aar": -0.1764
+    "kursendring_1aar": -0.1649
    },
    "bransjetall": []
   },
@@ -1506,7 +827,7 @@
     "pris_bok": null,
     "ebitda_margin": 0.49,
     "ek_avkastning": 0.1258,
-    "kursendring_1aar": 0.4188
+    "kursendring_1aar": 0.4916
    },
    "bransjetall": []
   },
@@ -1529,7 +850,7 @@
     "pris_bok": null,
     "ebitda_margin": 0.07834,
     "ek_avkastning": 0.08996,
-    "kursendring_1aar": 0.3075
+    "kursendring_1aar": 0.1224
    },
    "bransjetall": []
   },
@@ -1552,7 +873,7 @@
     "pris_bok": 1.169,
     "ebitda_margin": null,
     "ek_avkastning": 0.098,
-    "kursendring_1aar": 0.08811
+    "kursendring_1aar": 0.05511
    },
    "bransjetall": [
     {
@@ -1937,7 +1258,7 @@
     "pris_bok": 4.824,
     "ebitda_margin": null,
     "ek_avkastning": 0.325,
-    "kursendring_1aar": 0.02746
+    "kursendring_1aar": 0.03154
    },
    "bransjetall": []
   },
@@ -1960,7 +1281,7 @@
     "pris_bok": null,
     "ebitda_margin": 0.1382,
     "ek_avkastning": 0.04804,
-    "kursendring_1aar": -0.03274
+    "kursendring_1aar": 0.01156
    },
    "bransjetall": []
   },
@@ -1983,7 +1304,7 @@
     "pris_bok": null,
     "ebitda_margin": 0.4854,
     "ek_avkastning": 0.1088,
-    "kursendring_1aar": -0.00746
+    "kursendring_1aar": -0.121
    },
    "bransjetall": []
   },
@@ -2006,7 +1327,7 @@
     "pris_bok": null,
     "ebitda_margin": null,
     "ek_avkastning": 0.05192,
-    "kursendring_1aar": -0.006105
+    "kursendring_1aar": -0.02042
    },
    "bransjetall": []
   },
@@ -2029,7 +1350,7 @@
     "pris_bok": null,
     "ebitda_margin": 0.07045,
     "ek_avkastning": 0.08379,
-    "kursendring_1aar": -0.06103
+    "kursendring_1aar": -0.1266
    },
    "bransjetall": []
   },
@@ -2052,7 +1373,7 @@
     "pris_bok": null,
     "ebitda_margin": 0.1774,
     "ek_avkastning": 0.05142,
-    "kursendring_1aar": -0.1096
+    "kursendring_1aar": -0.102
    },
    "bransjetall": [
     {
@@ -2722,7 +2043,7 @@
     "pris_bok": null,
     "ebitda_margin": -0.2867,
     "ek_avkastning": null,
-    "kursendring_1aar": -0.4055
+    "kursendring_1aar": -0.5223
    },
    "bransjetall": []
   },
@@ -2745,7 +2066,7 @@
     "pris_bok": null,
     "ebitda_margin": 0.08147,
     "ek_avkastning": 0.01942,
-    "kursendring_1aar": -0.13
+    "kursendring_1aar": -0.1972
    },
    "bransjetall": []
   },
@@ -2791,7 +2112,7 @@
     "pris_bok": null,
     "ebitda_margin": null,
     "ek_avkastning": null,
-    "kursendring_1aar": 0.511
+    "kursendring_1aar": 0.3643
    },
    "bransjetall": []
   },
@@ -2814,7 +2135,7 @@
     "pris_bok": null,
     "ebitda_margin": 0.02931,
     "ek_avkastning": null,
-    "kursendring_1aar": -0.02985
+    "kursendring_1aar": -0.0775
    },
    "bransjetall": []
   },
@@ -2837,7 +2158,7 @@
     "pris_bok": null,
     "ebitda_margin": 0.1189,
     "ek_avkastning": 0.06272,
-    "kursendring_1aar": 0.168
+    "kursendring_1aar": 0.1307
    },
    "bransjetall": []
   },
@@ -2860,7 +2181,7 @@
     "pris_bok": null,
     "ebitda_margin": null,
     "ek_avkastning": null,
-    "kursendring_1aar": -0.4904
+    "kursendring_1aar": -0.6212
    },
    "bransjetall": []
   },
@@ -2883,7 +2204,7 @@
     "pris_bok": null,
     "ebitda_margin": null,
     "ek_avkastning": null,
-    "kursendring_1aar": -0.0647
+    "kursendring_1aar": -0.07135
    },
    "bransjetall": []
   }
