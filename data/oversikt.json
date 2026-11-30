@@ -1,5 +1,5 @@
 {
- "laget": "2026-11-29",
+ "laget": "2026-11-30",
  "kursdato": "2026-11-27",
  "analysetyper": [
   {
@@ -7537,8 +7537,8 @@
    "grunnlag": "12 mnd",
    "status": "verdsatt",
    "utvalg": true,
-   "verdi_per_aksje": 282.3,
-   "verdi_mot_kurs": -0.3981,
+   "verdi_per_aksje": 318.6,
+   "verdi_mot_kurs": -0.3207,
    "kursendring_1aar": 0.9517,
    "kurs_1aar": [
     240.31,
@@ -24106,13 +24106,13 @@
    "analysetype": "rederi",
    "analysetype_navn": "Rederi",
    "grunnlag_tekst": "analysert fra bunnen",
-   "verdi_per_aksje": 282.3,
+   "verdi_per_aksje": 318.6,
    "kurs": 469.0,
-   "verdi_mot_kurs": -0.3981,
-   "spenn_lav": 182.9,
-   "spenn_hoy": 369.0,
+   "verdi_mot_kurs": -0.3207,
+   "spenn_lav": 206.0,
+   "spenn_hoy": 383.3,
    "spenn_navn": "scenarioene",
-   "usikkerhet": "høy",
+   "usikkerhet": "middels",
    "kurs_mot_spenn": "over"
   },
   {
