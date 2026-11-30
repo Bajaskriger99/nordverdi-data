@@ -18,7 +18,7 @@
     "ev_ebitda": 3.168,
     "p_e": 12.72,
     "pris_bok": null,
-    "ebitda_margin": 0.5142,
+    "ebitda_margin": 0.5232,
     "ek_avkastning": 0.07753,
     "kursendring_1aar": 0.2745
    },
@@ -848,9 +848,9 @@
     "ev_ebitda": 9.08,
     "p_e": 23.44,
     "pris_bok": null,
-    "ebitda_margin": 0.07834,
+    "ebitda_margin": 0.0806,
     "ek_avkastning": 0.08996,
-    "kursendring_1aar": 0.1351
+    "kursendring_1aar": 0.1224
    },
    "bransjetall": []
   },
@@ -2133,7 +2133,7 @@
     "ev_ebitda": 23.57,
     "p_e": 43.02,
     "pris_bok": null,
-    "ebitda_margin": 0.02931,
+    "ebitda_margin": 0.1046,
     "ek_avkastning": null,
     "kursendring_1aar": -0.0775
    },
@@ -2204,7 +2204,7 @@
     "pris_bok": null,
     "ebitda_margin": null,
     "ek_avkastning": null,
-    "kursendring_1aar": -0.07135
+    "kursendring_1aar": -0.07533
    },
    "bransjetall": []
   }

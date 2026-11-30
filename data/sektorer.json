@@ -13,12 +13,12 @@
     "antall": 150
    },
    "ebitda_margin": {
-    "verdi": 0.1186,
-    "antall": 127
+    "verdi": 0.1249,
+    "antall": 122
    },
    "ebit_margin": {
-    "verdi": 0.0639,
-    "antall": 145
+    "verdi": 0.07186,
+    "antall": 140
    },
    "ek_avkastning": {
     "verdi": 0.087,
@@ -115,12 +115,12 @@
      "antall": 34
     },
     "ebitda_margin": {
-     "verdi": 0.3538,
-     "antall": 29
+     "verdi": 0.3569,
+     "antall": 28
     },
     "ebit_margin": {
-     "verdi": 0.1088,
-     "antall": 35
+     "verdi": 0.1142,
+     "antall": 34
     },
     "ek_avkastning": {
      "verdi": 0.05441,
@@ -179,12 +179,12 @@
        "antall": 29
       },
       "ebitda_margin": {
-       "verdi": 0.442,
-       "antall": 24
+       "verdi": 0.4653,
+       "antall": 23
       },
       "ebit_margin": {
-       "verdi": 0.1283,
-       "antall": 30
+       "verdi": 0.1371,
+       "antall": 29
       },
       "ek_avkastning": {
        "verdi": 0.09823,
@@ -1063,12 +1063,12 @@
      "antall": 43
     },
     "ebitda_margin": {
-     "verdi": 0.1171,
-     "antall": 36
+     "verdi": 0.1181,
+     "antall": 35
     },
     "ebit_margin": {
-     "verdi": 0.07509,
-     "antall": 41
+     "verdi": 0.07878,
+     "antall": 40
     },
     "ek_avkastning": {
      "verdi": 0.1299,
@@ -1383,12 +1383,12 @@
        "antall": 8
       },
       "ebitda_margin": {
-       "verdi": 0.0806,
-       "antall": 7
+       "verdi": 0.08439,
+       "antall": 6
       },
       "ebit_margin": {
-       "verdi": -0.01674,
-       "antall": 8
+       "verdi": 0.05075,
+       "antall": 7
       },
       "ek_avkastning": {
        "verdi": -0.01634,
@@ -3312,12 +3312,12 @@
      "antall": 7
     },
     "ebitda_margin": {
-     "verdi": 0.1186,
-     "antall": 7
+     "verdi": 0.1187,
+     "antall": 6
     },
     "ebit_margin": {
-     "verdi": 0.06443,
-     "antall": 8
+     "verdi": 0.06925,
+     "antall": 7
     },
     "ek_avkastning": {
      "verdi": 0.0409,
@@ -3377,11 +3377,11 @@
       },
       "ebitda_margin": {
        "verdi": null,
-       "antall": 2
+       "antall": 1
       },
       "ebit_margin": {
        "verdi": null,
-       "antall": 2
+       "antall": 1
       },
       "ek_avkastning": {
        "verdi": null,
@@ -3835,7 +3835,7 @@
        "antall": 0
       },
       "kursendring_1aar": {
-       "verdi": -0.4195,
+       "verdi": -0.4041,
        "antall": 4
       }
      }
@@ -5062,12 +5062,12 @@
      "antall": 11
     },
     "ebitda_margin": {
-     "verdi": -1.733,
-     "antall": 8
+     "verdi": 0.06696,
+     "antall": 6
     },
     "ebit_margin": {
-     "verdi": 0.01027,
-     "antall": 10
+     "verdi": 0.02264,
+     "antall": 8
     },
     "ek_avkastning": {
      "verdi": -1.624,
@@ -5126,12 +5126,12 @@
        "antall": 9
       },
       "ebitda_margin": {
-       "verdi": -3.178,
-       "antall": 6
+       "verdi": 0.06696,
+       "antall": 4
       },
       "ebit_margin": {
-       "verdi": 0.01027,
-       "antall": 8
+       "verdi": 0.02264,
+       "antall": 6
       },
       "ek_avkastning": {
        "verdi": null,
