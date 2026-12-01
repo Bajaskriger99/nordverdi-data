@@ -1,8 +1,23 @@
 {
  "laget": "2026-12-01",
- "tittel": "Slik er det bygd",
- "ingress": "NordVerdi er fundamental analyse av de mest omsatte selskapene på Oslo Børs, og regnskapstall for resten av Oslo Børs, Euronext Expand og Euronext Growth. Tallene hentes fra selskapenes egne rapporter, hvert tall kan følges til siden det står på, og alt som er skjønn i en verdsettelse, er merket som skjønn.",
+ "tittel": "Om NordVerdi",
+ "overskrift": "Ingen vet hvor kursen går. Men du kan vite hva du kjøper.",
+ "ingress": "NordVerdi regner ut hva selskapene på Oslo Børs er verdt, fra selskapenes egne rapporter og etter faste regler. Du får et spenn for verdien, ikke et kursmål, og kan følge hvert tall tilbake til kilden.",
  "status": "Nå: 288 selskaper, 178 med regnskapstall og 12 verdsatt. Kurser per 01.12.2026. Vi analyserer selskapene i OBX-indeksen og noen til; de andre har regnskapstall og multipler, uten verdi.",
+ "lofter": [
+  {
+   "tittel": "Faste regler, ingen følelser",
+   "tekst": "Hvert selskap regnes etter de samme reglene for bransjen. Kursen og andres kursmål ser vi ikke på før verdien står."
+  },
+  {
+   "tittel": "Et spenn, ikke et kursmål",
+   "tekst": "Ingen kan spå framtiden. Derfor viser vi hva verdien blir hvis det går bedre eller verre, og hva kursen forutsetter."
+  },
+  {
+   "tittel": "Sjekk selv",
+   "tekst": "Hvert tall har kilde, skjønnet er merket, og du kan laste ned rapporten og Excel-modellen og endre forutsetningene."
+  }
+ ],
  "flyt": [
   {
    "steg": "Kildene",
@@ -22,7 +37,7 @@
   {
    "steg": "Verdsettelsen",
    "merke": "empiri",
-   "tekst": "En modell etter metoden for bransjen, med forutsetninger som bygger på empiri: avkastningskravet fra bransjens beta og markedsrentene, prisene fra terminkurver og forskning, og historikken over en hel syklus. Scenarioer og følsomhet viser hvor mye verdien flytter seg."
+   "tekst": "En modell etter metoden for bransjen, med forutsetninger som bygger på empiri. Verdien holdes mot selskapets egne tall: mål og veiledning, nedskrivningstesten og egne kjøp og salg. Kursen ses først når verdien står."
   },
   {
    "steg": "Det du får",
@@ -43,7 +58,7 @@
    "steg": [
     4
    ],
-   "tekst": "En annen agent leser verdsettelsen som en kritisk toppanalytiker i bransjen og leter etter feil i utregningene og i skjønnet."
+   "tekst": "En annen agent leser verdsettelsen som en kritisk toppanalytiker i bransjen, leter etter feil i utregningene og skjønnet og gir sitt eget spenn for verdien. Til slutt leses rapporten av en agent som en privatinvestor ville."
   },
   {
    "navn": "Regnet to ganger",
@@ -58,10 +73,152 @@
     3,
     4
    ],
-   "tekst": "Hver analyse fra bunnen legges fram og godkjennes to ganger: etter analysen og når verdien er ferdig."
+   "tekst": "Eieren av NordVerdi leser og godkjenner hver analyse fra bunnen to ganger: etter analysen og når verdien er ferdig."
+  }
+ ],
+ "spor": [
+  {
+   "navn": "Verdien",
+   "tekst": "Spennet og vår verdi per aksje på selskapssiden."
+  },
+  {
+   "navn": "Modellen",
+   "tekst": "Excel-modellen med ekte formler, som du kan endre."
+  },
+  {
+   "navn": "Tallene",
+   "tekst": "Regnskapet år for år. Klikk på et tall for å se hvor det står."
+  },
+  {
+   "navn": "Kilden",
+   "tekst": "Rapporten og siden tallet står på, med lenke til originalen."
   }
  ],
  "deler": [
+  {
+   "tittel": "Hva vi tror på",
+   "avsnitt": [
+    "Kursen svinger med nyheter, stemninger og hvem som kjøper og selger i dag. Verdien av et selskap er det selskapet tjener og betaler ut over mange år. Det er to forskjellige ting, og det er verdien du eier når du kjøper en aksje.",
+    "Verdien er et anslag, ikke et presist tall. Buffett skriver det selv om sitt eget selskap, og derfor viser vi et spenn og ikke ett tall."
+   ],
+   "punkter": null,
+   "lenke": null,
+   "sitat": {
+    "tekst": "Price is what you pay; value is what you get.",
+    "hvem": "Warren Buffett, som lærte det av Benjamin Graham",
+    "kilde": "brevet til aksjonærene i Berkshire Hathaway for 2008",
+    "url": "https://www.berkshirehathaway.com/letters/2008ltr.pdf"
+   },
+   "forskning": [
+    {
+     "navn": "Berkshire Hathaway, Owner's Manual: indre verdi er et anslag",
+     "url": "https://www.berkshirehathaway.com/owners.html"
+    }
+   ],
+   "figur": false,
+   "detalj": false
+  },
+  {
+   "tittel": "Ingen kan spå framtiden",
+   "avsnitt": [
+    "Mye skjer i verden som ingen har kontroll over, og ingen kan spå kursen, verken et menneske eller en datamaskin. Det som kan gjøres, er å lese alt selskapet selv har publisert, regne på det etter faste regler og vise hvor stor usikkerheten er.",
+    "Der er maskinene gode. Agentene leser årsrapportene, kvartalene og børsmeldingene, regner likt for hvert selskap og blir ikke redde eller grådige når kursen faller eller stiger. Forskningen peker samme vei: i 128 av 136 studier av vurderinger innen helse og atferd var faste regler like gode som eller bedre enn eksperter. Og da en AI-analytiker ble satt opp mot aksjeanalytikere, slo den de fleste av dem, men maskin og menneske sammen gjorde langt færre store feil.",
+    "Derfor kontrollerer agentene hverandre, og hver analyse legges fram for et menneske før den publiseres. Forskningen viser ikke at noen metode slår markedet, og det lover vi heller ikke."
+   ],
+   "punkter": null,
+   "lenke": null,
+   "sitat": null,
+   "forskning": [
+    {
+     "navn": "Grove mfl. (2000), Clinical versus mechanical prediction, Psychological Assessment",
+     "url": "https://doi.org/10.1037/1040-3590.12.1.19"
+    },
+    {
+     "navn": "Cao mfl. (2024), From Man vs. Machine to Man + Machine, Journal of Financial Economics",
+     "url": "https://doi.org/10.1016/j.jfineco.2024.103910"
+    }
+   ],
+   "figur": false,
+   "detalj": false
+  },
+  {
+   "tittel": "Hvorfor vi ikke bruker kursmål",
+   "avsnitt": [
+    "Meglerhusenes kursmål treffer dårlig. I en studie av nesten 500 000 kursmål i USA lå målet i snitt 24 % over kursen, og etter ett år var bare 38 % nådd. I snitt bommet målet med 45 %. En studie av 16 land, med Sverige, Danmark og Finland, fant det samme mønsteret.",
+    "Vi bruker derfor aldri kursmål eller konsensus, og vi regner verdien før vi ser på kursen. En verdi endres når vi finner noe i kildene, aldri fordi kursen har flyttet seg."
+   ],
+   "punkter": null,
+   "lenke": null,
+   "sitat": null,
+   "forskning": [
+    {
+     "navn": "Bradshaw, Brown og Huang (2013), Review of Accounting Studies",
+     "url": "https://doi.org/10.1007/s11142-012-9216-5"
+    },
+    {
+     "navn": "Bilinski, Lyssimachou og Walker (2013), The Accounting Review",
+     "url": "https://doi.org/10.2308/accr-50378"
+    }
+   ],
+   "figur": false,
+   "detalj": false
+  },
+  {
+   "tittel": "Fra verdien tilbake til kilden",
+   "avsnitt": [
+    "Det du får til slutt, er tall. Hvert av dem kan følges tilbake dit det kommer fra, og underveis kontrolleres de flere ganger."
+   ],
+   "punkter": null,
+   "lenke": null,
+   "sitat": null,
+   "forskning": null,
+   "figur": true,
+   "detalj": false
+  },
+  {
+   "tittel": "Vi måler oss selv",
+   "avsnitt": [
+    "Hver verdi vi har satt, står på selskapssiden med datoen, kursen den dagen og grunnen til at den ble endret. Gamle verdier slettes aldri, og ved en ny analyse arkiveres den forrige rapporten og modellen. Prognosene lagres også, så de kan holdes mot fasiten når årsrapportene kommer."
+   ],
+   "punkter": null,
+   "lenke": null,
+   "sitat": null,
+   "forskning": null,
+   "figur": false,
+   "detalj": false
+  },
+  {
+   "tittel": "Hva du kan bruke det til",
+   "avsnitt": null,
+   "punkter": [
+    "Forstå et selskap på få minutter med «Kort fortalt»: hva selskapet er, verdien mot kursen, de største risikoene og de neste hendelsene.",
+    "Se hva kursen forutsetter, og vurdere om du er enig.",
+    "Laste ned Excel-modellen, endre forutsetningene og se verdien regnes på nytt.",
+    "Sammenligne et selskap med de andre i samme sektor og bransje, og sektoren med hele børsen."
+   ],
+   "lenke": {
+    "tekst": "Se sektorene",
+    "til": "/sektorer"
+   },
+   "sitat": null,
+   "forskning": null,
+   "figur": false,
+   "detalj": false
+  },
+  {
+   "tittel": "Hva NordVerdi ikke er",
+   "avsnitt": null,
+   "punkter": [
+    "Ikke personlige råd om kjøp eller salg. Verdien er et anslag med usikkerhet, og scenarioene viser hvor stor den er.",
+    "Ikke teknisk analyse: kursmønstre og signaler er ikke med.",
+    "Ikke kursmål fra meglerhus eller konsensus."
+   ],
+   "lenke": null,
+   "sitat": null,
+   "forskning": null,
+   "figur": false,
+   "detalj": false
+  },
   {
    "tittel": "Bare primærkilder",
    "avsnitt": [
@@ -69,15 +226,23 @@
     "Vi bruker aldri aggregatorer, nyhetsartikler, meglerestimater eller konsensus. Klikk på et tall i historikken på en selskapsside, så ser du hvilken rapport og hvilken side det står på, med lenke til originalen."
    ],
    "punkter": null,
-   "lenke": null
+   "lenke": null,
+   "sitat": null,
+   "forskning": null,
+   "figur": false,
+   "detalj": true
   },
   {
    "tittel": "Samme tall i sektoren, modellen etter forretningsmodellen",
    "avsnitt": [
-    "Alle selskapene i en sektor får de samme nøkkeltallene og multiplene, så de kan sammenlignes. Hvordan et selskap verdsettes, følger av hvordan det tjener penger: selskapene er delt inn i 21 analysetyper etter forretningsmodellen, som bank, rederi, rigg og offshorefartøy, sjømat og olje og gass. Selskaper av samme type får de samme egne tallene og det samme utgangspunktet for verdsettelsen. Hvordan hver type verdsettes, står under «Analysetypene» lenger ned."
+    "Alle selskapene i en sektor får de samme nøkkeltallene og multiplene, så de kan sammenlignes. Hvordan et selskap verdsettes, følger av hvordan det tjener penger: selskapene er delt inn i 21 analysetyper etter forretningsmodellen, som bank, rederi, rigg og offshorefartøy, sjømat og olje og gass. Selskaper av samme type får de samme egne tallene og det samme utgangspunktet for verdsettelsen. Hvordan hver type verdsettes, står under «Analysetypene»."
    ],
    "punkter": null,
-   "lenke": null
+   "lenke": null,
+   "sitat": null,
+   "forskning": null,
+   "figur": false,
+   "detalj": true
   },
   {
    "tittel": "Slik verdsettes et selskap",
@@ -89,7 +254,11 @@
     "Verdien avstemmes mot selskapets egne tall: målene og veiledningen, nedskrivningstesten og egne kjøp og salg. Kursen brukes ikke til å sette verdien; til slutt regnes hva kursen forutsetter, og scenarioene viser hvor mye verdien flytter seg når en forutsetning endres. Før den publiseres, leses verdsettelsen kritisk på nytt."
    ],
    "punkter": null,
-   "lenke": null
+   "lenke": null,
+   "sitat": null,
+   "forskning": null,
+   "figur": false,
+   "detalj": true
   },
   {
    "tittel": "Fakta har kilde, skjønn er merket",
@@ -97,32 +266,11 @@
     "Alt som er målt, har kilde. Alt som er vurdert, som framtidige rater, marginer eller levetiden til et skip, er merket «skjønn» med begrunnelse. Da ser du hva som er fakta, og hva som er vår vurdering."
    ],
    "punkter": null,
-   "lenke": null
-  },
-  {
-   "tittel": "Hva du kan bruke det til",
-   "avsnitt": null,
-   "punkter": [
-    "Forstå et selskap på få minutter med «Kort fortalt»: hva selskapet er, verdien mot kursen, de største risikoene og de neste hendelsene.",
-    "Se hva kursen forutsetter, og vurdere om du er enig.",
-    "Laste ned Excel-modellen, endre forutsetningene og se verdien regnes på nytt.",
-    "Sammenligne et selskap med de andre i samme sektor og bransje, og sektoren med hele børsen.",
-    "Følge hvert tall tilbake til rapporten det står i."
-   ],
-   "lenke": {
-    "tekst": "Se sektorene",
-    "til": "/sektorer"
-   }
-  },
-  {
-   "tittel": "Hva NordVerdi ikke er",
-   "avsnitt": null,
-   "punkter": [
-    "Ikke personlige råd om kjøp eller salg. Verdien er et anslag med usikkerhet, og scenarioene viser hvor stor den er.",
-    "Ikke teknisk analyse: kursmønstre og signaler er ikke med.",
-    "Ikke kursmål fra meglerhus eller konsensus."
-   ],
-   "lenke": null
+   "lenke": null,
+   "sitat": null,
+   "forskning": null,
+   "figur": false,
+   "detalj": true
   }
  ],
  "kilder": [
@@ -149,7 +297,7 @@
   {
    "navn": "US Treasury",
    "hva": "statsrenter i dollar",
-   "url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates"
+   "url": "https://home.treasury.gov/policy-issues/financing-the-government/interest-rate-statistics/interest-rate-xml-files"
   },
   {
    "navn": "PwC og Forening for Finansfag Norge",
