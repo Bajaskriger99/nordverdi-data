@@ -1,13 +1,13 @@
 {
- "laget": "2026-12-01",
+ "laget": "2026-12-02",
  "tittel": "Om NordVerdi",
  "overskrift": "Ingen vet hvor kursen går. Men du kan vite hva du kjøper.",
  "ingress": "NordVerdi regner ut hva selskapene på Oslo Børs er verdt, fra selskapenes egne rapporter og etter faste regler. Du får et spenn for verdien, ikke et kursmål, og kan følge hvert tall tilbake til kilden.",
- "status": "Nå: 288 selskaper, 178 med regnskapstall og 12 verdsatt. Kurser per 01.12.2026. Vi analyserer selskapene i OBX-indeksen og noen til; de andre har regnskapstall og multipler, uten verdi.",
+ "status": "Nå: 288 selskaper, 178 med regnskapstall og 13 verdsatt. Kurser per 02.12.2026. Vi analyserer selskapene i OBX-indeksen og noen til; de andre har regnskapstall og multipler, uten verdi.",
  "lofter": [
   {
    "tittel": "Faste regler, ingen følelser",
-   "tekst": "Hvert selskap regnes etter de samme reglene for bransjen. Kursen og andres kursmål ser vi ikke på før verdien står."
+   "tekst": "Hvert selskap regnes etter de samme reglene for bransjen. Vi retter ikke verdien etter kursen og bruker aldri andres kursmål."
   },
   {
    "tittel": "Et spenn, ikke et kursmål",
@@ -37,7 +37,7 @@
   {
    "steg": "Verdsettelsen",
    "merke": "empiri",
-   "tekst": "En modell etter metoden for bransjen, med forutsetninger som bygger på empiri. Verdien holdes mot selskapets egne tall: mål og veiledning, nedskrivningstesten og egne kjøp og salg. Kursen ses først når verdien står."
+   "tekst": "En modell etter metoden for bransjen, med forutsetninger som bygger på empiri. Verdien holdes mot selskapets egne tall: mål og veiledning, nedskrivningstesten og egne kjøp og salg. Den rettes ikke etter kursen."
   },
   {
    "steg": "Det du får",
@@ -122,8 +122,8 @@
    "tittel": "Ingen kan spå framtiden",
    "avsnitt": [
     "Mye skjer i verden som ingen har kontroll over, og ingen kan spå kursen, verken et menneske eller en datamaskin. Det som kan gjøres, er å lese alt selskapet selv har publisert, regne på det etter faste regler og vise hvor stor usikkerheten er.",
-    "Der er maskinene gode. Agentene leser årsrapportene, kvartalene og børsmeldingene, regner likt for hvert selskap og blir ikke redde eller grådige når kursen faller eller stiger. Forskningen peker samme vei: i 128 av 136 studier av vurderinger innen helse og atferd var faste regler like gode som eller bedre enn eksperter. Og da en AI-analytiker ble satt opp mot aksjeanalytikere, slo den de fleste av dem, men maskin og menneske sammen gjorde langt færre store feil.",
-    "Derfor kontrollerer agentene hverandre, og hver analyse legges fram for et menneske før den publiseres. Forskningen viser ikke at noen metode slår markedet, og det lover vi heller ikke."
+    "Der er maskinene gode. Agentene leser årsrapportene, kvartalene og børsmeldingene, regner likt for hvert selskap og blir ikke redde eller grådige når kursen faller eller stiger. Forskning på andre felt peker samme vei: i 128 av 136 studier av vurderinger innen helse og atferd var faste regler omtrent like gode som eller bedre enn eksperter. I en amerikansk studie av kursmål traff en maskinmodell bedre enn de fleste analytikerne, og en modell som også brukte analytikernes egne anslag, gjorde langt færre store feil.",
+    "Ingen av studiene har prøvd metoden vår, og de viser ikke at noen metode slår markedet. Det lover vi heller ikke. Både maskiner og mennesker gjør feil, så agentene kontrollerer hverandre, og hver analyse legges fram for et menneske før den publiseres."
    ],
    "punkter": null,
    "lenke": null,
@@ -134,7 +134,7 @@
      "url": "https://doi.org/10.1037/1040-3590.12.1.19"
     },
     {
-     "navn": "Cao mfl. (2024), From Man vs. Machine to Man + Machine, Journal of Financial Economics",
+     "navn": "Cao mfl. (2024), From Man vs. Machine to Man + Machine, Journal of Financial Economics (sammendraget)",
      "url": "https://doi.org/10.1016/j.jfineco.2024.103910"
     }
    ],
@@ -144,8 +144,8 @@
   {
    "tittel": "Hvorfor vi ikke bruker kursmål",
    "avsnitt": [
-    "Meglerhusenes kursmål treffer dårlig. I en studie av nesten 500 000 kursmål i USA lå målet i snitt 24 % over kursen, og etter ett år var bare 38 % nådd. I snitt bommet målet med 45 %. En studie av 16 land, med Sverige, Danmark og Finland, fant det samme mønsteret.",
-    "Vi bruker derfor aldri kursmål eller konsensus, og vi regner verdien før vi ser på kursen. En verdi endres når vi finner noe i kildene, aldri fordi kursen har flyttet seg."
+    "Meglerhusenes kursmål treffer dårlig. I en studie av nesten 500 000 kursmål i USA lå målet i snitt 24 % over kursen. 64 % ble nådd en gang i løpet av året, men bare 38 % var nådd da året var omme, og i snitt bommet målet med 45 %. En studie av 16 land, med Sverige, Danmark og Finland, men ikke Norge, fant et snittbom på 48 %.",
+    "Vi bruker derfor aldri kursmål eller konsensus, og vi retter ikke verdien etter kursen. En verdi endres når vi finner noe i kildene eller retter metoden, aldri fordi aksjens egen kurs har flyttet seg."
    ],
    "punkter": null,
    "lenke": null,
@@ -156,8 +156,8 @@
      "url": "https://doi.org/10.1007/s11142-012-9216-5"
     },
     {
-     "navn": "Bilinski, Lyssimachou og Walker (2013), The Accounting Review",
-     "url": "https://doi.org/10.2308/accr-50378"
+     "navn": "Bilinski, Lyssimachou og Walker, konferanseversjonen fra 2012 (publisert i The Accounting Review 2013)",
+     "url": "https://www.efmaefm.org/0EFMAMEETINGS/EFMA%20ANNUAL%20MEETINGS/2012-Barcelona/papers/EFMA2012_0026_fullpaper.pdf"
     }
    ],
    "figur": false,
@@ -251,7 +251,7 @@
     "Avkastningskravet regnes likt for alle: risikofri rente (10-årig statsrente i valutaen selskapet rapporterer i), markedets risikopremie fra PwC og Forening for Finansfag Norges årlige undersøkelse, og som utgangspunkt en beta for bransjen fra Damodaran, justert for selskapets egen gjeld etter at kontantene er trukket fra. Lånerenten er selskapets egen, men aldri under risikofri rente pluss 1,5 prosentpoeng, siden kravet gjelder penger som reises i dag. Et avvik fra utgangspunktet er merket som skjønn, med begrunnelse.",
     "Modellen regner verdien per siste balansedag, og kursen er fra en senere dag. Verdien per aksje regnes derfor fram til dagen kursen er fra, med kravet til egenkapitalen.",
     "Olje- og gassprisen er den samme for alle oljeselskapene, fordi den bestemmer det meste av verdien. Prisbanen er Norges Banks terminpriser de første årene, og deretter medianen av de langsiktige prisene selskapene på sokkelen selv bruker i regnskapene sine. Selskapene regner på samme måte. Verdien med terminprisene alene, med dagens pris holdt fast og med selskapets egne priser står ved siden av.",
-    "Verdien avstemmes mot selskapets egne tall: målene og veiledningen, nedskrivningstesten og egne kjøp og salg. Kursen brukes ikke til å sette verdien; til slutt regnes hva kursen forutsetter, og scenarioene viser hvor mye verdien flytter seg når en forutsetning endres. Før den publiseres, leses verdsettelsen kritisk på nytt."
+    "Verdien avstemmes mot selskapets egne tall: målene og veiledningen, nedskrivningstesten og egne kjøp og salg. Verdien rettes ikke etter kursen. Kursen inngår i avkastningskravet, der gjelden veies mot markedsverdien av egenkapitalen, og i børsnoterte poster selskapet eier. Til slutt regnes hva kursen forutsetter, og scenarioene viser hvor mye verdien flytter seg når en forutsetning endres. Før den publiseres, leses verdsettelsen kritisk på nytt."
    ],
    "punkter": null,
    "lenke": null,
