@@ -758,7 +758,7 @@
     "pris_bok": null,
     "ebitda_margin": 0.4718,
     "ek_avkastning": 0.1174,
-    "kursendring_1aar": 0.2126
+    "kursendring_1aar": 0.2237
    },
    "bransjetall": []
   },
@@ -781,7 +781,7 @@
     "pris_bok": null,
     "ebitda_margin": 0.1034,
     "ek_avkastning": 0.09256,
-    "kursendring_1aar": 0.0007022
+    "kursendring_1aar": 0.06125
    },
    "bransjetall": []
   },
@@ -804,7 +804,7 @@
     "pris_bok": null,
     "ebitda_margin": -0.4811,
     "ek_avkastning": -0.7459,
-    "kursendring_1aar": -0.1287
+    "kursendring_1aar": -0.2142
    },
    "bransjetall": []
   },
@@ -827,7 +827,7 @@
     "pris_bok": null,
     "ebitda_margin": 0.49,
     "ek_avkastning": 0.1258,
-    "kursendring_1aar": 0.5
+    "kursendring_1aar": 0.4821
    },
    "bransjetall": []
   },
@@ -850,7 +850,7 @@
     "pris_bok": null,
     "ebitda_margin": 0.0806,
     "ek_avkastning": 0.08996,
-    "kursendring_1aar": 0.1684
+    "kursendring_1aar": 0.1127
    },
    "bransjetall": []
   },
@@ -1281,7 +1281,7 @@
     "pris_bok": null,
     "ebitda_margin": 0.1382,
     "ek_avkastning": 0.04804,
-    "kursendring_1aar": 0.01754
+    "kursendring_1aar": 0.02421
    },
    "bransjetall": []
   },
@@ -2066,7 +2066,7 @@
     "pris_bok": null,
     "ebitda_margin": 0.08147,
     "ek_avkastning": 0.01942,
-    "kursendring_1aar": -0.1766
+    "kursendring_1aar": -0.1726
    },
    "bransjetall": []
   },
@@ -2112,7 +2112,7 @@
     "pris_bok": null,
     "ebitda_margin": null,
     "ek_avkastning": null,
-    "kursendring_1aar": 0.4885
+    "kursendring_1aar": 0.3844
    },
    "bransjetall": []
   },
@@ -2135,7 +2135,7 @@
     "pris_bok": null,
     "ebitda_margin": 0.1046,
     "ek_avkastning": null,
-    "kursendring_1aar": -0.2747
+    "kursendring_1aar": -0.05838
    },
    "bransjetall": []
   },
@@ -2158,7 +2158,7 @@
     "pris_bok": null,
     "ebitda_margin": 0.1189,
     "ek_avkastning": 0.06272,
-    "kursendring_1aar": 0.06243
+    "kursendring_1aar": 0.1163
    },
    "bransjetall": []
   },
