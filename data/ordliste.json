@@ -48,5 +48,9 @@
  "Solvensgrad": "Kapitalen selskapet har, i prosent av det myndighetene krever. Over 100 % betyr at kravet er oppfylt.",
  "Rabatt mot NAV": "Hvor mye lavere kursen er enn netto eiendelsverdi (NAV) per aksje, altså verdien av det selskapet eier minus gjelden i morselskapet. Investeringsselskaper handles ofte med rabatt; sammenlign med selskapets eget snitt.",
  "Gjeld i morselskapet": "Den rentebærende gjelden i morselskapet minus kontantene og de rentebærende eiendelene, i prosent av eiendelene. Gjelden i selskapene det eier, er ikke med.",
- "Børsnotert andel": "Hvor stor del av eiendelene som er børsnoterte aksjer med markedspris. Resten, som unoterte selskaper, er verdsatt og dermed mer usikker."
+ "Børsnotert andel": "Hvor stor del av eiendelene som er børsnoterte aksjer med markedspris. Resten, som unoterte selskaper, er verdsatt og dermed mer usikker.",
+ "Vekt i OBX": "Hvor stor del av indeksen ett selskap er. Euronext vekter etter markedsverdien av aksjene som handles fritt, med vekttaket.",
+ "Vekttak": "Den høyeste vekten ett selskap kan få i indeksen. Det som skjæres bort, fordeles på de andre selskapene etter størrelse.",
+ "Effektivt antall selskaper": "Hvor mange like store selskaper som ville gitt samme spredning, 1 delt på summen av vektene i annen. 25 like store selskaper gir 25; jo mer de største veier, desto lavere blir tallet.",
+ "Tracking error": "Hvor mye avkastningen til to porteføljer går fra hverandre over tid, målt som standardavviket til forskjellen i avkastning og regnet om til ett år."
 }

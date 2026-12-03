@@ -1,0 +1,570 @@
+{
+ "tittel": "OBX-indeksen",
+ "ingress": "De 25 mest omsatte aksjene på Oslo Børs, veid slik Euronext gjør det. Euronext beskriver OBX som grunnlag for fond, børshandlede fond og terminer. Her står det man eier gjennom indeksen, selskap for selskap, og hva analysene våre sier om hvert av dem.",
+ "datoer": "Vektene per 30.09.2026, fra Euronext. Medlemmene per 27.11.2026.",
+ "vektdato": "2026-09-30",
+ "medlemsdato": "2026-11-27",
+ "kort_fortalt": [
+  "Den som eier OBX, eier 25 selskaper, men de ti største er 70 % av indeksen, og Equinor ASA alene 14,7 %.",
+  "Uten vekttaket ville Equinor ASA veid 18,3 % og DNB Bank ASA 13,7 %. Taket flytter vekt fra dem til de andre selskapene.",
+  "Med og uten tak har avkastningen avveket med 1,0 % i året de siste 23 månedene. I 2024 ga OBX 2,5 prosentpoeng mer enn den samme indeksen uten tak.",
+  "Vi har verdsatt 6 av de 25 selskapene, 30 % av indeksen. Alle 25 er blant selskapene vi analyserer."
+ ],
+ "vektene": {
+  "tittel": "Selskapene og vektene",
+  "ingress": "Hvor mye hvert selskap veier i OBX, og hva det ville veid uten vekttaket. Vår verdi mot kurs står der vi har en godkjent verdi; de andre analyseres.",
+  "note": "Mellom revisjonene står antallet aksjer i indeksen fast, så vektene flytter seg med kursene. Vektene er Euronexts per 30.09.2026.",
+  "rader": [
+   {
+    "ticker": "EQNR",
+    "navn": "Equinor ASA",
+    "sektor": "Energi",
+    "vekt": 0.1466,
+    "vekt_uten_tak": 0.1833
+   },
+   {
+    "ticker": "DNB",
+    "navn": "DNB Bank ASA",
+    "sektor": "Finans",
+    "vekt": 0.1034,
+    "vekt_uten_tak": 0.1372
+   },
+   {
+    "ticker": "KOG",
+    "navn": "Kongsberg Gruppen ASA",
+    "sektor": "Industri",
+    "vekt": 0.0851,
+    "vekt_uten_tak": 0.0771
+   },
+   {
+    "ticker": "AKRBP",
+    "navn": "Aker BP ASA",
+    "sektor": "Energi",
+    "vekt": 0.0651,
+    "vekt_uten_tak": 0.059
+   },
+   {
+    "ticker": "NHY",
+    "navn": "Norsk Hydro ASA",
+    "sektor": "Råvarer",
+    "vekt": 0.0643,
+    "vekt_uten_tak": 0.0583
+   },
+   {
+    "ticker": "MOWI",
+    "navn": "Mowi ASA",
+    "sektor": "Konsumvarer",
+    "vekt": 0.0552,
+    "vekt_uten_tak": 0.05
+   },
+   {
+    "ticker": "STB",
+    "navn": "Storebrand ASA",
+    "sektor": "Finans",
+    "vekt": 0.0496,
+    "vekt_uten_tak": 0.0449
+   },
+   {
+    "ticker": "TEL",
+    "navn": "Telenor ASA",
+    "sektor": "Telekommunikasjon",
+    "vekt": 0.0478,
+    "vekt_uten_tak": 0.0433
+   },
+   {
+    "ticker": "SUBC",
+    "navn": "Subsea 7 S.A.",
+    "sektor": "Energi",
+    "vekt": 0.0442,
+    "vekt_uten_tak": 0.04
+   },
+   {
+    "ticker": "YAR",
+    "navn": "Yara International ASA",
+    "sektor": "Råvarer",
+    "vekt": 0.0423,
+    "vekt_uten_tak": 0.0383
+   },
+   {
+    "ticker": "ORK",
+    "navn": "Orkla ASA",
+    "sektor": "Konsumvarer",
+    "vekt": 0.0415,
+    "vekt_uten_tak": 0.0376
+   },
+   {
+    "ticker": "GJF",
+    "navn": "Gjensidige Forsikring ASA",
+    "sektor": "Finans",
+    "vekt": 0.0313,
+    "vekt_uten_tak": 0.0284
+   },
+   {
+    "ticker": "VAR",
+    "navn": "Vår Energi ASA",
+    "sektor": "Energi",
+    "vekt": 0.0269,
+    "vekt_uten_tak": 0.0243
+   },
+   {
+    "ticker": "FRO",
+    "navn": "Frontline plc",
+    "sektor": "Industri",
+    "vekt": 0.026,
+    "vekt_uten_tak": 0.0235
+   },
+   {
+    "ticker": "SALM",
+    "navn": "SalMar ASA",
+    "sektor": "Konsumvarer",
+    "vekt": 0.0258,
+    "vekt_uten_tak": 0.0234
+   },
+   {
+    "ticker": "VEND",
+    "navn": "Vend Marketplaces ASA",
+    "sektor": "Teknologi",
+    "vekt": 0.0216,
+    "vekt_uten_tak": 0.0196
+   },
+   {
+    "ticker": "NOD",
+    "navn": "Nordic Semiconductor ASA",
+    "sektor": "Teknologi",
+    "vekt": 0.0199,
+    "vekt_uten_tak": 0.018
+   },
+   {
+    "ticker": "AKER",
+    "navn": "Aker ASA",
+    "sektor": "Finans",
+    "vekt": 0.0186,
+    "vekt_uten_tak": 0.0169
+   },
+   {
+    "ticker": "KMAR",
+    "navn": "Kongsberg Maritime ASA",
+    "sektor": "Industri",
+    "vekt": 0.0162,
+    "vekt_uten_tak": 0.0147
+   },
+   {
+    "ticker": "TGS",
+    "navn": "TGS ASA",
+    "sektor": "Energi",
+    "vekt": 0.0161,
+    "vekt_uten_tak": 0.0146
+   },
+   {
+    "ticker": "BWLPG",
+    "navn": "BW LPG Limited",
+    "sektor": "Energi",
+    "vekt": 0.0151,
+    "vekt_uten_tak": 0.0137
+   },
+   {
+    "ticker": "HAUTO",
+    "navn": "Höegh Autoliners ASA",
+    "sektor": "Industri",
+    "vekt": 0.012,
+    "vekt_uten_tak": 0.0109
+   },
+   {
+    "ticker": "TOM",
+    "navn": "Tomra Systems ASA",
+    "sektor": "Industri",
+    "vekt": 0.0115,
+    "vekt_uten_tak": 0.0104
+   }
+  ],
+  "resten": {
+   "selskaper": [
+    {
+     "ticker": "BNOR",
+     "navn": "BlueNord ASA"
+    },
+    {
+     "ticker": "NAS",
+     "navn": "Norwegian Air Shuttle ASA"
+    }
+   ],
+   "vekt": 0.0139,
+   "vekt_uten_tak": 0.0126,
+   "tekst": "BlueNord ASA og Norwegian Air Shuttle ASA: 1,4 % til sammen, 1,3 % uten tak. Euronext viser ikke vektene hver for seg for de minste."
+  },
+  "kilder": [
+   {
+    "navn": "Euronext, sammensetningen av OBX",
+    "url": "https://live.euronext.com/sites/default/files/documentation/index-composition/OBX_Index_Composition.pdf",
+    "oppdatert": "2026-09-30",
+    "side": null
+   },
+   {
+    "navn": "OBX Uncapped",
+    "url": "https://live.euronext.com/sites/default/files/documentation/index-composition/OBX_Uncapped_Index_Composition.pdf",
+    "oppdatert": "2026-09-30",
+    "side": null
+   }
+  ]
+ },
+ "konsentrasjon": {
+  "tittel": "Hvor samlet indeksen er",
+  "ingress": "OBX har 25 selskaper, men de største veier mye. De ti største er 70 % av OBX, mot 53 % av hele børsen.",
+  "kort": [
+   {
+    "tittel": "Største selskap",
+    "verdi": 0.1466,
+    "under": "Equinor ASA"
+   },
+   {
+    "tittel": "De fem største",
+    "verdi": 0.4645,
+    "under": null
+   },
+   {
+    "tittel": "De ti største",
+    "verdi": 0.7036,
+    "under": null
+   }
+  ],
+  "effektivt": {
+   "tittel": "Effektivt antall selskaper",
+   "verdi": 15.05,
+   "uten_tak": 12.42,
+   "under": "12 uten vekttaket",
+   "tekst": "Effektivt antall selskaper er hvor mange like store selskaper som ville gitt samme spredning: 1 delt på summen av vektene i annen. 25 like store selskaper ville gitt 25. De minste, som Euronext ikke viser vekten for, er regnet med like store deler av resten."
+  },
+  "sektorer_tittel": "Sektorene i OBX og på hele børsen",
+  "sektorer": [
+   {
+    "id": "energi",
+    "navn": "Energi",
+    "obx": 0.314,
+    "borsen": 0.3216
+   },
+   {
+    "id": "finans",
+    "navn": "Finans",
+    "obx": 0.2029,
+    "borsen": 0.2121
+   },
+   {
+    "id": "industri",
+    "navn": "Industri",
+    "obx": 0.1508,
+    "borsen": 0.2419
+   },
+   {
+    "id": "konsumvarer",
+    "navn": "Konsumvarer",
+    "obx": 0.1225,
+    "borsen": 0.07667
+   },
+   {
+    "id": "ravarer",
+    "navn": "Råvarer",
+    "obx": 0.1066,
+    "borsen": 0.05232
+   },
+   {
+    "id": "telekom",
+    "navn": "Telekommunikasjon",
+    "obx": 0.0478,
+    "borsen": 0.03757
+   },
+   {
+    "id": "teknologi",
+    "navn": "Teknologi",
+    "obx": 0.0415,
+    "borsen": 0.02858
+   },
+   {
+    "id": "forbruksvarer",
+    "navn": "Forbruksvarer",
+    "obx": 0.0,
+    "borsen": 0.0124
+   },
+   {
+    "id": "eiendom",
+    "navn": "Eiendom",
+    "obx": 0.0,
+    "borsen": 0.007611
+   },
+   {
+    "id": "forsyning",
+    "navn": "Forsyning",
+    "obx": 0.0,
+    "borsen": 0.004959
+   },
+   {
+    "id": "helse",
+    "navn": "Helse",
+    "obx": 0.0,
+    "borsen": 0.00388
+   }
+  ],
+  "sektorer_note": "OBX etter vektene per 30.09.2026; hele børsen etter markedsverdien 02.12.2026, som på markedssiden. BlueNord ASA og Norwegian Air Shuttle ASA (1,4 %) er ikke fordelt på sektor."
+ },
+ "vekttaket": {
+  "tittel": "Vekttaket",
+  "ingress": "Euronext begrenser hvor mye ett selskap kan veie i OBX. OBX Uncapped er de samme selskapene uten tak, så forskjellen mellom de to viser hva taket gjør.",
+  "regel_tittel": "Regelen",
+  "regel": [
+   "Ved hver revisjon kan det største selskapet veie høyst 15 %, og hvert av de andre høyst 10 %. Det som skjæres bort, fordeles på de andre etter størrelse.",
+   "Selskaper registrert utenfor EØS kan til sammen veie høyst 10 %.",
+   "Mellom revisjonene kappes vektene bare når det største selskapet passerer 35 % eller et annet 20 %.",
+   "Indeksen revideres etter børsslutt tredje fredag i mars og september. Den tar de 25 mest omsatte aksjene de siste seks månedene, veid etter markedsverdien av aksjene som handles fritt."
+  ],
+  "regel_kilde": {
+   "navn": "Euronext, Index Rule Book OBX Family, versjon 24-02",
+   "url": "https://live.euronext.com/sites/default/files/documentation/index-rules2/OBX_Index_Family_Rulebook.pdf",
+   "oppdatert": null,
+   "side": 5
+  },
+  "aar_tittel": "Avkastningen med utbytte",
+  "aar": [
+   {
+    "aar": "2023",
+    "obx": 0.0953,
+    "uten_tak": 0.098,
+    "forskjell": -0.0027
+   },
+   {
+    "aar": "2024",
+    "obx": 0.114,
+    "uten_tak": 0.0888,
+    "forskjell": 0.0252
+   },
+   {
+    "aar": "2025",
+    "obx": 0.2015,
+    "uten_tak": 0.1953,
+    "forskjell": 0.0062
+   },
+   {
+    "aar": "2026 til 30.09",
+    "obx": 0.2436,
+    "uten_tak": 0.239,
+    "forskjell": 0.0046
+   }
+  ],
+  "aar_note": "Euronexts egne tall fra faktaarkene per 30.09.2026. Forskjellen er i prosentpoeng.",
+  "aar_kilder": [
+   {
+    "navn": "Euronext, faktaarket for OBX",
+    "url": "https://live.euronext.com/sites/default/files/documentation/index-fact-sheets/OBX_Total_Return_Index_Factsheet.pdf",
+    "oppdatert": "2026-09-30",
+    "side": null
+   },
+   {
+    "navn": "OBX Uncapped",
+    "url": "https://live.euronext.com/sites/default/files/documentation/index-fact-sheets/OBX_Uncapped_Index_Factsheet.pdf",
+    "oppdatert": "2026-09-30",
+    "side": null
+   }
+  ],
+  "te": 0.009783,
+  "te_tittel": "Avviket mellom dem (tracking error)",
+  "te_under": "i året, 23 hele måneder",
+  "te_tekst": "Standardavviket til forskjellen i avkastning per måned, ganget med √12, fra utgangen av des. 2024 til utgangen av nov. 2026. Det viser hvor mye taket får OBX til å gå annerledes enn den samme indeksen uten tak. Det er ikke det et fond som følger OBX, avviker fra indeksen.",
+  "figur": {
+   "id": "obx-mot-uten-tak",
+   "tittel": "OBX mot OBX uten tak",
+   "enhet": "Prosent, samlet siden utgangen av des. 2024; over null har OBX gitt mer",
+   "format": "prosent",
+   "x": "maaned",
+   "note": null,
+   "serier": [
+    {
+     "navn": "OBX mot OBX uten tak",
+     "punkter": [
+      [
+       2024.9167,
+       0.0,
+       "2024-12"
+      ],
+      [
+       2025.0,
+       0.002642,
+       "2025-01"
+      ],
+      [
+       2025.0833,
+       7.2e-05,
+       "2025-02"
+      ],
+      [
+       2025.1667,
+       -0.004668,
+       "2025-03"
+      ],
+      [
+       2025.25,
+       -0.001356,
+       "2025-04"
+      ],
+      [
+       2025.3333,
+       -0.000644,
+       "2025-05"
+      ],
+      [
+       2025.4167,
+       -0.001076,
+       "2025-06"
+      ],
+      [
+       2025.5,
+       0.002861,
+       "2025-07"
+      ],
+      [
+       2025.5833,
+       0.007295,
+       "2025-08"
+      ],
+      [
+       2025.6667,
+       0.006037,
+       "2025-09"
+      ],
+      [
+       2025.75,
+       0.007139,
+       "2025-10"
+      ],
+      [
+       2025.8333,
+       0.004873,
+       "2025-11"
+      ],
+      [
+       2025.9167,
+       0.005225,
+       "2025-12"
+      ],
+      [
+       2026.0,
+       0.008489,
+       "2026-01"
+      ],
+      [
+       2026.0833,
+       0.008164,
+       "2026-02"
+      ],
+      [
+       2026.1667,
+       0.012812,
+       "2026-03"
+      ],
+      [
+       2026.25,
+       0.015197,
+       "2026-04"
+      ],
+      [
+       2026.3333,
+       0.016301,
+       "2026-05"
+      ],
+      [
+       2026.4167,
+       0.014079,
+       "2026-06"
+      ],
+      [
+       2026.5,
+       0.01064,
+       "2026-07"
+      ],
+      [
+       2026.5833,
+       0.010461,
+       "2026-08"
+      ],
+      [
+       2026.6667,
+       0.008943,
+       "2026-09"
+      ],
+      [
+       2026.75,
+       0.005656,
+       "2026-10"
+      ],
+      [
+       2026.8333,
+       0.009121,
+       "2026-11"
+      ]
+     ]
+    }
+   ],
+   "referanser": [
+    {
+     "verdi": 0,
+     "tekst": "likt"
+    }
+   ],
+   "kilde": {
+    "navn": "Euronext, indeksnivåene for OBX og OBX Uncapped",
+    "url": "https://live.euronext.com/en/product/indices/NO0000000021-XOSL",
+    "oppdatert": "2026-11-30",
+    "side": null
+   }
+  },
+  "niva_kilder": [
+   {
+    "navn": "Euronext, OBX Total Return Index",
+    "url": "https://live.euronext.com/en/product/indices/NO0000000021-XOSL",
+    "oppdatert": "2026-11-30",
+    "side": null
+   },
+   {
+    "navn": "Euronext, OBX Uncapped Total Return Index",
+    "url": "https://live.euronext.com/en/product/indices/NO0010865173-XOSL",
+    "oppdatert": "2026-11-30",
+    "side": null
+   }
+  ],
+  "mangler": "Ikke med ennå: avviket over lengre tid (Euronext gir indeksnivåene to år tilbake, og vi tar vare på dem fra nå), og hva et annet tak, for eksempel 10 % for alle, ville gjort med vektene og avkastningen."
+ },
+ "dekning": {
+  "tittel": "Hvor mye vi har analysert",
+  "ingress": "Alle 25 selskapene i OBX er blant dem vi analyserer og verdsetter, ett om gangen.",
+  "tekst": "6 av 25 har godkjent verdi. Det er 30 % av indeksen.",
+  "andel": 0.2996,
+  "antall": 6,
+  "av": 25,
+  "selskaper": [
+   {
+    "ticker": "DNB",
+    "navn": "DNB Bank ASA"
+   },
+   {
+    "ticker": "AKRBP",
+    "navn": "Aker BP ASA"
+   },
+   {
+    "ticker": "MOWI",
+    "navn": "Mowi ASA"
+   },
+   {
+    "ticker": "GJF",
+    "navn": "Gjensidige Forsikring ASA"
+   },
+   {
+    "ticker": "FRO",
+    "navn": "Frontline plc"
+   },
+   {
+    "ticker": "AKER",
+    "navn": "Aker ASA"
+   }
+  ],
+  "grense": "Verdien står selskap for selskap, med spennet og forutsetningene på selskapssiden. Vi slår dem ikke sammen til én verdi for indeksen."
+ },
+ "kilder_tittel": "Kilder og metode",
+ "kilder_tekst": "Vektene, avkastningen per år, regelen for vekttaket og indeksnivåene er Euronexts. Vi regner konsentrasjonen, avviket mellom indeksene og hvor stor del av indeksen vi har verdsatt."
+}
