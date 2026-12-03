@@ -145,7 +145,7 @@
    "tittel": "Hvorfor vi ikke bruker kursmål",
    "avsnitt": [
     "Meglerhusenes kursmål treffer dårlig. I en studie av nesten 500 000 kursmål i USA lå målet i snitt 24 % over kursen. 64 % ble nådd en gang i løpet av året, men bare 38 % var nådd da året var omme, og i snitt bommet målet med 45 %. En studie av 16 land, med Sverige, Danmark og Finland, men ikke Norge, fant et snittbom på 48 %.",
-    "Vi bruker derfor aldri kursmål eller konsensus, og vi retter ikke verdien etter kursen. En verdi endres når vi finner noe i kildene eller retter metoden, aldri fordi aksjens egen kurs har flyttet seg."
+    "Vi bruker derfor aldri kursmål eller konsensus, og vi retter ikke verdien etter kursen. En ny verdi kommer etter en kvartalsrapport eller en stor hendelse, og vi retter den når vi finner en feil eller endrer metoden, aldri fordi aksjens egen kurs har flyttet seg."
    ],
    "punkter": null,
    "lenke": null,
@@ -178,7 +178,7 @@
   {
    "tittel": "Vi måler oss selv",
    "avsnitt": [
-    "Hver verdi vi har satt, står på selskapssiden med datoen, kursen den dagen og grunnen til at den ble endret. Gamle verdier slettes aldri, og ved en ny analyse arkiveres den forrige rapporten og modellen. Prognosene lagres også, så de kan holdes mot fasiten når årsrapportene kommer."
+    "Fra desember 2026 får hver ny analyse sin egen utgave av rapporten og Excel-modellen. Den står i «Tidligere verdier» på selskapssiden med verdien, datoen, kursen den dagen og grunnen, og det gjør rettingene av den også. Verdiene fra før det er ikke med i listen. Fra da av tas ingen ut, og ved en ny analyse arkiveres den forrige rapporten og modellen. Prognosene lagres også, så de kan holdes mot fasiten når årsrapportene kommer."
    ],
    "punkter": null,
    "lenke": null,

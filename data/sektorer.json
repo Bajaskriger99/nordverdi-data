@@ -57,8 +57,8 @@
     "antall": 79
    },
    "kursendring_1aar": {
-    "verdi": 0.03333,
-    "antall": 269
+    "verdi": 0.02798,
+    "antall": 253
    }
   }
  },
@@ -159,8 +159,8 @@
      "antall": 20
     },
     "kursendring_1aar": {
-     "verdi": 0.1315,
-     "antall": 54
+     "verdi": 0.1536,
+     "antall": 48
     }
    },
    "bransjer": [
@@ -224,7 +224,7 @@
       },
       "kursendring_1aar": {
        "verdi": 0.1951,
-       "antall": 46
+       "antall": 42
       }
      }
     },
@@ -287,8 +287,8 @@
        "antall": 2
       },
       "kursendring_1aar": {
-       "verdi": -0.242,
-       "antall": 8
+       "verdi": -0.1016,
+       "antall": 6
       }
      }
     }
@@ -1107,8 +1107,8 @@
      "antall": 17
     },
     "kursendring_1aar": {
-     "verdi": 0.3027,
-     "antall": 60
+     "verdi": 0.3177,
+     "antall": 57
     }
    },
    "bransjer": [
@@ -1171,8 +1171,8 @@
        "antall": 11
       },
       "kursendring_1aar": {
-       "verdi": 0.4777,
-       "antall": 22
+       "verdi": 0.4553,
+       "antall": 21
       }
      }
     },
@@ -1299,8 +1299,8 @@
        "antall": 1
       },
       "kursendring_1aar": {
-       "verdi": 0.3537,
-       "antall": 10
+       "verdi": 0.432,
+       "antall": 9
       }
      }
     },
@@ -1556,7 +1556,7 @@
       },
       "kursendring_1aar": {
        "verdi": null,
-       "antall": 2
+       "antall": 1
       }
      }
     }
@@ -2462,7 +2462,7 @@
      "antall": 8
     },
     "ev_omsetning": {
-     "verdi": 2.305,
+     "verdi": 2.323,
      "antall": 11
     },
     "ev_ebitda": {
@@ -2486,8 +2486,8 @@
      "antall": 5
     },
     "kursendring_1aar": {
-     "verdi": -0.2091,
-     "antall": 24
+     "verdi": -0.2941,
+     "antall": 23
     }
    },
    "bransjer": [
@@ -2526,7 +2526,7 @@
        "antall": 8
       },
       "ev_omsetning": {
-       "verdi": 2.012,
+       "verdi": 2.021,
        "antall": 10
       },
       "ev_ebitda": {
@@ -2550,8 +2550,8 @@
        "antall": 5
       },
       "kursendring_1aar": {
-       "verdi": -0.1241,
-       "antall": 23
+       "verdi": -0.2091,
+       "antall": 22
       }
      }
     },
@@ -3356,8 +3356,8 @@
      "antall": 3
     },
     "kursendring_1aar": {
-     "verdi": 0.01754,
-     "antall": 13
+     "verdi": -0.05369,
+     "antall": 11
     }
    },
    "bransjer": [
@@ -3420,8 +3420,8 @@
        "antall": 1
       },
       "kursendring_1aar": {
-       "verdi": -0.2107,
-       "antall": 4
+       "verdi": -0.3678,
+       "antall": 3
       }
      }
     },
@@ -3548,8 +3548,8 @@
        "antall": 0
       },
       "kursendring_1aar": {
-       "verdi": 1.28,
-       "antall": 3
+       "verdi": null,
+       "antall": 2
       }
      }
     },
@@ -3930,8 +3930,8 @@
      "antall": 4
     },
     "kursendring_1aar": {
-     "verdi": -0.1686,
-     "antall": 19
+     "verdi": -0.1726,
+     "antall": 18
     }
    },
    "bransjer": [
@@ -3994,8 +3994,8 @@
        "antall": 4
       },
       "kursendring_1aar": {
-       "verdi": -0.1726,
-       "antall": 16
+       "verdi": -0.1766,
+       "antall": 15
       }
      }
     },
@@ -5106,8 +5106,8 @@
      "antall": 4
     },
     "kursendring_1aar": {
-     "verdi": 0.03774,
-     "antall": 19
+     "verdi": -0.01032,
+     "antall": 16
     }
    },
    "bransjer": [
@@ -5170,8 +5170,8 @@
        "antall": 3
       },
       "kursendring_1aar": {
-       "verdi": -0.01032,
-       "antall": 14
+       "verdi": -0.05838,
+       "antall": 13
       }
      }
     },
@@ -5235,7 +5235,7 @@
       },
       "kursendring_1aar": {
        "verdi": null,
-       "antall": 2
+       "antall": 1
       }
      }
     },
@@ -5298,8 +5298,8 @@
        "antall": 0
       },
       "kursendring_1aar": {
-       "verdi": -0.03656,
-       "antall": 3
+       "verdi": null,
+       "antall": 2
       }
      }
     }
