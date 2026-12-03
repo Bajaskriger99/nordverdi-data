@@ -1,7 +1,7 @@
 {
  "excel/AKER_modell.xlsx": "024506d001eacdb8c3204b5420d207b33c5dda995067db332701959c9e8a597b",
  "excel/AKRBP_modell.xlsx": "76a8791256139e401bd9c3ad85a3c0232795082a91fdb7b95979c7916265d600",
- "excel/AKSO_modell.xlsx": "7017026d5237e7d8b21743478feb8a78b9dc00c6d50dcb2ee6f8f153407ca38e",
+ "excel/AKSO_modell.xlsx": "30407609bedc6e1249ddeb059115d009507124fe4648dd1440fe3a0c947024e8",
  "excel/B2I_modell.xlsx": "b80edeb32fc116ceef0a3208583f11f2dea4ba9b069205c01bf45241fc308010",
  "excel/DNB_modell.xlsx": "5c78d10d47b01de0729df3b7656668bd637e17a12e03e969bdefb4342608f87e",
  "excel/DNO_modell.xlsx": "f633b47a7dd151fbe9bd36af20fc205dcc7990010728314d8d5a28b858bb56b5",
@@ -12,9 +12,9 @@
  "excel/MOWI_modell.xlsx": "d05dcef731382e4c5b79fafc084a1454ca18aa8f0d386e4c5f7d1fa48285f4a6",
  "excel/NEL_modell.xlsx": "8715c7672acf6bc87d439db9ef382d186be2678e3973e8476f485855536bcb71",
  "excel/ODL_modell.xlsx": "e90e2447e4badbb0fc42ad8e4e19d329f7e719211d6e122a25e45215cdaa2d9c",
- "pdf/AKER_analyse.pdf": "d3513c5f5d350d60cf59e02f29cb9ca55cb5e56c287b2790c1f7880e9d5a4485",
+ "pdf/AKER_analyse.pdf": "0f8e47e47e007680bf7c93c3450f26d274db89cce8aef73a9eb4b52bf135d10b",
  "pdf/AKRBP_analyse.pdf": "ae1b3305ec3b1ad917d9635495af870c6e1c6466133582f60566f2bb8137f152",
- "pdf/AKSO_analyse.pdf": "cdfbc749584767db371b278a6496506920912fb9203c036ecfedea9a08c2c9f3",
+ "pdf/AKSO_analyse.pdf": "1bee03b3bb23063c28a62cf445259cb52345af9e644fafdb2199c054db241007",
  "pdf/B2I_analyse.pdf": "adcc4294a31a021792357aa827f55c49d0987ae58549d3709498aa32153bdf06",
  "pdf/DNB_analyse.pdf": "08d00defd504ff2310cf8a7be13b1b889040bd0646ec0cd074205d838d5e7d42",
  "pdf/DNO_analyse.pdf": "75e1072dc9f0a104424610ee9e3edd06f546659bdc3e7c71ebb936a9ce00d156",
@@ -23,6 +23,6 @@
  "pdf/GJF_analyse.pdf": "e1261461ca9612b9a69e11385e0d41187c3cdc43d612a37f3a106a2479b5c03c",
  "pdf/MING_analyse.pdf": "494c7186d0e4212c9ff3ce818e5f13563f7fb4136dc9be831b7c2370048a3237",
  "pdf/MOWI_analyse.pdf": "7fe4fc2c6b254cb456e891f09880e68e7a5675230520576b63599a04fcff5bab",
- "pdf/NEL_analyse.pdf": "7301282c0ec1f30bf8724fc30119cc87c727c59244e27833f02b6dfc0521e770",
+ "pdf/NEL_analyse.pdf": "8635ac0d8fcb4beaaa189c30b0cb99ee2c4e4e4e827df6914c4a30078ff39542",
  "pdf/ODL_analyse.pdf": "5ff121fe6529eecaf2cef8803909d7d6a6544d5604dbe4951ed6c824b0038f9f"
 }
