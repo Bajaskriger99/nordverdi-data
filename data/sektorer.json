@@ -5,7 +5,7 @@
   "antall": 288,
   "med_tall": 178,
   "verdsatt": 13,
-  "markedsverdi_mrd": 5203.1,
+  "markedsverdi_mrd": 5200.4,
   "andel_av_borsen": 1.0,
   "median": {
    "vekst": {
@@ -33,31 +33,31 @@
     "antall": 90
    },
    "ev_omsetning": {
-    "verdi": 1.941,
+    "verdi": 1.943,
     "antall": 140
    },
    "ev_ebitda": {
-    "verdi": 8.412,
+    "verdi": 8.443,
     "antall": 98
    },
    "ev_ebit": {
-    "verdi": 14.49,
+    "verdi": 14.73,
     "antall": 102
    },
    "p_e": {
-    "verdi": 15.19,
+    "verdi": 14.96,
     "antall": 142
    },
    "pris_bok": {
-    "verdi": 1.176,
+    "verdi": 1.167,
     "antall": 30
    },
    "utbytte": {
-    "verdi": 0.04136,
+    "verdi": 0.04182,
     "antall": 79
    },
    "kursendring_1aar": {
-    "verdi": 0.03333,
+    "verdi": 0.01987,
     "antall": 269
    }
   }
@@ -107,8 +107,8 @@
    "antall": 57,
    "med_tall": 37,
    "verdsatt": 5,
-   "markedsverdi_mrd": 1673.5,
-   "andel_av_borsen": 0.3216,
+   "markedsverdi_mrd": 1651.0,
+   "andel_av_borsen": 0.3175,
    "median": {
     "vekst": {
      "verdi": 0.04231,
@@ -135,19 +135,19 @@
      "antall": 26
     },
     "ev_omsetning": {
-     "verdi": 2.051,
+     "verdi": 2.042,
      "antall": 32
     },
     "ev_ebitda": {
-     "verdi": 5.332,
+     "verdi": 5.31,
      "antall": 24
     },
     "ev_ebit": {
-     "verdi": 9.633,
+     "verdi": 9.619,
      "antall": 25
     },
     "p_e": {
-     "verdi": 12.54,
+     "verdi": 12.36,
      "antall": 24
     },
     "pris_bok": {
@@ -155,11 +155,11 @@
      "antall": 0
     },
     "utbytte": {
-     "verdi": 0.07381,
+     "verdi": 0.07404,
      "antall": 20
     },
     "kursendring_1aar": {
-     "verdi": 0.1315,
+     "verdi": 0.1273,
      "antall": 54
     }
    },
@@ -171,8 +171,8 @@
      "antall": 49,
      "med_tall": 32,
      "verdsatt": 4,
-     "markedsverdi_mrd": 1666.0,
-     "andel_av_borsen": 0.3202,
+     "markedsverdi_mrd": 1643.0,
+     "andel_av_borsen": 0.3159,
      "median": {
       "vekst": {
        "verdi": 0.04816,
@@ -199,19 +199,19 @@
        "antall": 21
       },
       "ev_omsetning": {
-       "verdi": 1.64,
+       "verdi": 1.628,
        "antall": 29
       },
       "ev_ebitda": {
-       "verdi": 5.275,
+       "verdi": 5.249,
        "antall": 23
       },
       "ev_ebit": {
-       "verdi": 9.633,
+       "verdi": 9.597,
        "antall": 24
       },
       "p_e": {
-       "verdi": 11.79,
+       "verdi": 11.75,
        "antall": 22
       },
       "pris_bok": {
@@ -219,11 +219,11 @@
        "antall": 0
       },
       "utbytte": {
-       "verdi": 0.07517,
+       "verdi": 0.07487,
        "antall": 18
       },
       "kursendring_1aar": {
-       "verdi": 0.1951,
+       "verdi": 0.169,
        "antall": 46
       }
      }
@@ -235,8 +235,8 @@
      "antall": 8,
      "med_tall": 5,
      "verdsatt": 1,
-     "markedsverdi_mrd": 7.5,
-     "andel_av_borsen": 0.001443,
+     "markedsverdi_mrd": 7.9,
+     "andel_av_borsen": 0.001521,
      "median": {
       "vekst": {
        "verdi": -0.3071,
@@ -263,7 +263,7 @@
        "antall": 5
       },
       "ev_omsetning": {
-       "verdi": 3.366,
+       "verdi": 3.682,
        "antall": 3
       },
       "ev_ebitda": {
@@ -287,7 +287,7 @@
        "antall": 2
       },
       "kursendring_1aar": {
-       "verdi": -0.242,
+       "verdi": -0.1802,
        "antall": 8
       }
      }
@@ -1055,8 +1055,8 @@
    "antall": 68,
    "med_tall": 45,
    "verdsatt": 2,
-   "markedsverdi_mrd": 1258.9,
-   "andel_av_borsen": 0.2419,
+   "markedsverdi_mrd": 1291.3,
+   "andel_av_borsen": 0.2483,
    "median": {
     "vekst": {
      "verdi": 0.01571,
@@ -1083,19 +1083,19 @@
      "antall": 25
     },
     "ev_omsetning": {
-     "verdi": 1.81,
+     "verdi": 1.853,
      "antall": 42
     },
     "ev_ebitda": {
-     "verdi": 8.005,
+     "verdi": 7.984,
      "antall": 31
     },
     "ev_ebit": {
-     "verdi": 15.56,
+     "verdi": 15.55,
      "antall": 34
     },
     "p_e": {
-     "verdi": 18.19,
+     "verdi": 18.12,
      "antall": 34
     },
     "pris_bok": {
@@ -1103,11 +1103,11 @@
      "antall": 0
     },
     "utbytte": {
-     "verdi": 0.03444,
+     "verdi": 0.03284,
      "antall": 17
     },
     "kursendring_1aar": {
-     "verdi": 0.3027,
+     "verdi": 0.2852,
      "antall": 60
     }
    },
@@ -1119,8 +1119,8 @@
      "antall": 29,
      "med_tall": 14,
      "verdsatt": 1,
-     "markedsverdi_mrd": 578.6,
-     "andel_av_borsen": 0.1112,
+     "markedsverdi_mrd": 601.9,
+     "andel_av_borsen": 0.1157,
      "median": {
       "vekst": {
        "verdi": -0.01085,
@@ -1151,15 +1151,15 @@
        "antall": 12
       },
       "ev_ebitda": {
-       "verdi": 5.762,
+       "verdi": 5.761,
        "antall": 13
       },
       "ev_ebit": {
-       "verdi": 10.28,
+       "verdi": 10.26,
        "antall": 13
       },
       "p_e": {
-       "verdi": 6.416,
+       "verdi": 6.415,
        "antall": 13
       },
       "pris_bok": {
@@ -1167,11 +1167,11 @@
        "antall": 0
       },
       "utbytte": {
-       "verdi": 0.04126,
+       "verdi": 0.04135,
        "antall": 11
       },
       "kursendring_1aar": {
-       "verdi": 0.4597,
+       "verdi": 0.4544,
        "antall": 22
       }
      }
@@ -1183,8 +1183,8 @@
      "antall": 6,
      "med_tall": 6,
      "verdsatt": 0,
-     "markedsverdi_mrd": 369.2,
-     "andel_av_borsen": 0.07097,
+     "markedsverdi_mrd": 375.0,
+     "andel_av_borsen": 0.07211,
      "median": {
       "vekst": {
        "verdi": 0.1615,
@@ -1211,19 +1211,19 @@
        "antall": 2
       },
       "ev_omsetning": {
-       "verdi": 1.19,
+       "verdi": 1.195,
        "antall": 6
       },
       "ev_ebitda": {
-       "verdi": 7.715,
+       "verdi": 7.706,
        "antall": 4
       },
       "ev_ebit": {
-       "verdi": 23.73,
+       "verdi": 24.27,
        "antall": 5
       },
       "p_e": {
-       "verdi": 26.25,
+       "verdi": 26.16,
        "antall": 5
       },
       "pris_bok": {
@@ -1235,7 +1235,7 @@
        "antall": 1
       },
       "kursendring_1aar": {
-       "verdi": 0.243,
+       "verdi": 0.2233,
        "antall": 6
       }
      }
@@ -1247,8 +1247,8 @@
      "antall": 10,
      "med_tall": 9,
      "verdsatt": 1,
-     "markedsverdi_mrd": 168.2,
-     "andel_av_borsen": 0.03232,
+     "markedsverdi_mrd": 169.2,
+     "andel_av_borsen": 0.03254,
      "median": {
       "vekst": {
        "verdi": 0.09458,
@@ -1275,19 +1275,19 @@
        "antall": 6
       },
       "ev_omsetning": {
-       "verdi": 0.7194,
+       "verdi": 0.7266,
        "antall": 9
       },
       "ev_ebitda": {
-       "verdi": 7.835,
+       "verdi": 7.963,
        "antall": 7
       },
       "ev_ebit": {
-       "verdi": 13.85,
+       "verdi": 13.99,
        "antall": 9
       },
       "p_e": {
-       "verdi": 17.8,
+       "verdi": 18.1,
        "antall": 9
       },
       "pris_bok": {
@@ -1299,7 +1299,7 @@
        "antall": 1
       },
       "kursendring_1aar": {
-       "verdi": 0.3537,
+       "verdi": 0.3569,
        "antall": 10
       }
      }
@@ -1311,8 +1311,8 @@
      "antall": 8,
      "med_tall": 7,
      "verdsatt": 0,
-     "markedsverdi_mrd": 93.5,
-     "andel_av_borsen": 0.01798,
+     "markedsverdi_mrd": 94.0,
+     "andel_av_borsen": 0.01809,
      "median": {
       "vekst": {
        "verdi": -0.08407,
@@ -1339,19 +1339,19 @@
        "antall": 4
       },
       "ev_omsetning": {
-       "verdi": 1.875,
+       "verdi": 1.885,
        "antall": 7
       },
       "ev_ebitda": {
-       "verdi": 14.12,
+       "verdi": 14.2,
        "antall": 3
       },
       "ev_ebit": {
-       "verdi": 25.67,
+       "verdi": 25.8,
        "antall": 3
       },
       "p_e": {
-       "verdi": 31.92,
+       "verdi": 32.12,
        "antall": 3
       },
       "pris_bok": {
@@ -1363,7 +1363,7 @@
        "antall": 2
       },
       "kursendring_1aar": {
-       "verdi": 0.2211,
+       "verdi": 0.2073,
        "antall": 8
       }
      }
@@ -1375,8 +1375,8 @@
      "antall": 12,
      "med_tall": 8,
      "verdsatt": 0,
-     "markedsverdi_mrd": 47.3,
-     "andel_av_borsen": 0.009085,
+     "markedsverdi_mrd": 49.1,
+     "andel_av_borsen": 0.009436,
      "median": {
       "vekst": {
        "verdi": -0.09932,
@@ -1403,19 +1403,19 @@
        "antall": 6
       },
       "ev_omsetning": {
-       "verdi": 3.17,
+       "verdi": 3.444,
        "antall": 7
       },
       "ev_ebitda": {
-       "verdi": 15.73,
+       "verdi": 16.32,
        "antall": 4
       },
       "ev_ebit": {
-       "verdi": 19.88,
+       "verdi": 20.63,
        "antall": 4
       },
       "p_e": {
-       "verdi": 26.02,
+       "verdi": 27.04,
        "antall": 4
       },
       "pris_bok": {
@@ -1427,7 +1427,7 @@
        "antall": 2
       },
       "kursendring_1aar": {
-       "verdi": 0.1127,
+       "verdi": 0.03771,
        "antall": 11
       }
      }
@@ -1440,7 +1440,7 @@
      "med_tall": 1,
      "verdsatt": 0,
      "markedsverdi_mrd": 1.6,
-     "andel_av_borsen": 0.0003037,
+     "andel_av_borsen": 0.0003,
      "median": {
       "vekst": {
        "verdi": null,
@@ -1504,7 +1504,7 @@
      "med_tall": 0,
      "verdsatt": 0,
      "markedsverdi_mrd": 0.5,
-     "andel_av_borsen": 9.225e-05,
+     "andel_av_borsen": 9.23e-05,
      "median": {
       "vekst": {
        "verdi": null,
@@ -1593,8 +1593,8 @@
    "antall": 45,
    "med_tall": 25,
    "verdsatt": 5,
-   "markedsverdi_mrd": 1103.3,
-   "andel_av_borsen": 0.2121,
+   "markedsverdi_mrd": 1096.4,
+   "andel_av_borsen": 0.2108,
    "median": {
     "vekst": {
      "verdi": 0.1238,
@@ -1621,7 +1621,7 @@
      "antall": 1
     },
     "ev_omsetning": {
-     "verdi": 4.395,
+     "verdi": 4.409,
      "antall": 5
     },
     "ev_ebitda": {
@@ -1633,19 +1633,19 @@
      "antall": 5
     },
     "p_e": {
-     "verdi": 13.51,
+     "verdi": 13.43,
      "antall": 36
     },
     "pris_bok": {
-     "verdi": 1.2,
+     "verdi": 1.178,
      "antall": 28
     },
     "utbytte": {
-     "verdi": 0.05254,
+     "verdi": 0.05296,
      "antall": 15
     },
     "kursendring_1aar": {
-     "verdi": 0.05054,
+     "verdi": 0.03891,
      "antall": 45
     }
    },
@@ -1657,8 +1657,8 @@
      "antall": 31,
      "med_tall": 16,
      "verdsatt": 2,
-     "markedsverdi_mrd": 719.3,
-     "andel_av_borsen": 0.1382,
+     "markedsverdi_mrd": 714.0,
+     "andel_av_borsen": 0.1373,
      "median": {
       "vekst": {
        "verdi": null,
@@ -1697,19 +1697,19 @@
        "antall": 0
       },
       "p_e": {
-       "verdi": 12.93,
+       "verdi": 12.84,
        "antall": 28
       },
       "pris_bok": {
-       "verdi": 1.161,
+       "verdi": 1.164,
        "antall": 25
       },
       "utbytte": {
-       "verdi": 0.05477,
+       "verdi": 0.05521,
        "antall": 10
       },
       "kursendring_1aar": {
-       "verdi": 0.05054,
+       "verdi": 0.02131,
        "antall": 31
       }
      }
@@ -1721,8 +1721,8 @@
      "antall": 2,
      "med_tall": 1,
      "verdsatt": 1,
-     "markedsverdi_mrd": 184.7,
-     "andel_av_borsen": 0.0355,
+     "markedsverdi_mrd": 184.2,
+     "andel_av_borsen": 0.03541,
      "median": {
       "vekst": {
        "verdi": null,
@@ -1785,8 +1785,8 @@
      "antall": 9,
      "med_tall": 6,
      "verdsatt": 1,
-     "markedsverdi_mrd": 98.6,
-     "andel_av_borsen": 0.01895,
+     "markedsverdi_mrd": 98.8,
+     "andel_av_borsen": 0.01901,
      "median": {
       "vekst": {
        "verdi": 0.2744,
@@ -1813,7 +1813,7 @@
        "antall": 1
       },
       "ev_omsetning": {
-       "verdi": 3.587,
+       "verdi": 3.62,
        "antall": 4
       },
       "ev_ebitda": {
@@ -1821,11 +1821,11 @@
        "antall": 5
       },
       "ev_ebit": {
-       "verdi": 21.91,
+       "verdi": 21.93,
        "antall": 4
       },
       "p_e": {
-       "verdi": 14.99,
+       "verdi": 15.01,
        "antall": 4
       },
       "pris_bok": {
@@ -1833,11 +1833,11 @@
        "antall": 0
       },
       "utbytte": {
-       "verdi": 0.07512,
+       "verdi": 0.0749,
        "antall": 3
       },
       "kursendring_1aar": {
-       "verdi": -0.03922,
+       "verdi": -0.1089,
        "antall": 9
       }
      }
@@ -1849,8 +1849,8 @@
      "antall": 1,
      "med_tall": 1,
      "verdsatt": 0,
-     "markedsverdi_mrd": 88.1,
-     "andel_av_borsen": 0.01693,
+     "markedsverdi_mrd": 86.8,
+     "andel_av_borsen": 0.01669,
      "median": {
       "vekst": {
        "verdi": null,
@@ -1914,7 +1914,7 @@
      "med_tall": 1,
      "verdsatt": 1,
      "markedsverdi_mrd": 9.1,
-     "andel_av_borsen": 0.001753,
+     "andel_av_borsen": 0.001754,
      "median": {
       "vekst": {
        "verdi": null,
@@ -1978,7 +1978,7 @@
      "med_tall": 0,
      "verdsatt": 0,
      "markedsverdi_mrd": 3.5,
-     "andel_av_borsen": 0.0006784,
+     "andel_av_borsen": 0.0006788,
      "median": {
       "vekst": {
        "verdi": null,
@@ -2434,8 +2434,8 @@
    "antall": 24,
    "med_tall": 11,
    "verdsatt": 1,
-   "markedsverdi_mrd": 398.9,
-   "andel_av_borsen": 0.07667,
+   "markedsverdi_mrd": 397.5,
+   "andel_av_borsen": 0.07643,
    "median": {
     "vekst": {
      "verdi": 0.03566,
@@ -2462,19 +2462,19 @@
      "antall": 8
     },
     "ev_omsetning": {
-     "verdi": 2.323,
+     "verdi": 2.315,
      "antall": 11
     },
     "ev_ebitda": {
-     "verdi": 12.82,
+     "verdi": 12.84,
      "antall": 6
     },
     "ev_ebit": {
-     "verdi": 21.06,
+     "verdi": 21.08,
      "antall": 6
     },
     "p_e": {
-     "verdi": 16.0,
+     "verdi": 15.99,
      "antall": 9
     },
     "pris_bok": {
@@ -2482,11 +2482,11 @@
      "antall": 0
     },
     "utbytte": {
-     "verdi": 0.03838,
+     "verdi": 0.03899,
      "antall": 5
     },
     "kursendring_1aar": {
-     "verdi": -0.2091,
+     "verdi": -0.2155,
      "antall": 24
     }
    },
@@ -2498,8 +2498,8 @@
      "antall": 23,
      "med_tall": 10,
      "verdsatt": 1,
-     "markedsverdi_mrd": 398.8,
-     "andel_av_borsen": 0.07665,
+     "markedsverdi_mrd": 397.4,
+     "andel_av_borsen": 0.07642,
      "median": {
       "vekst": {
        "verdi": 0.03614,
@@ -2530,15 +2530,15 @@
        "antall": 10
       },
       "ev_ebitda": {
-       "verdi": 12.82,
+       "verdi": 12.84,
        "antall": 6
       },
       "ev_ebit": {
-       "verdi": 21.06,
+       "verdi": 21.08,
        "antall": 6
       },
       "p_e": {
-       "verdi": 24.36,
+       "verdi": 24.31,
        "antall": 8
       },
       "pris_bok": {
@@ -2546,11 +2546,11 @@
        "antall": 0
       },
       "utbytte": {
-       "verdi": 0.03838,
+       "verdi": 0.03899,
        "antall": 5
       },
       "kursendring_1aar": {
-       "verdi": -0.1241,
+       "verdi": -0.1415,
        "antall": 23
       }
      }
@@ -2563,7 +2563,7 @@
      "med_tall": 1,
      "verdsatt": 0,
      "markedsverdi_mrd": 0.1,
-     "andel_av_borsen": 1.345e-05,
+     "andel_av_borsen": 1.346e-05,
      "median": {
       "vekst": {
        "verdi": null,
@@ -3304,8 +3304,8 @@
    "antall": 16,
    "med_tall": 8,
    "verdsatt": 0,
-   "markedsverdi_mrd": 272.2,
-   "andel_av_borsen": 0.05232,
+   "markedsverdi_mrd": 266.9,
+   "andel_av_borsen": 0.05132,
    "median": {
     "vekst": {
      "verdi": 0.0126,
@@ -3332,19 +3332,19 @@
      "antall": 2
     },
     "ev_omsetning": {
-     "verdi": 1.085,
+     "verdi": 1.083,
      "antall": 6
     },
     "ev_ebitda": {
-     "verdi": 7.689,
+     "verdi": 7.646,
      "antall": 4
     },
     "ev_ebit": {
-     "verdi": 13.43,
+     "verdi": 13.4,
      "antall": 5
     },
     "p_e": {
-     "verdi": 20.04,
+     "verdi": 19.51,
      "antall": 5
     },
     "pris_bok": {
@@ -3352,11 +3352,11 @@
      "antall": 0
     },
     "utbytte": {
-     "verdi": 0.02789,
+     "verdi": 0.02797,
      "antall": 3
     },
     "kursendring_1aar": {
-     "verdi": 0.01754,
+     "verdi": 0.0152,
      "antall": 13
     }
    },
@@ -3368,8 +3368,8 @@
      "antall": 6,
      "med_tall": 2,
      "verdsatt": 0,
-     "markedsverdi_mrd": 136.4,
-     "andel_av_borsen": 0.02622,
+     "markedsverdi_mrd": 132.9,
+     "andel_av_borsen": 0.02556,
      "median": {
       "vekst": {
        "verdi": null,
@@ -3420,7 +3420,7 @@
        "antall": 1
       },
       "kursendring_1aar": {
-       "verdi": -0.2107,
+       "verdi": -0.2859,
        "antall": 4
       }
      }
@@ -3432,8 +3432,8 @@
      "antall": 5,
      "med_tall": 3,
      "verdsatt": 0,
-     "markedsverdi_mrd": 129.6,
-     "andel_av_borsen": 0.02491,
+     "markedsverdi_mrd": 127.8,
+     "andel_av_borsen": 0.02458,
      "median": {
       "vekst": {
        "verdi": 0.0126,
@@ -3460,7 +3460,7 @@
        "antall": 1
       },
       "ev_omsetning": {
-       "verdi": 1.298,
+       "verdi": 1.307,
        "antall": 3
       },
       "ev_ebitda": {
@@ -3468,7 +3468,7 @@
        "antall": 2
       },
       "ev_ebit": {
-       "verdi": 13.43,
+       "verdi": 13.4,
        "antall": 3
       },
       "p_e": {
@@ -3484,7 +3484,7 @@
        "antall": 2
       },
       "kursendring_1aar": {
-       "verdi": 0.06243,
+       "verdi": 0.03289,
        "antall": 5
       }
      }
@@ -3496,8 +3496,8 @@
      "antall": 3,
      "med_tall": 3,
      "verdsatt": 0,
-     "markedsverdi_mrd": 5.5,
-     "andel_av_borsen": 0.001051,
+     "markedsverdi_mrd": 5.4,
+     "andel_av_borsen": 0.001038,
      "median": {
       "vekst": {
        "verdi": -0.0303,
@@ -3548,7 +3548,7 @@
        "antall": 0
       },
       "kursendring_1aar": {
-       "verdi": 1.28,
+       "verdi": 1.17,
        "antall": 3
       }
      }
@@ -3561,7 +3561,7 @@
      "med_tall": 0,
      "verdsatt": 0,
      "markedsverdi_mrd": 0.7,
-     "andel_av_borsen": 0.0001403,
+     "andel_av_borsen": 0.0001365,
      "median": {
       "vekst": {
        "verdi": null,
@@ -3655,8 +3655,8 @@
    "antall": 6,
    "med_tall": 4,
    "verdsatt": 0,
-   "markedsverdi_mrd": 195.5,
-   "andel_av_borsen": 0.03757,
+   "markedsverdi_mrd": 194.2,
+   "andel_av_borsen": 0.03735,
    "median": {
     "vekst": {
      "verdi": 0.291,
@@ -3683,19 +3683,19 @@
      "antall": 3
     },
     "ev_omsetning": {
-     "verdi": 5.5,
+     "verdi": 5.693,
      "antall": 4
     },
     "ev_ebitda": {
-     "verdi": 7.853,
+     "verdi": 7.898,
      "antall": 3
     },
     "ev_ebit": {
-     "verdi": 14.98,
+     "verdi": 14.89,
      "antall": 3
     },
     "p_e": {
-     "verdi": 26.13,
+     "verdi": 25.89,
      "antall": 3
     },
     "pris_bok": {
@@ -3707,7 +3707,7 @@
      "antall": 1
     },
     "kursendring_1aar": {
-     "verdi": -0.1727,
+     "verdi": -0.1897,
      "antall": 6
     }
    },
@@ -3719,8 +3719,8 @@
      "antall": 2,
      "med_tall": 2,
      "verdsatt": 0,
-     "markedsverdi_mrd": 189.4,
-     "andel_av_borsen": 0.0364,
+     "markedsverdi_mrd": 188.0,
+     "andel_av_borsen": 0.03616,
      "median": {
       "vekst": {
        "verdi": null,
@@ -3783,8 +3783,8 @@
      "antall": 4,
      "med_tall": 2,
      "verdsatt": 0,
-     "markedsverdi_mrd": 6.1,
-     "andel_av_borsen": 0.001176,
+     "markedsverdi_mrd": 6.2,
+     "andel_av_borsen": 0.001192,
      "median": {
       "vekst": {
        "verdi": null,
@@ -3835,7 +3835,7 @@
        "antall": 0
       },
       "kursendring_1aar": {
-       "verdi": -0.3962,
+       "verdi": -0.4066,
        "antall": 4
       }
      }
@@ -3878,8 +3878,8 @@
    "antall": 20,
    "med_tall": 16,
    "verdsatt": 0,
-   "markedsverdi_mrd": 148.7,
-   "andel_av_borsen": 0.02858,
+   "markedsverdi_mrd": 150.4,
+   "andel_av_borsen": 0.02892,
    "median": {
     "vekst": {
      "verdi": 0.01277,
@@ -3906,11 +3906,11 @@
      "antall": 10
     },
     "ev_omsetning": {
-     "verdi": 1.222,
+     "verdi": 1.226,
      "antall": 16
     },
     "ev_ebitda": {
-     "verdi": 17.67,
+     "verdi": 17.94,
      "antall": 12
     },
     "ev_ebit": {
@@ -3918,7 +3918,7 @@
      "antall": 10
     },
     "p_e": {
-     "verdi": 21.48,
+     "verdi": 21.53,
      "antall": 11
     },
     "pris_bok": {
@@ -3926,11 +3926,11 @@
      "antall": 0
     },
     "utbytte": {
-     "verdi": 0.05706,
+     "verdi": 0.05672,
      "antall": 4
     },
     "kursendring_1aar": {
-     "verdi": -0.1686,
+     "verdi": -0.1647,
      "antall": 19
     }
    },
@@ -3942,8 +3942,8 @@
      "antall": 17,
      "med_tall": 14,
      "verdsatt": 0,
-     "markedsverdi_mrd": 110.4,
-     "andel_av_borsen": 0.02122,
+     "markedsverdi_mrd": 111.1,
+     "andel_av_borsen": 0.02137,
      "median": {
       "vekst": {
        "verdi": -0.002309,
@@ -3970,19 +3970,19 @@
        "antall": 8
       },
       "ev_omsetning": {
-       "verdi": 1.155,
+       "verdi": 1.159,
        "antall": 14
       },
       "ev_ebitda": {
-       "verdi": 11.77,
+       "verdi": 11.75,
        "antall": 11
       },
       "ev_ebit": {
-       "verdi": 14.13,
+       "verdi": 14.16,
        "antall": 9
       },
       "p_e": {
-       "verdi": 20.8,
+       "verdi": 20.96,
        "antall": 10
       },
       "pris_bok": {
@@ -3990,11 +3990,11 @@
        "antall": 0
       },
       "utbytte": {
-       "verdi": 0.05706,
+       "verdi": 0.05672,
        "antall": 4
       },
       "kursendring_1aar": {
-       "verdi": -0.1726,
+       "verdi": -0.1677,
        "antall": 16
       }
      }
@@ -4006,8 +4006,8 @@
      "antall": 3,
      "med_tall": 2,
      "verdsatt": 0,
-     "markedsverdi_mrd": 38.3,
-     "andel_av_borsen": 0.007361,
+     "markedsverdi_mrd": 39.3,
+     "andel_av_borsen": 0.007559,
      "median": {
       "vekst": {
        "verdi": null,
@@ -4058,7 +4058,7 @@
        "antall": 0
       },
       "kursendring_1aar": {
-       "verdi": 0.3338,
+       "verdi": 0.3571,
        "antall": 3
       }
      }
@@ -4101,8 +4101,8 @@
    "antall": 16,
    "med_tall": 11,
    "verdsatt": 0,
-   "markedsverdi_mrd": 64.5,
-   "andel_av_borsen": 0.0124,
+   "markedsverdi_mrd": 65.1,
+   "andel_av_borsen": 0.01252,
    "median": {
     "vekst": {
      "verdi": 0.05865,
@@ -4129,19 +4129,19 @@
      "antall": 5
     },
     "ev_omsetning": {
-     "verdi": 1.024,
+     "verdi": 1.031,
      "antall": 10
     },
     "ev_ebitda": {
-     "verdi": 8.233,
+     "verdi": 8.249,
      "antall": 6
     },
     "ev_ebit": {
-     "verdi": 17.41,
+     "verdi": 17.49,
      "antall": 6
     },
     "p_e": {
-     "verdi": 20.45,
+     "verdi": 20.57,
      "antall": 8
     },
     "pris_bok": {
@@ -4149,11 +4149,11 @@
      "antall": 0
     },
     "utbytte": {
-     "verdi": 0.04085,
+     "verdi": 0.04139,
      "antall": 7
     },
     "kursendring_1aar": {
-     "verdi": -0.1121,
+     "verdi": -0.1204,
      "antall": 14
     }
    },
@@ -4165,8 +4165,8 @@
      "antall": 5,
      "med_tall": 3,
      "verdsatt": 0,
-     "markedsverdi_mrd": 30.6,
-     "andel_av_borsen": 0.005879,
+     "markedsverdi_mrd": 30.7,
+     "andel_av_borsen": 0.005902,
      "median": {
       "vekst": {
        "verdi": 0.04217,
@@ -4193,7 +4193,7 @@
        "antall": 1
       },
       "ev_omsetning": {
-       "verdi": 1.245,
+       "verdi": 1.254,
        "antall": 3
       },
       "ev_ebitda": {
@@ -4217,7 +4217,7 @@
        "antall": 2
       },
       "kursendring_1aar": {
-       "verdi": -0.08079,
+       "verdi": -0.07104,
        "antall": 3
       }
      }
@@ -4229,8 +4229,8 @@
      "antall": 3,
      "med_tall": 3,
      "verdsatt": 0,
-     "markedsverdi_mrd": 23.0,
-     "andel_av_borsen": 0.004424,
+     "markedsverdi_mrd": 23.5,
+     "andel_av_borsen": 0.004519,
      "median": {
       "vekst": {
        "verdi": 0.08788,
@@ -4281,7 +4281,7 @@
        "antall": 2
       },
       "kursendring_1aar": {
-       "verdi": -0.26,
+       "verdi": -0.236,
        "antall": 3
       }
      }
@@ -4293,8 +4293,8 @@
      "antall": 2,
      "med_tall": 2,
      "verdsatt": 0,
-     "markedsverdi_mrd": 3.9,
-     "andel_av_borsen": 0.0007534,
+     "markedsverdi_mrd": 4.0,
+     "andel_av_borsen": 0.0007634,
      "median": {
       "vekst": {
        "verdi": null,
@@ -4357,8 +4357,8 @@
      "antall": 2,
      "med_tall": 1,
      "verdsatt": 0,
-     "markedsverdi_mrd": 2.9,
-     "andel_av_borsen": 0.0005535,
+     "markedsverdi_mrd": 2.8,
+     "andel_av_borsen": 0.0005461,
      "median": {
       "vekst": {
        "verdi": null,
@@ -4422,7 +4422,7 @@
      "med_tall": 1,
      "verdsatt": 0,
      "markedsverdi_mrd": 1.9,
-     "andel_av_borsen": 0.0003632,
+     "andel_av_borsen": 0.0003634,
      "median": {
       "vekst": {
        "verdi": null,
@@ -4486,7 +4486,7 @@
      "med_tall": 1,
      "verdsatt": 0,
      "markedsverdi_mrd": 1.3,
-     "andel_av_borsen": 0.0002499,
+     "andel_av_borsen": 0.0002538,
      "median": {
       "vekst": {
        "verdi": null,
@@ -4550,7 +4550,7 @@
      "med_tall": 0,
      "verdsatt": 0,
      "markedsverdi_mrd": 0.9,
-     "andel_av_borsen": 0.0001787,
+     "andel_av_borsen": 0.000175,
      "median": {
       "vekst": {
        "verdi": null,
@@ -4619,7 +4619,7 @@
    "med_tall": 3,
    "verdsatt": 0,
    "markedsverdi_mrd": 39.6,
-   "andel_av_borsen": 0.007611,
+   "andel_av_borsen": 0.007619,
    "median": {
     "vekst": {
      "verdi": null,
@@ -4670,7 +4670,7 @@
      "antall": 2
     },
     "kursendring_1aar": {
-     "verdi": -0.00357,
+     "verdi": -0.002765,
      "antall": 4
     }
    },
@@ -4683,7 +4683,7 @@
      "med_tall": 3,
      "verdsatt": 0,
      "markedsverdi_mrd": 39.6,
-     "andel_av_borsen": 0.007611,
+     "andel_av_borsen": 0.007619,
      "median": {
       "vekst": {
        "verdi": null,
@@ -4734,7 +4734,7 @@
        "antall": 2
       },
       "kursendring_1aar": {
-       "verdi": -0.00357,
+       "verdi": -0.002765,
        "antall": 4
       }
      }
@@ -4777,8 +4777,8 @@
    "antall": 9,
    "med_tall": 5,
    "verdsatt": 0,
-   "markedsverdi_mrd": 25.8,
-   "andel_av_borsen": 0.004959,
+   "markedsverdi_mrd": 25.7,
+   "andel_av_borsen": 0.004934,
    "median": {
     "vekst": {
      "verdi": 0.2027,
@@ -4805,7 +4805,7 @@
      "antall": 3
     },
     "ev_omsetning": {
-     "verdi": 9.479,
+     "verdi": 9.494,
      "antall": 4
     },
     "ev_ebitda": {
@@ -4817,7 +4817,7 @@
      "antall": 2
     },
     "p_e": {
-     "verdi": 26.85,
+     "verdi": 26.97,
      "antall": 3
     },
     "pris_bok": {
@@ -4829,7 +4829,7 @@
      "antall": 1
     },
     "kursendring_1aar": {
-     "verdi": -0.06569,
+     "verdi": -0.05426,
      "antall": 9
     }
    },
@@ -4841,8 +4841,8 @@
      "antall": 5,
      "med_tall": 3,
      "verdsatt": 0,
-     "markedsverdi_mrd": 21.4,
-     "andel_av_borsen": 0.004105,
+     "markedsverdi_mrd": 21.2,
+     "andel_av_borsen": 0.004077,
      "median": {
       "vekst": {
        "verdi": -0.2012,
@@ -4893,7 +4893,7 @@
        "antall": 1
       },
       "kursendring_1aar": {
-       "verdi": 0.001567,
+       "verdi": 0.003135,
        "antall": 5
       }
      }
@@ -4905,8 +4905,8 @@
      "antall": 2,
      "med_tall": 1,
      "verdsatt": 0,
-     "markedsverdi_mrd": 2.8,
-     "andel_av_borsen": 0.0005401,
+     "markedsverdi_mrd": 2.9,
+     "andel_av_borsen": 0.00055,
      "median": {
       "vekst": {
        "verdi": null,
@@ -4970,7 +4970,7 @@
      "med_tall": 1,
      "verdsatt": 0,
      "markedsverdi_mrd": 1.6,
-     "andel_av_borsen": 0.0003133,
+     "andel_av_borsen": 0.0003077,
      "median": {
       "vekst": {
        "verdi": null,
@@ -5054,8 +5054,8 @@
    "antall": 19,
    "med_tall": 13,
    "verdsatt": 0,
-   "markedsverdi_mrd": 20.2,
-   "andel_av_borsen": 0.00388,
+   "markedsverdi_mrd": 20.4,
+   "andel_av_borsen": 0.003919,
    "median": {
     "vekst": {
      "verdi": 0.06383,
@@ -5082,19 +5082,19 @@
      "antall": 7
     },
     "ev_omsetning": {
-     "verdi": 6.813,
+     "verdi": 6.929,
      "antall": 9
     },
     "ev_ebitda": {
-     "verdi": 23.36,
+     "verdi": 23.5,
      "antall": 3
     },
     "ev_ebit": {
-     "verdi": 26.0,
+     "verdi": 26.22,
      "antall": 4
     },
     "p_e": {
-     "verdi": 43.3,
+     "verdi": 43.71,
      "antall": 4
     },
     "pris_bok": {
@@ -5102,11 +5102,11 @@
      "antall": 0
     },
     "utbytte": {
-     "verdi": 0.0422,
+     "verdi": 0.04222,
      "antall": 4
     },
     "kursendring_1aar": {
-     "verdi": 0.03774,
+     "verdi": 0.009259,
      "antall": 19
     }
    },
@@ -5118,8 +5118,8 @@
      "antall": 14,
      "med_tall": 11,
      "verdsatt": 0,
-     "markedsverdi_mrd": 11.4,
-     "andel_av_borsen": 0.002191,
+     "markedsverdi_mrd": 11.6,
+     "andel_av_borsen": 0.002227,
      "median": {
       "vekst": {
        "verdi": 0.05407,
@@ -5146,7 +5146,7 @@
        "antall": 6
       },
       "ev_omsetning": {
-       "verdi": 2.998,
+       "verdi": 3.033,
        "antall": 7
       },
       "ev_ebitda": {
@@ -5154,11 +5154,11 @@
        "antall": 2
       },
       "ev_ebit": {
-       "verdi": 20.79,
+       "verdi": 21.04,
        "antall": 3
       },
       "p_e": {
-       "verdi": 46.18,
+       "verdi": 46.65,
        "antall": 3
       },
       "pris_bok": {
@@ -5166,11 +5166,11 @@
        "antall": 0
       },
       "utbytte": {
-       "verdi": 0.06739,
+       "verdi": 0.06757,
        "antall": 3
       },
       "kursendring_1aar": {
-       "verdi": -0.01032,
+       "verdi": -0.02938,
        "antall": 14
       }
      }
@@ -5183,7 +5183,7 @@
      "med_tall": 2,
      "verdsatt": 0,
      "markedsverdi_mrd": 6.6,
-     "andel_av_borsen": 0.001259,
+     "andel_av_borsen": 0.001269,
      "median": {
       "vekst": {
        "verdi": null,
@@ -5247,7 +5247,7 @@
      "med_tall": 0,
      "verdsatt": 0,
      "markedsverdi_mrd": 2.2,
-     "andel_av_borsen": 0.0004305,
+     "andel_av_borsen": 0.000423,
      "median": {
       "vekst": {
        "verdi": null,
@@ -5298,7 +5298,7 @@
        "antall": 0
       },
       "kursendring_1aar": {
-       "verdi": -0.03656,
+       "verdi": -0.03871,
        "antall": 3
       }
      }
