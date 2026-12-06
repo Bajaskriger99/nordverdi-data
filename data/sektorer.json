@@ -53,8 +53,8 @@
     "antall": 30
    },
    "utbytte": {
-    "verdi": 0.04196,
-    "antall": 79
+    "verdi": 0.04212,
+    "antall": 104
    },
    "kursendring_1aar": {
     "verdi": 0.03522,
@@ -155,8 +155,8 @@
      "antall": 0
     },
     "utbytte": {
-     "verdi": 0.07425,
-     "antall": 20
+     "verdi": 0.06942,
+     "antall": 22
     },
     "kursendring_1aar": {
      "verdi": 0.1328,
@@ -219,8 +219,8 @@
        "antall": 0
       },
       "utbytte": {
-       "verdi": 0.07537,
-       "antall": 18
+       "verdi": 0.07425,
+       "antall": 20
       },
       "kursendring_1aar": {
        "verdi": 0.2062,
@@ -1103,8 +1103,8 @@
      "antall": 0
     },
     "utbytte": {
-     "verdi": 0.03315,
-     "antall": 17
+     "verdi": 0.04127,
+     "antall": 28
     },
     "kursendring_1aar": {
      "verdi": 0.2765,
@@ -1168,7 +1168,7 @@
       },
       "utbytte": {
        "verdi": 0.04168,
-       "antall": 11
+       "antall": 13
       },
       "kursendring_1aar": {
        "verdi": 0.4471,
@@ -1231,8 +1231,8 @@
        "antall": 0
       },
       "utbytte": {
-       "verdi": null,
-       "antall": 1
+       "verdi": 0.04196,
+       "antall": 3
       },
       "kursendring_1aar": {
        "verdi": 0.2374,
@@ -1295,8 +1295,8 @@
        "antall": 0
       },
       "utbytte": {
-       "verdi": null,
-       "antall": 1
+       "verdi": 0.04393,
+       "antall": 7
       },
       "kursendring_1aar": {
        "verdi": 0.3518,
@@ -1359,8 +1359,8 @@
        "antall": 0
       },
       "utbytte": {
-       "verdi": null,
-       "antall": 2
+       "verdi": 0.01236,
+       "antall": 3
       },
       "kursendring_1aar": {
        "verdi": 0.1668,
@@ -1642,7 +1642,7 @@
     },
     "utbytte": {
      "verdi": 0.0528,
-     "antall": 15
+     "antall": 19
     },
     "kursendring_1aar": {
      "verdi": 0.05864,
@@ -1705,8 +1705,8 @@
        "antall": 25
       },
       "utbytte": {
-       "verdi": 0.05473,
-       "antall": 10
+       "verdi": 0.0528,
+       "antall": 13
       },
       "kursendring_1aar": {
        "verdi": 0.03522,
@@ -1962,7 +1962,7 @@
       },
       "utbytte": {
        "verdi": null,
-       "antall": 0
+       "antall": 1
       },
       "kursendring_1aar": {
        "verdi": null,
@@ -2483,7 +2483,7 @@
     },
     "utbytte": {
      "verdi": 0.03868,
-     "antall": 5
+     "antall": 7
     },
     "kursendring_1aar": {
      "verdi": -0.2211,
@@ -2547,7 +2547,7 @@
       },
       "utbytte": {
        "verdi": 0.03868,
-       "antall": 5
+       "antall": 7
       },
       "kursendring_1aar": {
        "verdi": -0.1331,
@@ -3353,7 +3353,7 @@
     },
     "utbytte": {
      "verdi": 0.02782,
-     "antall": 3
+     "antall": 5
     },
     "kursendring_1aar": {
      "verdi": 0.01715,
@@ -3480,8 +3480,8 @@
        "antall": 0
       },
       "utbytte": {
-       "verdi": null,
-       "antall": 2
+       "verdi": 0.01556,
+       "antall": 3
       },
       "kursendring_1aar": {
        "verdi": 0.01715,
@@ -3545,7 +3545,7 @@
       },
       "utbytte": {
        "verdi": null,
-       "antall": 0
+       "antall": 1
       },
       "kursendring_1aar": {
        "verdi": 1.148,
@@ -3704,7 +3704,7 @@
     },
     "utbytte": {
      "verdi": null,
-     "antall": 1
+     "antall": 2
     },
     "kursendring_1aar": {
      "verdi": -0.1883,
@@ -3768,7 +3768,7 @@
       },
       "utbytte": {
        "verdi": null,
-       "antall": 1
+       "antall": 2
       },
       "kursendring_1aar": {
        "verdi": null,
@@ -3926,8 +3926,8 @@
      "antall": 0
     },
     "utbytte": {
-     "verdi": 0.05592,
-     "antall": 4
+     "verdi": 0.04078,
+     "antall": 7
     },
     "kursendring_1aar": {
      "verdi": -0.1449,
@@ -3990,8 +3990,8 @@
        "antall": 0
       },
       "utbytte": {
-       "verdi": 0.05592,
-       "antall": 4
+       "verdi": 0.04078,
+       "antall": 7
       },
       "kursendring_1aar": {
        "verdi": -0.1503,
