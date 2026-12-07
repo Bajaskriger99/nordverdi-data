@@ -836,7 +836,7 @@
    "navn": "Industri",
    "antall": 39,
    "med_tall": 29,
-   "verdsatt": 0,
+   "verdsatt": 1,
    "markedsverdi_mrd": 654.4,
    "sektor": "Industri",
    "regel": "resten av Industri",
@@ -845,10 +845,10 @@
    "metode": "DCF av fri kontantstrøm, per segment når segmentene er ulike (summen av delene); de første årene fra ordrereserven",
    "hviler_paa": "vekst, margin, arbeidskapital",
    "median": {
-    "ev_ebitda": 9.621,
+    "ev_ebitda": 9.745,
     "p_e": 24.16,
     "pris_bok": null,
-    "ebitda_margin": 0.0806,
+    "ebitda_margin": 0.08439,
     "ek_avkastning": 0.08996,
     "kursendring_1aar": 0.1511
    },

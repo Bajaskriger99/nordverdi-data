@@ -4,7 +4,7 @@
  "borsen": {
   "antall": 288,
   "med_tall": 178,
-  "verdsatt": 14,
+  "verdsatt": 15,
   "markedsverdi_mrd": 5214.1,
   "andel_av_borsen": 1.0,
   "median": {
@@ -13,8 +13,8 @@
     "antall": 150
    },
    "ebitda_margin": {
-    "verdi": 0.1249,
-    "antall": 122
+    "verdi": 0.1291,
+    "antall": 123
    },
    "ebit_margin": {
     "verdi": 0.07186,
@@ -26,7 +26,7 @@
    },
    "nettogjeld_ebitda": {
     "verdi": 1.232,
-    "antall": 98
+    "antall": 99
    },
    "investeringsgrad": {
     "verdi": 0.06108,
@@ -37,8 +37,8 @@
     "antall": 139
    },
    "ev_ebitda": {
-    "verdi": 8.551,
-    "antall": 97
+    "verdi": 8.639,
+    "antall": 98
    },
    "ev_ebit": {
     "verdi": 14.65,
@@ -1054,7 +1054,7 @@
    ],
    "antall": 68,
    "med_tall": 45,
-   "verdsatt": 2,
+   "verdsatt": 3,
    "markedsverdi_mrd": 1277.0,
    "andel_av_borsen": 0.2449,
    "median": {
@@ -1063,8 +1063,8 @@
      "antall": 43
     },
     "ebitda_margin": {
-     "verdi": 0.1181,
-     "antall": 35
+     "verdi": 0.1323,
+     "antall": 36
     },
     "ebit_margin": {
      "verdi": 0.07878,
@@ -1075,8 +1075,8 @@
      "antall": 32
     },
     "nettogjeld_ebitda": {
-     "verdi": 1.232,
-     "antall": 31
+     "verdi": 1.202,
+     "antall": 32
     },
     "investeringsgrad": {
      "verdi": 0.0525,
@@ -1087,8 +1087,8 @@
      "antall": 42
     },
     "ev_ebitda": {
-     "verdi": 7.912,
-     "antall": 31
+     "verdi": 8.41,
+     "antall": 32
     },
     "ev_ebit": {
      "verdi": 15.8,
@@ -1182,7 +1182,7 @@
      "navn_icb": "General Industrials",
      "antall": 6,
      "med_tall": 6,
-     "verdsatt": 0,
+     "verdsatt": 1,
      "markedsverdi_mrd": 380.7,
      "andel_av_borsen": 0.07302,
      "median": {
@@ -1191,8 +1191,8 @@
        "antall": 6
       },
       "ebitda_margin": {
-       "verdi": 0.1243,
-       "antall": 4
+       "verdi": 0.1465,
+       "antall": 5
       },
       "ebit_margin": {
        "verdi": 0.08995,
@@ -1203,8 +1203,8 @@
        "antall": 6
       },
       "nettogjeld_ebitda": {
-       "verdi": 1.339,
-       "antall": 4
+       "verdi": 0.6122,
+       "antall": 5
       },
       "investeringsgrad": {
        "verdi": null,
@@ -1215,8 +1215,8 @@
        "antall": 6
       },
       "ev_ebitda": {
-       "verdi": 7.691,
-       "antall": 4
+       "verdi": 7.896,
+       "antall": 5
       },
       "ev_ebit": {
        "verdi": 24.46,
