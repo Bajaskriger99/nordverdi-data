@@ -4,7 +4,7 @@
  "borsen": {
   "antall": 288,
   "med_tall": 178,
-  "verdsatt": 17,
+  "verdsatt": 18,
   "markedsverdi_mrd": 5154.7,
   "andel_av_borsen": 1.0,
   "median": {
@@ -1054,7 +1054,7 @@
    ],
    "antall": 68,
    "med_tall": 45,
-   "verdsatt": 3,
+   "verdsatt": 4,
    "markedsverdi_mrd": 1260.0,
    "andel_av_borsen": 0.2444,
    "median": {
@@ -1374,7 +1374,7 @@
      "navn_icb": "Electronic and Electrical Equipment",
      "antall": 12,
      "med_tall": 8,
-     "verdsatt": 0,
+     "verdsatt": 1,
      "markedsverdi_mrd": 48.3,
      "andel_av_borsen": 0.009366,
      "median": {

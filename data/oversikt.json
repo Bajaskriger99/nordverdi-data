@@ -11405,10 +11405,10 @@
    "ek_avkastning": 0.1395,
    "grunnlag": "12 mnd",
    "engangs": null,
-   "status": "tall",
+   "status": "verdsatt",
    "utvalg": true,
-   "verdi_per_aksje": null,
-   "verdi_mot_kurs": null,
+   "verdi_per_aksje": 61.47,
+   "verdi_mot_kurs": -0.3193,
    "kursendring_1aar": 0.3682,
    "kurs_1aar": [
     66.0,
@@ -24459,6 +24459,21 @@
    "spenn_navn": "scenarioene",
    "usikkerhet": "svært høy",
    "kurs_mot_spenn": "innenfor"
+  },
+  {
+   "ticker": "KIT",
+   "navn": "Kitron ASA",
+   "analysetype": "industri",
+   "analysetype_navn": "Industri",
+   "grunnlag_tekst": "analysert fra bunnen",
+   "verdi_per_aksje": 61.47,
+   "kurs": 90.3,
+   "verdi_mot_kurs": -0.3193,
+   "spenn_lav": 51.63,
+   "spenn_hoy": 73.07,
+   "spenn_navn": "scenarioene",
+   "usikkerhet": "middels",
+   "kurs_mot_spenn": "over"
   },
   {
    "ticker": "AKSO",
