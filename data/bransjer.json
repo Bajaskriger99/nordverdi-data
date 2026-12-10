@@ -1,5 +1,5 @@
 {
- "laget": "2026-12-09",
+ "laget": "2026-12-10",
  "typer": [
   {
    "id": "olje_gass",
@@ -7,7 +7,7 @@
    "antall": 16,
    "med_tall": 11,
    "verdsatt": 3,
-   "markedsverdi_mrd": 1319.2,
+   "markedsverdi_mrd": 1309.7,
    "sektor": "Energi",
    "regel": "Integrated Oil and Gas, Crude Producers",
    "tall": "produksjon, reserver (2P) og ressurser (2C) per felt, produksjonskost per fat, investeringer per felt, oppnådd pris, skattesaldo; utenfor Norge: avtalene (andel, kostnadsolje og profittolje, royalty)",
@@ -15,12 +15,12 @@
    "metode": "Verdien del for del: 2P per felt og risikojustert 2C, uten terminalverdi; videre drift for seg; skatten og avtalene i hvert land",
    "hviler_paa": "olje- og gasspris, profil per felt, investeringer",
    "median": {
-    "ev_ebitda": 2.461,
-    "p_e": 12.09,
+    "ev_ebitda": 2.457,
+    "p_e": 12.03,
     "pris_bok": null,
     "ebitda_margin": 0.5232,
     "ek_avkastning": 0.07753,
-    "kursendring_1aar": 0.2934
+    "kursendring_1aar": 0.3286
    },
    "bransjetall": [
     {
@@ -745,7 +745,7 @@
    "antall": 21,
    "med_tall": 10,
    "verdsatt": 2,
-   "markedsverdi_mrd": 188.0,
+   "markedsverdi_mrd": 187.2,
    "sektor": "Energi, Industri",
    "regel": "Offshore Drilling; eiere av rigger og fartøy etter egen beskrivelse",
    "tall": "enhetene (antall, type, alder), dagrate, utnyttelse, kontraktsreserve per enhet, driftskost per døgn, kostnad for å ta enheter i drift igjen",
@@ -753,12 +753,12 @@
    "metode": "DCF per enhet: kontraktene først, så forutsatt dagrate og utnyttelse over levetiden; NAV ved siden av når verdiene er oppgitt",
    "hviler_paa": "dagraten etter kontraktene, utnyttelse, levetid",
    "median": {
-    "ev_ebitda": 6.313,
-    "p_e": 9.415,
+    "ev_ebitda": 6.323,
+    "p_e": 9.487,
     "pris_bok": null,
     "ebitda_margin": 0.4718,
     "ek_avkastning": 0.1174,
-    "kursendring_1aar": 0.1754
+    "kursendring_1aar": 0.1853
    },
    "bransjetall": []
   },
@@ -768,7 +768,7 @@
    "antall": 10,
    "med_tall": 10,
    "verdsatt": 1,
-   "markedsverdi_mrd": 171.5,
+   "markedsverdi_mrd": 169.7,
    "sektor": "Energi",
    "regel": "Oil Equipment and Services som ikke eier rigger eller fartøy",
    "tall": "ordreinngang, ordrereserve, omsetning og margin per segment; seismikk: investeringene i datalageret og forhåndssalget",
@@ -776,12 +776,12 @@
    "metode": "DCF av fri kontantstrøm; de første årene fra ordrereserven, så oljeselskapenes investeringer; marginen over syklusen",
    "hviler_paa": "investeringene i bransjen, margin, arbeidskapital",
    "median": {
-    "ev_ebitda": 4.293,
-    "p_e": 12.13,
+    "ev_ebitda": 4.264,
+    "p_e": 12.17,
     "pris_bok": null,
     "ebitda_margin": 0.1034,
     "ek_avkastning": 0.09256,
-    "kursendring_1aar": 0.07006
+    "kursendring_1aar": 0.07788
    },
    "bransjetall": []
   },
@@ -791,7 +791,7 @@
    "antall": 12,
    "med_tall": 7,
    "verdsatt": 1,
-   "markedsverdi_mrd": 10.6,
+   "markedsverdi_mrd": 10.4,
    "sektor": "Energi, Forsyning",
    "regel": "Alternative Fuels, Renewable Energy Equipment; i Forsyning det som ikke er kraft",
    "tall": "ordreinngang, ordrereserve, kapasitet, kontanter, kontantforbruk, måneder til pengene er brukt opp; utviklere: prosjektene per fase",
@@ -804,7 +804,7 @@
     "pris_bok": null,
     "ebitda_margin": -0.4811,
     "ek_avkastning": -0.7459,
-    "kursendring_1aar": -0.1695
+    "kursendring_1aar": -0.1743
    },
    "bransjetall": []
   },
@@ -814,7 +814,7 @@
    "antall": 27,
    "med_tall": 14,
    "verdsatt": 1,
-   "markedsverdi_mrd": 524.9,
+   "markedsverdi_mrd": 509.4,
    "sektor": "Industri, Energi, Finans",
    "regel": "Marine Transportation; skipseiere etter egen beskrivelse",
    "tall": "flåten per segment (antall, alder, eid og innleid), TCE per segment, andelen på spot og på tidsbefraktning, kontraktsreserve, driftskost per døgn, raten som gir null i resultat, skipsverdier der de er oppgitt, nybygg; andre segmenter (logistikk, terminaler) for seg",
@@ -822,12 +822,12 @@
    "metode": "DCF av flåten: inngåtte kontrakter først, så en forutsatt rate; NAV ved siden av når skipsverdiene er oppgitt; andre segmenter med DCF for seg",
    "hviler_paa": "rate, utnyttelse, flåtens levetid",
    "median": {
-    "ev_ebitda": 7.651,
-    "p_e": 7.771,
+    "ev_ebitda": 7.561,
+    "p_e": 7.789,
     "pris_bok": null,
     "ebitda_margin": 0.49,
     "ek_avkastning": 0.1258,
-    "kursendring_1aar": 0.5844
+    "kursendring_1aar": 0.5948
    },
    "bransjetall": []
   },
@@ -837,7 +837,7 @@
    "antall": 39,
    "med_tall": 29,
    "verdsatt": 1,
-   "markedsverdi_mrd": 662.7,
+   "markedsverdi_mrd": 663.8,
    "sektor": "Industri",
    "regel": "resten av Industri",
    "tall": "ordreinngang, ordrereserve, omsetning og margin per segment, arbeidskapital",
@@ -845,12 +845,12 @@
    "metode": "DCF av fri kontantstrøm, per segment når segmentene er ulike (summen av delene); de første årene fra ordrereserven",
    "hviler_paa": "vekst, margin, arbeidskapital",
    "median": {
-    "ev_ebitda": 9.906,
-    "p_e": 24.39,
+    "ev_ebitda": 9.805,
+    "p_e": 24.4,
     "pris_bok": null,
     "ebitda_margin": 0.08439,
     "ek_avkastning": 0.08996,
-    "kursendring_1aar": 0.1615
+    "kursendring_1aar": 0.1578
    },
    "bransjetall": []
   },
@@ -860,7 +860,7 @@
    "antall": 33,
    "med_tall": 16,
    "verdsatt": 2,
-   "markedsverdi_mrd": 725.4,
+   "markedsverdi_mrd": 714.4,
    "sektor": "Finans",
    "regel": "Banks",
    "tall": "rentenetto, provisjoner, kostnadsgrad, tap, utlån, innskudd, ren kjernekapital, kravet til den og bankens eget mål, egenkapitalbevisbrøken",
@@ -869,11 +869,11 @@
    "hviler_paa": "egenkapitalavkastning, tap, kapitalmålet, avkastningskrav",
    "median": {
     "ev_ebitda": null,
-    "p_e": 13.08,
+    "p_e": 12.96,
     "pris_bok": 1.152,
     "ebitda_margin": null,
     "ek_avkastning": 0.098,
-    "kursendring_1aar": 0.05953
+    "kursendring_1aar": 0.05848
    },
    "bransjetall": [
     {
@@ -1245,7 +1245,7 @@
    "antall": 3,
    "med_tall": 2,
    "verdsatt": 1,
-   "markedsverdi_mrd": 278.6,
+   "markedsverdi_mrd": 274.5,
    "sektor": "Finans",
    "regel": "Insurance",
    "tall": "premier, skadeprosent, kostnadsprosent, kombinert prosent, avviklingsgevinster, finansavkastning, solvensgrad og solvensmålet; livsforsikring: kontraktsmarginen (CSM), kapitalgenereringen og forvaltningskapitalen",
@@ -1254,11 +1254,11 @@
    "hviler_paa": "kombinert prosent, finansavkastning, solvensmålet",
    "median": {
     "ev_ebitda": null,
-    "p_e": 20.26,
-    "pris_bok": 5.303,
+    "p_e": 19.99,
+    "pris_bok": 5.249,
     "ebitda_margin": null,
     "ek_avkastning": 0.325,
-    "kursendring_1aar": 0.066
+    "kursendring_1aar": 0.05711
    },
    "bransjetall": []
   },
@@ -1268,7 +1268,7 @@
    "antall": 12,
    "med_tall": 10,
    "verdsatt": 1,
-   "markedsverdi_mrd": 255.9,
+   "markedsverdi_mrd": 249.0,
    "sektor": "Finans, Energi, Industri, Råvarer, Konsumvarer",
    "regel": "Diversified Financial Services, investeringsfond; holdingselskaper etter egen beskrivelse",
    "tall": "verdien av hver post, NAV per aksje, nettogjeld og driftskostnader i morselskapet",
@@ -1276,12 +1276,12 @@
    "metode": "NAV: børsnoterte poster til kurs, de store unoterte med sin egen modell, minus nettogjeld og kapitaliserte kostnader i morselskapet",
    "hviler_paa": "verdien av de største postene",
    "median": {
-    "ev_ebitda": 23.8,
-    "p_e": 14.71,
+    "ev_ebitda": 22.73,
+    "p_e": 13.91,
     "pris_bok": null,
     "ebitda_margin": 0.1382,
     "ek_avkastning": 0.04804,
-    "kursendring_1aar": 0.0031
+    "kursendring_1aar": -0.002564
    },
    "bransjetall": []
   },
@@ -1299,12 +1299,12 @@
    "metode": "Inkasso: egenkapitalavkastning mot krav, bygd på forventet innkreving; megling: inntjening over syklusen og utdeling",
    "hviler_paa": "innkreving mot prognosen, finansieringskost; aktiviteten i markedet",
    "median": {
-    "ev_ebitda": 8.54,
+    "ev_ebitda": 8.564,
     "p_e": 9.558,
     "pris_bok": null,
     "ebitda_margin": 0.4854,
     "ek_avkastning": 0.1088,
-    "kursendring_1aar": -0.1707
+    "kursendring_1aar": -0.1449
    },
    "bransjetall": []
   },
@@ -1314,7 +1314,7 @@
    "antall": 6,
    "med_tall": 3,
    "verdsatt": 0,
-   "markedsverdi_mrd": 39.7,
+   "markedsverdi_mrd": 39.2,
    "sektor": "Eiendom",
    "regel": "Real Estate",
    "tall": "leieinntekter, eiendomsverdi, netto yield i verdivurderingen, ledighet, gjenværende leietid, rentesikring, NAV (EPRA NTA); utviklere: prosjektene og tomtene",
@@ -1323,11 +1323,11 @@
    "hviler_paa": "yield, renter, ledighet",
    "median": {
     "ev_ebitda": null,
-    "p_e": 7.287,
+    "p_e": 7.321,
     "pris_bok": null,
     "ebitda_margin": null,
     "ek_avkastning": 0.05192,
-    "kursendring_1aar": 0.00411
+    "kursendring_1aar": 0.00204
    },
    "bransjetall": []
   },
@@ -1337,7 +1337,7 @@
    "antall": 17,
    "med_tall": 11,
    "verdsatt": 0,
-   "markedsverdi_mrd": 66.0,
+   "markedsverdi_mrd": 65.9,
    "sektor": "Forbruksvarer, Forsyning",
    "regel": "Forbruksvarer",
    "tall": "vekst i sammenlignbare butikker, antall butikker, bruttomargin; fly: setekapasitet, kabinfaktor, inntekt og kostnad per setekilometer, drivstoff; bolig: boliger solgt og i produksjon, tomtebanken",
@@ -1345,12 +1345,12 @@
    "metode": "DCF av fri kontantstrøm; boligbyggere: prosjektene og tomtebanken",
    "hviler_paa": "volum, bruttomargin, kostnader og leie",
    "median": {
-    "ev_ebitda": 7.861,
-    "p_e": 21.18,
+    "ev_ebitda": 7.791,
+    "p_e": 20.89,
     "pris_bok": null,
     "ebitda_margin": 0.07045,
     "ek_avkastning": 0.08379,
-    "kursendring_1aar": -0.09377
+    "kursendring_1aar": -0.08478
    },
    "bransjetall": []
   },
@@ -1360,7 +1360,7 @@
    "antall": 19,
    "med_tall": 7,
    "verdsatt": 1,
-   "markedsverdi_mrd": 297.7,
+   "markedsverdi_mrd": 293.9,
    "sektor": "Konsumvarer",
    "regel": "Farming, Fishing",
    "tall": "slaktevolum per region, EBIT per kg (selskapets eget), kostnad per kg, biomasse, konsesjoner",
@@ -1368,12 +1368,12 @@
    "metode": "DCF del for del, bygd på slaktevolum og EBIT per kg",
    "hviler_paa": "laksepris, kostnad per kg, volum",
    "median": {
-    "ev_ebitda": 13.98,
-    "p_e": 37.3,
+    "ev_ebitda": 13.8,
+    "p_e": 36.72,
     "pris_bok": null,
     "ebitda_margin": 0.1774,
     "ek_avkastning": 0.05142,
-    "kursendring_1aar": -0.04488
+    "kursendring_1aar": -0.05371
    },
    "bransjetall": [
     {
@@ -2043,7 +2043,7 @@
     "pris_bok": null,
     "ebitda_margin": -0.2867,
     "ek_avkastning": null,
-    "kursendring_1aar": -0.481
+    "kursendring_1aar": -0.4678
    },
    "bransjetall": []
   },
@@ -2053,7 +2053,7 @@
    "antall": 25,
    "med_tall": 19,
    "verdsatt": 0,
-   "markedsverdi_mrd": 166.3,
+   "markedsverdi_mrd": 164.3,
    "sektor": "Teknologi, Telekommunikasjon",
    "regel": "Teknologi, og Telecommunications Equipment",
    "tall": "gjentakende inntekter, organisk vekst, kundefrafall, balanseført utvikling; IT-tjenester: konsulenter, utnyttelse, timepris",
@@ -2061,12 +2061,12 @@
    "metode": "DCF der vekst og margin går mot et modent nivå; balanseført utvikling regnes som investering",
    "hviler_paa": "hvor lenge veksten varer, margin i moden fase",
    "median": {
-    "ev_ebitda": 18.44,
-    "p_e": 22.32,
+    "ev_ebitda": 18.21,
+    "p_e": 22.2,
     "pris_bok": null,
     "ebitda_margin": 0.08147,
     "ek_avkastning": 0.01942,
-    "kursendring_1aar": -0.1724
+    "kursendring_1aar": -0.1761
    },
    "bransjetall": []
   },
@@ -2076,7 +2076,7 @@
    "antall": 1,
    "med_tall": 1,
    "verdsatt": 0,
-   "markedsverdi_mrd": 179.5,
+   "markedsverdi_mrd": 181.4,
    "sektor": "Telekommunikasjon",
    "regel": "Telecommunications Services",
    "tall": "abonnenter, inntekt per abonnent, kundefrafall, investeringer, spektrum",
@@ -2112,7 +2112,7 @@
     "pris_bok": null,
     "ebitda_margin": null,
     "ek_avkastning": null,
-    "kursendring_1aar": 0.4124
+    "kursendring_1aar": 0.5001
    },
    "bransjetall": []
   },
@@ -2122,7 +2122,7 @@
    "antall": 13,
    "med_tall": 9,
    "verdsatt": 0,
-   "markedsverdi_mrd": 15.1,
+   "markedsverdi_mrd": 15.0,
    "sektor": "Helse",
    "regel": "resten av Helse",
    "tall": "vekst per produkt og marked, bruttomargin, forskning og utvikling",
@@ -2130,12 +2130,12 @@
    "metode": "DCF av fri kontantstrøm",
    "hviler_paa": "vekst, margin, godkjenninger",
    "median": {
-    "ev_ebitda": 23.28,
-    "p_e": 44.81,
+    "ev_ebitda": 23.14,
+    "p_e": 44.77,
     "pris_bok": null,
     "ebitda_margin": 0.1046,
     "ek_avkastning": null,
-    "kursendring_1aar": -0.08299
+    "kursendring_1aar": -0.07843
    },
    "bransjetall": []
   },
@@ -2145,7 +2145,7 @@
    "antall": 9,
    "med_tall": 6,
    "verdsatt": 2,
-   "markedsverdi_mrd": 263.7,
+   "markedsverdi_mrd": 261.4,
    "sektor": "Råvarer",
    "regel": "resten av Råvarer",
    "tall": "produksjon og kapasitet, oppnådd pris, kostnad per tonn (energi og innsatsvarer), energikontraktene",
@@ -2153,12 +2153,12 @@
    "metode": "DCF del for del med en prisbane (utgangspunktet, så like steg til en langsiktig pris i faste priser); EBITDA ved faste referansepriser pluss selskapets egne følsomheter for prisene (for en pris i dollar ganget med dollarkursen mot referansekursen), ellers volum, pris og kostnad per tonn; tilknyttede deler med egen verdi; EBITDA midt i syklusen som kontroll",
    "hviler_paa": "råvarepris, energikost, syklus",
    "median": {
-    "ev_ebitda": 5.164,
-    "p_e": 9.14,
+    "ev_ebitda": 5.114,
+    "p_e": 9.229,
     "pris_bok": null,
     "ebitda_margin": 0.137,
     "ek_avkastning": 0.1055,
-    "kursendring_1aar": 0.1709
+    "kursendring_1aar": 0.1918
    },
    "bransjetall": []
   },
@@ -2168,7 +2168,7 @@
    "antall": 6,
    "med_tall": 1,
    "verdsatt": 0,
-   "markedsverdi_mrd": 0.9,
+   "markedsverdi_mrd": 1.0,
    "sektor": "Råvarer",
    "regel": "General Mining, Gold Mining",
    "tall": "ressurser og reserver (JORC eller NI 43-101), hvor langt studiene er kommet, investeringsbehovet, kontanter, kontantforbruk",
@@ -2181,7 +2181,7 @@
     "pris_bok": null,
     "ebitda_margin": null,
     "ek_avkastning": null,
-    "kursendring_1aar": -0.3818
+    "kursendring_1aar": -0.4294
    },
    "bransjetall": []
   },
@@ -2204,7 +2204,7 @@
     "pris_bok": null,
     "ebitda_margin": null,
     "ek_avkastning": null,
-    "kursendring_1aar": -0.03994
+    "kursendring_1aar": -0.04032
    },
    "bransjetall": []
   }
