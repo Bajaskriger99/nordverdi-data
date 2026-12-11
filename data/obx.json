@@ -1,16 +1,16 @@
 {
  "tittel": "OBX-indeksen",
  "ingress": "De 25 mest omsatte aksjene på Oslo Børs, veid slik Euronext gjør det. Her står hvem som bærer indeksen, hva som drev avkastningen, og hva indeksen er priset til.",
- "datoer": "Vektene per 30.09.2026 og medlemmene per 27.11.2026, fra Euronext. Kursene per 10.12.2026.",
+ "datoer": "Vektene per 30.09.2026 og medlemmene per 27.11.2026, fra Euronext. Kursene per 11.12.2026.",
  "vektdato": "2026-09-30",
  "medlemsdato": "2026-11-27",
- "kursdato": "2026-12-10",
+ "kursdato": "2026-12-11",
  "regnskapsaar": "2025",
  "kort_fortalt": [
   "Selskapene som rapporterer i dollar, veier 41 % av OBX og står for 39 % av overskuddet og 45 % av utbyttet i 2025. De som rapporterer i euro: 7 %, 9 % og 4 %.",
   "Olje og gass, oljeservice, sjømat, råvarer og rederi veier 54 % av OBX og står for 52 % av overskuddet og 55 % av utbyttet i 2025.",
   "I 2025 ga OBX 20,2 % med utbytte og 14,1 % uten. Resultatene i dagens selskaper falt 21 % målt i kroner, og P/E gikk fra 11,0 til 15,6.",
-  "Hittil i 2026 har OBX gitt 27,9 % med utbytte. Mest bidro Kongsberg Gruppen ASA og Equinor ASA, med 7,3 og 6,7 prosentpoeng.",
+  "Hittil i 2026 har OBX gitt 24,1 % med utbytte. Mest bidro Kongsberg Gruppen ASA og Equinor ASA, med 6,8 og 5,7 prosentpoeng.",
   "OBX er priset til 18,4 ganger resultatet for 2025, hele børsen til 17,4. Uten Equinor ASA er OBX priset til 18,3."
  ],
  "selskapene": {
@@ -389,11 +389,11 @@
   "ingress": "Avkastningen med utbytte er kursendringen pluss utbyttet. Kursendringen er delt i hvor mye resultatene endret seg, og hvor mye høyere eller lavere aksjene ble priset (P/E).",
   "mot_osebx": {
    "tittel": "OBX mot hovedindeksen",
-   "tekst": "Fra 31.12.2024 til 10.12.2026 ga OBX 53,7 % og hovedindeksen OSEBX 49,7 %, begge med utbytte.",
+   "tekst": "Fra 31.12.2024 til 11.12.2026 ga OBX 49,1 % og hovedindeksen OSEBX 45,3 %, begge med utbytte.",
    "enhet": "Med utbytte, 31.12.2024 = 100",
    "format": "tall",
    "fra": "2024-12-31",
-   "til": "2026-12-10",
+   "til": "2026-12-11",
    "serier": [
     {
      "navn": "OBX",
@@ -2887,6 +2887,11 @@
        2026.9397,
        153.73,
        "2026-12-10"
+      ],
+      [
+       2026.9425,
+       149.12,
+       "2026-12-11"
       ]
      ]
     },
@@ -5382,6 +5387,11 @@
        2026.9397,
        149.66,
        "2026-12-10"
+      ],
+      [
+       2026.9425,
+       145.28,
+       "2026-12-11"
       ]
      ]
     }
@@ -5390,20 +5400,20 @@
    "kilde": {
     "navn": "Euronext, OBX Total Return Index",
     "url": "https://live.euronext.com/en/product/indices/NO0000000021-XOSL",
-    "oppdatert": "2026-12-10",
+    "oppdatert": "2026-12-11",
     "side": null
    },
    "kilder": [
     {
      "navn": "Euronext, OBX Total Return Index",
      "url": "https://live.euronext.com/en/product/indices/NO0000000021-XOSL",
-     "oppdatert": "2026-12-10",
+     "oppdatert": "2026-12-11",
      "side": null
     },
     {
      "navn": "Euronext, Oslo Børs Benchmark Index_GI (OSEBX)",
      "url": "https://live.euronext.com/en/product/indices/NO0007035327-XOSL",
-     "oppdatert": "2026-12-10",
+     "oppdatert": "2026-12-11",
      "side": null
     },
     {
@@ -5528,15 +5538,15 @@
     "resultat_mangler": null
    },
    {
-    "navn": "2026 til 10.12",
+    "navn": "2026 til 11.12",
     "fra": "2025-12-31",
-    "til": "2026-12-10",
+    "til": "2026-12-11",
     "obx": {
-     "med_utbytte": 0.279441,
-     "uten_utbytte": 0.220294,
-     "utbytte": 0.059147
+     "med_utbytte": 0.241077,
+     "uten_utbytte": 0.183697,
+     "utbytte": 0.05738
     },
-    "kurv": 0.216486,
+    "kurv": 0.17962,
     "antall": 22,
     "resultat": null,
     "pe_fra": null,
@@ -5550,41 +5560,41 @@
      {
       "ticker": "KOG",
       "navn": "Kongsberg Gruppen ASA",
-      "bidrag": 0.073113,
-      "kurs": 0.884616,
+      "bidrag": 0.068325,
+      "kurs": 0.826679,
       "vekt": 0.08265,
       "fisjon": "2026-04-23"
      },
      {
       "ticker": "EQNR",
       "navn": "Equinor ASA",
-      "bidrag": 0.066925,
-      "kurs": 0.640506,
+      "bidrag": 0.056961,
+      "kurs": 0.545148,
       "vekt": 0.104487,
       "fisjon": null
      },
      {
       "ticker": "SUBC",
       "navn": "Subsea 7 S.A.",
-      "bidrag": 0.029542,
-      "kurs": 0.889764,
+      "bidrag": 0.02781,
+      "kurs": 0.837598,
       "vekt": 0.033202,
-      "fisjon": null
-     },
-     {
-      "ticker": "DNB",
-      "navn": "DNB Bank ASA",
-      "bidrag": 0.01719,
-      "kurs": 0.15524,
-      "vekt": 0.110735,
       "fisjon": null
      },
      {
       "ticker": "FRO",
       "navn": "Frontline plc",
-      "bidrag": 0.016616,
-      "kurs": 1.138939,
+      "bidrag": 0.014825,
+      "kurs": 1.016187,
       "vekt": 0.014589,
+      "fisjon": null
+     },
+     {
+      "ticker": "DNB",
+      "navn": "DNB Bank ASA",
+      "bidrag": 0.013099,
+      "kurs": 0.118295,
+      "vekt": 0.110735,
       "fisjon": null
      }
     ],
@@ -5592,41 +5602,41 @@
      {
       "ticker": "NHY",
       "navn": "Norsk Hydro ASA",
-      "bidrag": -0.012227,
-      "kurs": -0.167263,
+      "bidrag": -0.014172,
+      "kurs": -0.193862,
       "vekt": 0.073101,
       "fisjon": null
      },
      {
       "ticker": "TOM",
       "navn": "Tomra Systems ASA",
-      "bidrag": -0.00868,
-      "kurs": -0.423162,
+      "bidrag": -0.00865,
+      "kurs": -0.421691,
       "vekt": 0.020513,
-      "fisjon": null
-     },
-     {
-      "ticker": "TEL",
-      "navn": "Telenor ASA",
-      "bidrag": -0.006316,
-      "kurs": -0.096115,
-      "vekt": 0.065715,
       "fisjon": null
      },
      {
       "ticker": "VEND",
       "navn": "Vend Marketplaces ASA",
-      "bidrag": -0.006058,
-      "kurs": -0.176429,
+      "bidrag": -0.006328,
+      "kurs": -0.184286,
       "vekt": 0.034339,
       "fisjon": null
      },
      {
-      "ticker": "YAR",
-      "navn": "Yara International ASA",
-      "bidrag": -0.004082,
-      "kurs": -0.081884,
-      "vekt": 0.049857,
+      "ticker": "TEL",
+      "navn": "Telenor ASA",
+      "bidrag": -0.005779,
+      "kurs": -0.087935,
+      "vekt": 0.065715,
+      "fisjon": null
+     },
+     {
+      "ticker": "MOWI",
+      "navn": "Mowi ASA",
+      "bidrag": -0.004304,
+      "kurs": -0.054276,
+      "vekt": 0.079296,
       "fisjon": null
      }
     ],
@@ -5643,25 +5653,25 @@
    {
     "navn": "Euronext, OBX Total Return Index",
     "url": "https://live.euronext.com/en/product/indices/NO0000000021-XOSL",
-    "oppdatert": "2026-12-10",
+    "oppdatert": "2026-12-11",
     "side": null
    },
    {
     "navn": "Euronext, OBX Price Index",
     "url": "https://live.euronext.com/en/product/indices/NO0007035376-XOSL",
-    "oppdatert": "2026-12-10",
+    "oppdatert": "2026-12-11",
     "side": null
    },
    {
     "navn": "Euronext, sluttkursene",
     "url": "https://live.euronext.com/en/markets/oslo/equities/list",
-    "oppdatert": "2026-12-10",
+    "oppdatert": "2026-12-11",
     "side": null
    },
    {
     "navn": "Norges Bank, valutakursene",
     "url": "https://www.norges-bank.no/tema/Statistikk/Valutakurser/",
-    "oppdatert": "2026-12-10",
+    "oppdatert": "2026-12-11",
     "side": null
    }
   ]
