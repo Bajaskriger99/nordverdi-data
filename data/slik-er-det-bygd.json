@@ -1,9 +1,9 @@
 {
- "laget": "2026-12-11",
+ "laget": "2026-12-12",
  "tittel": "Om NordVerdi",
  "overskrift": "Ingen vet hvor kursen går. Men du kan vite hva du kjøper.",
  "ingress": "NordVerdi regner ut hva selskapene på Oslo Børs er verdt, fra selskapenes egne rapporter og etter faste regler. Du får et spenn for verdien, ikke et kursmål, og kan følge hvert tall tilbake til kilden.",
- "status": "Nå: 288 selskaper, 178 med regnskapstall og 18 verdsatt. Kurser per 11.12.2026. Vi analyserer selskapene i OBX-indeksen og noen til; de andre har regnskapstall og multipler, uten verdi.",
+ "status": "Nå: 288 selskaper, 178 med regnskapstall og 14 verdsatt. Kurser per 11.12.2026. Vi analyserer 41 selskaper, de mest omsatte og de mest eide; de andre har regnskapstall og multipler, uten verdi.",
  "lofter": [
   {
    "tittel": "Faste regler, ingen følelser",
@@ -202,6 +202,28 @@
    },
    "sitat": null,
    "forskning": null,
+   "figur": false,
+   "detalj": false
+  },
+  {
+   "tittel": "Hvilke selskaper vi analyserer",
+   "avsnitt": [
+    "Vi analyserer selskapene i OBX-indeksen og de 35 aksjene med flest private aksjonærer, i alt 41 selskaper. OBX er de 25 mest omsatte aksjene på Oslo Børs, satt sammen av Euronext. Listen over de mest eide er AksjeNorges for 3. kvartal 2026. 19 selskaper står på begge listene.",
+    "Utvalget går vi gjennom to ganger i året, når Euronext reviderer OBX i mars og september, med den siste listen fra AksjeNorge. Et selskap som faller ut, beholder verdien til neste gjennomgang. Er det fortsatt ute da, tas verdien av siden, og selskapet får regnskapstall og multipler som resten av børsen."
+   ],
+   "punkter": null,
+   "lenke": null,
+   "sitat": null,
+   "forskning": [
+    {
+     "navn": "Euronext, sammensetningen av OBX-indeksen",
+     "url": "https://live.euronext.com/en/popout-page/getIndexComposition/NO0000000021-XOSL"
+    },
+    {
+     "navn": "AksjeNorge, Nordmenn og aksjer, 3. kvartal 2026, s. 10",
+     "url": "https://aksjenorge.no/wp-content/uploads/2026/10/AksjeNorge-Rapport-Statistikk-Q3-2026-final.pdf"
+    }
+   ],
    "figur": false,
    "detalj": false
   },

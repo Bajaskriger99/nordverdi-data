@@ -1,5 +1,5 @@
 {
- "laget": "2026-12-11",
+ "laget": "2026-12-12",
  "kursdato": "2026-12-11",
  "analysetyper": [
   {
@@ -2832,10 +2832,10 @@
    "engangs": {
     "utbytte": "Utbyttet i 2025 er over dobbelt så stort som årene før: trolig et ekstraordinært utbytte."
    },
-   "status": "verdsatt",
-   "utvalg": true,
-   "verdi_per_aksje": 19.09,
-   "verdi_mot_kurs": -0.2045,
+   "status": "tall",
+   "utvalg": false,
+   "verdi_per_aksje": null,
+   "verdi_mot_kurs": null,
    "kursendring_1aar": 0.4235,
    "kurs_1aar": [
     16.86,
@@ -5960,10 +5960,10 @@
    "ek_avkastning": 0.1117,
    "grunnlag": "12 mnd",
    "engangs": null,
-   "status": "verdsatt",
-   "utvalg": true,
-   "verdi_per_aksje": 3.986,
-   "verdi_mot_kurs": -0.7977,
+   "status": "tall",
+   "utvalg": false,
+   "verdi_per_aksje": null,
+   "verdi_mot_kurs": null,
    "kursendring_1aar": 0.2918,
    "kurs_1aar": [
     15.25,
@@ -6046,10 +6046,10 @@
    "ek_avkastning": 0.2285,
    "grunnlag": "12 mnd",
    "engangs": null,
-   "status": "verdsatt",
-   "utvalg": true,
-   "verdi_per_aksje": 135.5,
-   "verdi_mot_kurs": -0.0364,
+   "status": "tall",
+   "utvalg": false,
+   "verdi_per_aksje": null,
+   "verdi_mot_kurs": null,
    "kursendring_1aar": 0.4926,
    "kurs_1aar": [
     94.2,
@@ -16167,10 +16167,10 @@
    "engangs": {
     "utbytte": "Utbyttet i 2025 er over dobbelt så stort som årene før: trolig et ekstraordinært utbytte."
    },
-   "status": "verdsatt",
-   "utvalg": true,
-   "verdi_per_aksje": 111.8,
-   "verdi_mot_kurs": 0.08933,
+   "status": "tall",
+   "utvalg": false,
+   "verdi_per_aksje": null,
+   "verdi_mot_kurs": null,
    "kursendring_1aar": 0.1793,
    "kurs_1aar": [
     87.0,
@@ -24352,21 +24352,6 @@
    "kurs_mot_spenn": "innenfor"
   },
   {
-   "ticker": "DOFG",
-   "navn": "DOF Group ASA",
-   "analysetype": "rigg_offshore",
-   "analysetype_navn": "Rigg og offshorefartøy",
-   "grunnlag_tekst": "analysert fra bunnen",
-   "verdi_per_aksje": 135.5,
-   "kurs": 140.6,
-   "verdi_mot_kurs": -0.0364,
-   "spenn_lav": 108.5,
-   "spenn_hoy": 158.5,
-   "spenn_navn": "scenarioene",
-   "usikkerhet": "middels",
-   "kurs_mot_spenn": "innenfor"
-  },
-  {
    "ticker": "MING",
    "navn": "SpareBank 1 SMN",
    "analysetype": "bank",
@@ -24379,21 +24364,6 @@
    "spenn_hoy": 235.6,
    "spenn_navn": "scenarioene",
    "usikkerhet": "lav",
-   "kurs_mot_spenn": "innenfor"
-  },
-  {
-   "ticker": "ODL",
-   "navn": "Odfjell Drilling Ltd",
-   "analysetype": "rigg_offshore",
-   "analysetype_navn": "Rigg og offshorefartøy",
-   "grunnlag_tekst": "analysert fra bunnen",
-   "verdi_per_aksje": 111.8,
-   "kurs": 102.6,
-   "verdi_mot_kurs": 0.08933,
-   "spenn_lav": 88.62,
-   "spenn_hoy": 133.7,
-   "spenn_navn": "scenarioene",
-   "usikkerhet": "middels",
    "kurs_mot_spenn": "innenfor"
   },
   {
@@ -24412,21 +24382,6 @@
    "kurs_mot_spenn": "over"
   },
   {
-   "ticker": "DNO",
-   "navn": "DNO ASA",
-   "analysetype": "olje_gass",
-   "analysetype_navn": "Olje og gass",
-   "grunnlag_tekst": "analysert fra bunnen",
-   "verdi_per_aksje": 3.986,
-   "kurs": 19.7,
-   "verdi_mot_kurs": -0.7977,
-   "spenn_lav": 0.0,
-   "spenn_hoy": 22.2,
-   "spenn_navn": "scenarioene",
-   "usikkerhet": "svært høy",
-   "kurs_mot_spenn": "innenfor"
-  },
-  {
    "ticker": "AKSO",
    "navn": "Aker Solutions ASA",
    "analysetype": "oljeservice",
@@ -24439,21 +24394,6 @@
    "spenn_hoy": 43.45,
    "spenn_navn": "scenarioene",
    "usikkerhet": "middels",
-   "kurs_mot_spenn": "innenfor"
-  },
-  {
-   "ticker": "B2I",
-   "navn": "B2 Impact ASA",
-   "analysetype": "finanstjenester",
-   "analysetype_navn": "Finanstjenester",
-   "grunnlag_tekst": "analysert fra bunnen",
-   "verdi_per_aksje": 19.09,
-   "kurs": 24.0,
-   "verdi_mot_kurs": -0.2045,
-   "spenn_lav": 9.532,
-   "spenn_hoy": 31.32,
-   "spenn_navn": "scenarioene",
-   "usikkerhet": "høy",
    "kurs_mot_spenn": "innenfor"
   },
   {

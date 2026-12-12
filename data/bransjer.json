@@ -1,12 +1,12 @@
 {
- "laget": "2026-12-11",
+ "laget": "2026-12-12",
  "typer": [
   {
    "id": "olje_gass",
    "navn": "Olje og gass",
    "antall": 16,
    "med_tall": 11,
-   "verdsatt": 3,
+   "verdsatt": 2,
    "markedsverdi_mrd": 1233.9,
    "sektor": "Energi",
    "regel": "Integrated Oil and Gas, Crude Producers",
@@ -744,7 +744,7 @@
    "navn": "Rigg og offshorefartøy",
    "antall": 21,
    "med_tall": 10,
-   "verdsatt": 2,
+   "verdsatt": 0,
    "markedsverdi_mrd": 181.8,
    "sektor": "Energi, Industri",
    "regel": "Offshore Drilling; eiere av rigger og fartøy etter egen beskrivelse",
@@ -1290,7 +1290,7 @@
    "navn": "Finanstjenester",
    "antall": 5,
    "med_tall": 3,
-   "verdsatt": 1,
+   "verdsatt": 0,
    "markedsverdi_mrd": 16.6,
    "sektor": "Finans, Industri",
    "regel": "resten av Finans",

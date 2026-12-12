@@ -1,10 +1,10 @@
 {
- "laget": "2026-12-11",
+ "laget": "2026-12-12",
  "kilde": "Euronext, ICB, hentet 20.11.2026",
  "borsen": {
   "antall": 288,
   "med_tall": 178,
-  "verdsatt": 18,
+  "verdsatt": 14,
   "markedsverdi_mrd": 4991.2,
   "andel_av_borsen": 1.0,
   "median": {
@@ -106,7 +106,7 @@
    ],
    "antall": 57,
    "med_tall": 37,
-   "verdsatt": 6,
+   "verdsatt": 4,
    "markedsverdi_mrd": 1551.9,
    "andel_av_borsen": 0.3109,
    "median": {
@@ -170,7 +170,7 @@
      "navn_icb": "Oil, Gas and Coal",
      "antall": 49,
      "med_tall": 32,
-     "verdsatt": 5,
+     "verdsatt": 3,
      "markedsverdi_mrd": 1544.0,
      "andel_av_borsen": 0.3094,
      "median": {
@@ -1054,7 +1054,7 @@
    ],
    "antall": 68,
    "med_tall": 45,
-   "verdsatt": 4,
+   "verdsatt": 3,
    "markedsverdi_mrd": 1221.9,
    "andel_av_borsen": 0.2448,
    "median": {
@@ -1246,7 +1246,7 @@
      "navn_icb": "Construction and Materials",
      "antall": 10,
      "med_tall": 9,
-     "verdsatt": 1,
+     "verdsatt": 0,
      "markedsverdi_mrd": 166.2,
      "andel_av_borsen": 0.03329,
      "median": {
@@ -1592,7 +1592,7 @@
    ],
    "antall": 45,
    "med_tall": 25,
-   "verdsatt": 5,
+   "verdsatt": 4,
    "markedsverdi_mrd": 1061.0,
    "andel_av_borsen": 0.2126,
    "median": {
@@ -1912,7 +1912,7 @@
      "navn_icb": "Finance and Credit Services",
      "antall": 1,
      "med_tall": 1,
-     "verdsatt": 1,
+     "verdsatt": 0,
      "markedsverdi_mrd": 8.9,
      "andel_av_borsen": 0.001783,
      "median": {

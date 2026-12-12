@@ -11,7 +11,7 @@
   "Olje og gass, oljeservice, sjømat, råvarer og rederi veier 54 % av OBX og står for 52 % av overskuddet og 55 % av utbyttet i 2025.",
   "I 2025 ga OBX 20,2 % med utbytte og 14,1 % uten. Resultatene i dagens selskaper falt 21 % målt i kroner, og P/E gikk fra 11,0 til 15,6.",
   "Hittil i 2026 har OBX gitt 24,1 % med utbytte. Mest bidro Kongsberg Gruppen ASA og Equinor ASA, med 6,8 og 5,7 prosentpoeng.",
-  "OBX er priset til 18,4 ganger resultatet for 2025, hele børsen til 17,4. Uten Equinor ASA er OBX priset til 18,3."
+  "OBX er priset til 17,7 ganger resultatet for 2025, hele børsen til 16,7. Uten Equinor ASA er OBX priset til 17,7."
  ],
  "selskapene": {
   "tittel": "Hvem bærer indeksen",
@@ -5683,32 +5683,32 @@
    {
     "id": "obx",
     "navn": "OBX",
-    "pe": 18.42,
-    "pb": 2.391,
-    "utbytte": 0.04909,
+    "pe": 17.67,
+    "pb": 2.294,
+    "utbytte": 0.05121,
     "antall": 24,
-    "mrd": 3536.0
+    "mrd": 3410.9
    },
    {
     "id": "borsen",
     "navn": "Oslo Børs samlet",
-    "pe": 17.38,
-    "pb": 2.126,
-    "utbytte": 0.04974,
+    "pe": 16.74,
+    "pb": 2.048,
+    "utbytte": 0.05173,
     "antall": 172,
-    "mrd": 4759.1
+    "mrd": 4607.4
    },
    {
     "id": "uten_storst",
     "navn": "OBX uten Equinor ASA",
-    "pe": 18.29,
-    "pb": 2.41,
-    "utbytte": 0.04856,
+    "pe": 17.73,
+    "pb": 2.336,
+    "utbytte": 0.05014,
     "antall": 23,
-    "mrd": 2606.5
+    "mrd": 2535.4
    }
   ],
-  "note": "Kursene per 10.12.2026, den samme måneden som markedssiden. Utbyttet er det som ble betalt i 2025, delt på markedsverdien. Tap trekker fra i summen.",
+  "note": "Kursene per 11.12.2026, den samme måneden som markedssiden. Utbyttet er det som ble betalt i 2025, delt på markedsverdien. Tap trekker fra i summen.",
   "mangler": null
  },
  "bygd": {
