@@ -1,6 +1,6 @@
 {
  "tittel": "OBX-indeksen",
- "ingress": "De 25 mest omsatte aksjene på Oslo Børs, veid slik Euronext gjør det. Her står hvem som bærer indeksen, hva som drev avkastningen, og hva indeksen er priset til.",
+ "ingress": "De 25 mest omsatte aksjene på Oslo Børs, veid slik Euronext gjør det. Her står hvem som bærer indeksen, hva som drev avkastningen, og hvordan indeksen er bygd. Hva OBX er priset til, står på markedssiden sammen med hele børsen.",
  "datoer": "Vektene per 30.09.2026 og medlemmene per 27.11.2026, fra Euronext. Kursene per 11.12.2026.",
  "vektdato": "2026-09-30",
  "medlemsdato": "2026-11-27",
@@ -10,8 +10,7 @@
   "Selskapene som rapporterer i dollar, veier 41 % av OBX og står for 39 % av overskuddet og 45 % av utbyttet i 2025. De som rapporterer i euro: 7 %, 9 % og 4 %.",
   "Olje og gass, oljeservice, sjømat, råvarer og rederi veier 54 % av OBX og står for 52 % av overskuddet og 55 % av utbyttet i 2025.",
   "I 2025 ga OBX 20,2 % med utbytte og 14,1 % uten. Resultatene i dagens selskaper falt 21 % målt i kroner, og P/E gikk fra 11,0 til 15,6.",
-  "Hittil i 2026 har OBX gitt 24,1 % med utbytte. Mest bidro Kongsberg Gruppen ASA og Equinor ASA, med 6,8 og 5,7 prosentpoeng.",
-  "OBX er priset til 17,7 ganger resultatet for 2025, hele børsen til 16,7. Uten Equinor ASA er OBX priset til 17,7."
+  "Hittil i 2026 har OBX gitt 24,1 % med utbytte. Mest bidro Kongsberg Gruppen ASA og Equinor ASA, med 6,8 og 5,7 prosentpoeng."
  ],
  "selskapene": {
   "tittel": "Hvem bærer indeksen",
