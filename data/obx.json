@@ -15,7 +15,7 @@
  "selskapene": {
   "tittel": "Hvem bærer indeksen",
   "ingress": "Vekten i OBX mot andelen av overskuddet og utbyttet. Et selskap som veier mindre enn det tjener, er priset lavere enn snittet i indeksen. Vår verdi mot kurs og kursen mot spennet står der vi har en godkjent verdi.",
-  "verdsatt": "10 av 25 har godkjent verdi.",
+  "verdsatt": "11 av 25 har godkjent verdi.",
   "rader": [
    {
     "ticker": "EQNR",
@@ -95,9 +95,7 @@
     "utbytte": 0.082317,
     "valuta": "NOK",
     "sektor": "Telekommunikasjon",
-    "engangs": {
-     "p_e": "Resultatet i 2025 har med virksomhet som er solgt eller skal selges."
-    }
+    "engangs": null
    },
    {
     "ticker": "SUBC",

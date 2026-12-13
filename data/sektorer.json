@@ -4,7 +4,7 @@
  "borsen": {
   "antall": 288,
   "med_tall": 178,
-  "verdsatt": 14,
+  "verdsatt": 15,
   "markedsverdi_mrd": 4991.2,
   "andel_av_borsen": 1.0,
   "median": {
@@ -29,8 +29,8 @@
     "antall": 99
    },
    "investeringsgrad": {
-    "verdi": 0.06108,
-    "antall": 90
+    "verdi": 0.06119,
+    "antall": 91
    },
    "ev_omsetning": {
     "verdi": 1.987,
@@ -41,11 +41,11 @@
     "antall": 98
    },
    "ev_ebit": {
-    "verdi": 14.5,
+    "verdi": 14.37,
     "antall": 102
    },
    "p_e": {
-    "verdi": 14.91,
+    "verdi": 14.82,
     "antall": 142
    },
    "pris_bok": {
@@ -3654,7 +3654,7 @@
    ],
    "antall": 6,
    "med_tall": 4,
-   "verdsatt": 0,
+   "verdsatt": 1,
    "markedsverdi_mrd": 195.2,
    "andel_av_borsen": 0.03911,
    "median": {
@@ -3679,11 +3679,11 @@
      "antall": 3
     },
     "investeringsgrad": {
-     "verdi": 0.06301,
-     "antall": 3
+     "verdi": 0.08775,
+     "antall": 4
     },
     "ev_omsetning": {
-     "verdi": 5.587,
+     "verdi": 5.409,
      "antall": 4
     },
     "ev_ebitda": {
@@ -3691,11 +3691,11 @@
      "antall": 3
     },
     "ev_ebit": {
-     "verdi": 14.94,
+     "verdi": 10.12,
      "antall": 3
     },
     "p_e": {
-     "verdi": 26.03,
+     "verdi": 12.54,
      "antall": 3
     },
     "pris_bok": {
@@ -3718,7 +3718,7 @@
      "navn_icb": "Telecommunications Service Providers",
      "antall": 2,
      "med_tall": 2,
-     "verdsatt": 0,
+     "verdsatt": 1,
      "markedsverdi_mrd": 188.9,
      "andel_av_borsen": 0.03784,
      "median": {
@@ -3744,7 +3744,7 @@
       },
       "investeringsgrad": {
        "verdi": null,
-       "antall": 1
+       "antall": 2
       },
       "ev_omsetning": {
        "verdi": null,
