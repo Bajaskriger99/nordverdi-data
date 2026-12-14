@@ -4,7 +4,7 @@
  "borsen": {
   "antall": 288,
   "med_tall": 178,
-  "verdsatt": 15,
+  "verdsatt": 16,
   "markedsverdi_mrd": 5035.2,
   "andel_av_borsen": 1.0,
   "median": {
@@ -13,11 +13,11 @@
     "antall": 150
    },
    "ebitda_margin": {
-    "verdi": 0.1313,
-    "antall": 123
+    "verdi": 0.1341,
+    "antall": 124
    },
    "ebit_margin": {
-    "verdi": 0.07478,
+    "verdi": 0.07073,
     "antall": 140
    },
    "ek_avkastning": {
@@ -25,8 +25,8 @@
     "antall": 143
    },
    "nettogjeld_ebitda": {
-    "verdi": 1.171,
-    "antall": 99
+    "verdi": 1.142,
+    "antall": 100
    },
    "investeringsgrad": {
     "verdi": 0.06119,
@@ -37,15 +37,15 @@
     "antall": 139
    },
    "ev_ebitda": {
-    "verdi": 8.632,
-    "antall": 98
+    "verdi": 8.548,
+    "antall": 99
    },
    "ev_ebit": {
     "verdi": 14.59,
     "antall": 102
    },
    "p_e": {
-    "verdi": 14.96,
+    "verdi": 15.0,
     "antall": 142
    },
    "pris_bok": {
@@ -4100,7 +4100,7 @@
    ],
    "antall": 16,
    "med_tall": 11,
-   "verdsatt": 0,
+   "verdsatt": 1,
    "markedsverdi_mrd": 66.2,
    "andel_av_borsen": 0.01314,
    "median": {
@@ -4109,8 +4109,8 @@
      "antall": 11
     },
     "ebitda_margin": {
-     "verdi": 0.07045,
-     "antall": 8
+     "verdi": 0.07694,
+     "antall": 9
     },
     "ebit_margin": {
      "verdi": 0.02891,
@@ -4121,8 +4121,8 @@
      "antall": 9
     },
     "nettogjeld_ebitda": {
-     "verdi": 2.011,
-     "antall": 6
+     "verdi": 1.804,
+     "antall": 7
     },
     "investeringsgrad": {
      "verdi": 0.02064,
@@ -4133,8 +4133,8 @@
      "antall": 9
     },
     "ev_ebitda": {
-     "verdi": 7.748,
-     "antall": 5
+     "verdi": 7.287,
+     "antall": 6
     },
     "ev_ebit": {
      "verdi": 17.59,
@@ -4228,7 +4228,7 @@
      "navn_icb": "Travel and Leisure",
      "antall": 3,
      "med_tall": 3,
-     "verdsatt": 0,
+     "verdsatt": 1,
      "markedsverdi_mrd": 24.6,
      "andel_av_borsen": 0.00489,
      "median": {
@@ -4238,7 +4238,7 @@
       },
       "ebitda_margin": {
        "verdi": null,
-       "antall": 1
+       "antall": 2
       },
       "ebit_margin": {
        "verdi": null,
@@ -4250,7 +4250,7 @@
       },
       "nettogjeld_ebitda": {
        "verdi": null,
-       "antall": 1
+       "antall": 2
       },
       "investeringsgrad": {
        "verdi": null,
@@ -4262,7 +4262,7 @@
       },
       "ev_ebitda": {
        "verdi": null,
-       "antall": 0
+       "antall": 1
       },
       "ev_ebit": {
        "verdi": null,

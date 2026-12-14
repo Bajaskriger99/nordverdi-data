@@ -15,7 +15,7 @@
  "selskapene": {
   "tittel": "Hvem bærer indeksen",
   "ingress": "Vekten i OBX mot andelen av overskuddet og utbyttet. Et selskap som veier mindre enn det tjener, er priset lavere enn snittet i indeksen. Vår verdi mot kurs og kursen mot spennet står der vi har en godkjent verdi.",
-  "verdsatt": "11 av 25 har godkjent verdi.",
+  "verdsatt": "12 av 25 har godkjent verdi.",
   "rader": [
    {
     "ticker": "EQNR",
@@ -5690,32 +5690,32 @@
    {
     "id": "obx",
     "navn": "OBX",
-    "pe": 17.67,
-    "pb": 2.294,
-    "utbytte": 0.05121,
+    "pe": 17.77,
+    "pb": 2.305,
+    "utbytte": 0.05099,
     "antall": 24,
-    "mrd": 3410.9
+    "mrd": 3445.8
    },
    {
     "id": "borsen",
     "navn": "Oslo Børs samlet",
-    "pe": 16.74,
-    "pb": 2.048,
-    "utbytte": 0.05173,
+    "pe": 16.81,
+    "pb": 2.057,
+    "utbytte": 0.05157,
     "antall": 172,
-    "mrd": 4607.4
+    "mrd": 4650.3
    },
    {
     "id": "uten_storst",
     "navn": "OBX uten Equinor ASA",
-    "pe": 17.73,
-    "pb": 2.336,
-    "utbytte": 0.05014,
+    "pe": 17.86,
+    "pb": 2.353,
+    "utbytte": 0.04982,
     "antall": 23,
-    "mrd": 2535.4
+    "mrd": 2562.5
    }
   ],
-  "note": "Kursene per 11.12.2026, den samme måneden som markedssiden. Utbyttet er det som ble betalt i 2025, delt på markedsverdien. Tap trekker fra i summen.",
+  "note": "Kursene per 14.12.2026, den samme måneden som markedssiden. Utbyttet er det som ble betalt i 2025, delt på markedsverdien. Tap trekker fra i summen.",
   "mangler": null
  },
  "bygd": {

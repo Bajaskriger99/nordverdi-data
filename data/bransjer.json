@@ -1336,7 +1336,7 @@
    "navn": "Forbruk",
    "antall": 17,
    "med_tall": 11,
-   "verdsatt": 0,
+   "verdsatt": 1,
    "markedsverdi_mrd": 66.4,
    "sektor": "Forbruksvarer, Forsyning",
    "regel": "Forbruksvarer",
@@ -1345,10 +1345,10 @@
    "metode": "DCF av fri kontantstrøm; boligbyggere: prosjektene og tomtebanken",
    "hviler_paa": "volum, bruttomargin, kostnader og leie",
    "median": {
-    "ev_ebitda": 7.748,
+    "ev_ebitda": 7.287,
     "p_e": 20.93,
     "pris_bok": null,
-    "ebitda_margin": 0.07045,
+    "ebitda_margin": 0.07694,
     "ek_avkastning": 0.08379,
     "kursendring_1aar": -0.08289
    },
