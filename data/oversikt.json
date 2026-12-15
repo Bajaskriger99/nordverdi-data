@@ -1,6 +1,6 @@
 {
- "laget": "2026-12-14",
- "kursdato": "2026-12-14",
+ "laget": "2026-12-15",
+ "kursdato": "2026-12-15",
  "analysetyper": [
   {
    "id": "olje_gass",
@@ -118,7 +118,7 @@
    "utvalg": false,
    "verdi_per_aksje": null,
    "verdi_mot_kurs": null,
-   "kursendring_1aar": 5.31,
+   "kursendring_1aar": 6.299,
    "kurs_1aar": [
     2.45,
     2.45,
@@ -171,7 +171,7 @@
     20.48,
     24.5,
     17.44,
-    15.45
+    17.87
    ]
   },
   {
@@ -204,7 +204,7 @@
    "utvalg": false,
    "verdi_per_aksje": null,
    "verdi_mot_kurs": null,
-   "kursendring_1aar": -0.3723,
+   "kursendring_1aar": -0.3527,
    "kurs_1aar": [
     0.76,
     0.78,
@@ -257,7 +257,7 @@
     0.53,
     0.56,
     0.5,
-    0.48
+    0.49
    ]
   },
   {
@@ -376,7 +376,7 @@
    "utvalg": false,
    "verdi_per_aksje": null,
    "verdi_mot_kurs": null,
-   "kursendring_1aar": -0.179,
+   "kursendring_1aar": -0.1717,
    "kurs_1aar": [
     8.21,
     8.16,
@@ -429,7 +429,7 @@
     6.75,
     6.7,
     6.63,
-    6.74
+    6.8
    ]
   },
   {
@@ -462,7 +462,7 @@
    "utvalg": false,
    "verdi_per_aksje": null,
    "verdi_mot_kurs": null,
-   "kursendring_1aar": -0.2906,
+   "kursendring_1aar": -0.302,
    "kurs_1aar": [
     3.51,
     3.68,
@@ -515,7 +515,7 @@
     2.49,
     2.45,
     2.2,
-    2.49
+    2.45
    ]
   },
   {
@@ -722,7 +722,7 @@
    "utvalg": false,
    "verdi_per_aksje": null,
    "verdi_mot_kurs": null,
-   "kursendring_1aar": -0.4042,
+   "kursendring_1aar": -0.4124,
    "kurs_1aar": [
     7.36,
     7.38,
@@ -775,7 +775,7 @@
     4.05,
     4.44,
     4.33,
-    4.38
+    4.33
    ]
   },
   {
@@ -1066,7 +1066,7 @@
    "utvalg": false,
    "verdi_per_aksje": null,
    "verdi_mot_kurs": null,
-   "kursendring_1aar": 0.4222,
+   "kursendring_1aar": 0.4296,
    "kurs_1aar": [
     135.0,
     135.0,
@@ -1119,7 +1119,7 @@
     182.0,
     185.0,
     198.0,
-    192.0
+    193.0
    ]
   },
   {
@@ -1218,7 +1218,7 @@
    "sektor_kode": "50",
    "bransje": "Forretningstjenester",
    "bransje_kode": "502050",
-   "kurs": 2.61,
+   "kurs": 2.6,
    "markedsverdi_mrd": 0.08,
    "ev_omsetning": null,
    "ev_ebitda": null,
@@ -1238,7 +1238,7 @@
    "utvalg": false,
    "verdi_per_aksje": null,
    "verdi_mot_kurs": null,
-   "kursendring_1aar": -0.3308,
+   "kursendring_1aar": -0.3333,
    "kurs_1aar": [
     3.9,
     3.9,
@@ -1291,7 +1291,7 @@
     3.1,
     3.1,
     2.98,
-    2.61
+    2.6
    ]
   },
   {
@@ -1455,7 +1455,7 @@
    "utvalg": true,
    "verdi_per_aksje": 1240.8868,
    "verdi_mot_kurs": 0.2819,
-   "kursendring_1aar": 0.3152,
+   "kursendring_1aar": 0.2962,
    "kurs_1aar": [
     736.0,
     744.0,
@@ -1508,7 +1508,7 @@
     1032.0,
     1074.0,
     1062.0,
-    968.0
+    954.0
    ]
   },
   {
@@ -1541,7 +1541,7 @@
    "utvalg": false,
    "verdi_per_aksje": null,
    "verdi_mot_kurs": null,
-   "kursendring_1aar": -0.1718,
+   "kursendring_1aar": -0.1923,
    "kurs_1aar": [
     1.95,
     2.11,
@@ -1594,7 +1594,7 @@
     1.64,
     1.58,
     1.58,
-    1.61
+    1.57
    ]
   },
   {
@@ -1627,7 +1627,7 @@
    "utvalg": true,
    "verdi_per_aksje": 133.6273,
    "verdi_mot_kurs": -0.5484,
-   "kursendring_1aar": 0.1956,
+   "kursendring_1aar": 0.1677,
    "kurs_1aar": [
     247.5,
     251.4,
@@ -1680,7 +1680,7 @@
     300.3,
     320.0,
     317.1,
-    295.9
+    289.0
    ]
   },
   {
@@ -1713,7 +1713,7 @@
    "utvalg": true,
    "verdi_per_aksje": 38.0803,
    "verdi_mot_kurs": 0.06787,
-   "kursendring_1aar": 0.3092,
+   "kursendring_1aar": 0.2952,
    "kurs_1aar": [
     27.24,
     27.04,
@@ -1766,7 +1766,7 @@
     35.1,
     36.74,
     36.46,
-    35.66
+    35.28
    ]
   },
   {
@@ -1779,14 +1779,14 @@
    "sektor_kode": "50",
    "bransje": "Maskiner og industriutstyr",
    "bransje_kode": "502040",
-   "kurs": 160.5,
-   "markedsverdi_mrd": 5.89,
-   "ev_omsetning": 1.64,
-   "ev_ebitda": 14.12,
-   "ev_ebit": 25.67,
-   "p_e": 31.92,
+   "kurs": null,
+   "markedsverdi_mrd": null,
+   "ev_omsetning": null,
+   "ev_ebitda": null,
+   "ev_ebit": null,
+   "p_e": null,
    "pris_bok": null,
-   "utbytte": 0.01236,
+   "utbytte": null,
    "ebitda_margin": 0.1161,
    "ebit_margin": 0.0639,
    "vekst": 0.2442,
@@ -1794,68 +1794,13 @@
    "investeringsgrad": null,
    "ek_avkastning": 0.1333,
    "grunnlag": "2025",
-   "engangs": {
-    "utbytte": "Utbyttet i 2025 er over dobbelt så stort som årene før: trolig et ekstraordinært utbytte."
-   },
+   "engangs": null,
    "status": "tall",
    "utvalg": false,
    "verdi_per_aksje": null,
    "verdi_mot_kurs": null,
-   "kursendring_1aar": 0.8156,
-   "kurs_1aar": [
-    88.4,
-    91.2,
-    88.8,
-    85.6,
-    84.6,
-    84.6,
-    84.6,
-    89.8,
-    90.0,
-    96.0,
-    99.0,
-    103.0,
-    103.0,
-    104.5,
-    107.5,
-    107.0,
-    122.0,
-    127.0,
-    126.5,
-    129.0,
-    134.0,
-    129.0,
-    128.0,
-    116.0,
-    117.5,
-    120.5,
-    134.0,
-    129.0,
-    129.0,
-    126.5,
-    126.5,
-    130.0,
-    133.5,
-    135.0,
-    139.5,
-    137.0,
-    137.0,
-    143.5,
-    145.0,
-    142.0,
-    140.0,
-    157.0,
-    157.5,
-    157.5,
-    158.5,
-    158.5,
-    159.5,
-    159.5,
-    159.5,
-    160.5,
-    160.5,
-    160.5
-   ]
+   "kursendring_1aar": null,
+   "kurs_1aar": null
   },
   {
    "ticker": "ALNG",
@@ -1887,7 +1832,7 @@
    "utvalg": false,
    "verdi_per_aksje": null,
    "verdi_mot_kurs": null,
-   "kursendring_1aar": 0.09658,
+   "kursendring_1aar": 0.07578,
    "kurs_1aar": [
     3.37,
     3.46,
@@ -1940,7 +1885,7 @@
     3.58,
     3.95,
     3.9,
-    3.69
+    3.62
    ]
   },
   {
@@ -1953,8 +1898,8 @@
    "sektor_kode": "45",
    "bransje": "Matprodusenter",
    "bransje_kode": "451020",
-   "kurs": 28.9,
-   "markedsverdi_mrd": 3.5,
+   "kurs": 29.1,
+   "markedsverdi_mrd": 3.53,
    "ev_omsetning": null,
    "ev_ebitda": null,
    "ev_ebit": null,
@@ -1973,7 +1918,7 @@
    "utvalg": false,
    "verdi_per_aksje": null,
    "verdi_mot_kurs": null,
-   "kursendring_1aar": 0.0824,
+   "kursendring_1aar": 0.08989,
    "kurs_1aar": [
     26.7,
     25.5,
@@ -2026,7 +1971,7 @@
     27.7,
     28.6,
     29.0,
-    28.9
+    29.1
    ]
   },
   {
@@ -2059,7 +2004,7 @@
    "utvalg": false,
    "verdi_per_aksje": null,
    "verdi_mot_kurs": null,
-   "kursendring_1aar": -0.5295,
+   "kursendring_1aar": -0.5341,
    "kurs_1aar": [
     88.21,
     84.0,
@@ -2112,7 +2057,7 @@
     34.5,
     36.0,
     39.5,
-    41.5
+    41.1
    ]
   },
   {
@@ -2145,7 +2090,7 @@
    "utvalg": false,
    "verdi_per_aksje": null,
    "verdi_mot_kurs": null,
-   "kursendring_1aar": -0.06512,
+   "kursendring_1aar": -0.06977,
    "kurs_1aar": [
     8.6,
     8.68,
@@ -2198,7 +2143,7 @@
     8.64,
     8.04,
     7.9,
-    8.04
+    8.0
    ]
   },
   {
@@ -2231,7 +2176,7 @@
    "utvalg": false,
    "verdi_per_aksje": null,
    "verdi_mot_kurs": null,
-   "kursendring_1aar": -0.256,
+   "kursendring_1aar": -0.2677,
    "kurs_1aar": [
     22.15,
     21.95,
@@ -2284,7 +2229,7 @@
     17.0,
     17.36,
     17.38,
-    16.48
+    16.22
    ]
   },
   {
@@ -2405,7 +2350,7 @@
    "utvalg": false,
    "verdi_per_aksje": null,
    "verdi_mot_kurs": null,
-   "kursendring_1aar": 0.09542,
+   "kursendring_1aar": 0.1239,
    "kurs_1aar": [
     161.4,
     156.0,
@@ -2458,7 +2403,7 @@
     166.2,
     167.0,
     173.8,
-    176.8
+    181.4
    ]
   },
   {
@@ -2491,7 +2436,7 @@
    "utvalg": false,
    "verdi_per_aksje": null,
    "verdi_mot_kurs": null,
-   "kursendring_1aar": 0.02362,
+   "kursendring_1aar": 0.03937,
    "kurs_1aar": [
     254.0,
     255.0,
@@ -2544,7 +2489,7 @@
     260.05,
     260.05,
     261.0,
-    260.0
+    264.0
    ]
   },
   {
@@ -2577,7 +2522,7 @@
    "utvalg": false,
    "verdi_per_aksje": null,
    "verdi_mot_kurs": null,
-   "kursendring_1aar": -0.04009,
+   "kursendring_1aar": -0.04232,
    "kurs_1aar": [
     89.8,
     94.1,
@@ -2630,7 +2575,7 @@
     86.2,
     87.5,
     92.0,
-    86.2
+    86.0
    ]
   },
   {
@@ -2663,7 +2608,7 @@
    "utvalg": false,
    "verdi_per_aksje": null,
    "verdi_mot_kurs": null,
-   "kursendring_1aar": 0.4902,
+   "kursendring_1aar": 0.5811,
    "kurs_1aar": [
     10.67,
     10.6,
@@ -2716,7 +2661,7 @@
     15.23,
     16.51,
     15.72,
-    15.9
+    16.87
    ]
   },
   {
@@ -2749,7 +2694,7 @@
    "utvalg": false,
    "verdi_per_aksje": null,
    "verdi_mot_kurs": null,
-   "kursendring_1aar": 0.08182,
+   "kursendring_1aar": 0.08636,
    "kurs_1aar": [
     22.0,
     21.9,
@@ -2802,7 +2747,7 @@
     21.1,
     20.4,
     25.0,
-    23.8
+    23.9
    ]
   },
   {
@@ -2837,7 +2782,7 @@
    "utvalg": false,
    "verdi_per_aksje": null,
    "verdi_mot_kurs": null,
-   "kursendring_1aar": 0.4531,
+   "kursendring_1aar": 0.3998,
    "kurs_1aar": [
     16.86,
     17.16,
@@ -2890,7 +2835,7 @@
     24.0,
     24.45,
     25.3,
-    24.5
+    23.6
    ]
   },
   {
@@ -2923,7 +2868,7 @@
    "utvalg": false,
    "verdi_per_aksje": null,
    "verdi_mot_kurs": null,
-   "kursendring_1aar": -0.1888,
+   "kursendring_1aar": -0.1996,
    "kurs_1aar": [
     500.0,
     518.0,
@@ -2976,7 +2921,7 @@
     419.2,
     411.8,
     420.4,
-    405.6
+    400.2
    ]
   },
   {
@@ -3095,7 +3040,7 @@
    "utvalg": false,
    "verdi_per_aksje": null,
    "verdi_mot_kurs": null,
-   "kursendring_1aar": -0.04167,
+   "kursendring_1aar": -0.04583,
    "kurs_1aar": [
     0.48,
     0.54,
@@ -3181,7 +3126,7 @@
    "utvalg": false,
    "verdi_per_aksje": null,
    "verdi_mot_kurs": null,
-   "kursendring_1aar": 0.6222,
+   "kursendring_1aar": 0.5722,
    "kurs_1aar": [
     3.6,
     3.41,
@@ -3234,7 +3179,7 @@
     6.3,
     6.18,
     6.1,
-    5.84
+    5.66
    ]
   },
   {
@@ -3247,12 +3192,12 @@
    "sektor_kode": "50",
    "bransje": "Generell industri",
    "bransje_kode": "502030",
-   "kurs": 18.16,
-   "markedsverdi_mrd": 4.3,
-   "ev_omsetning": 0.7263,
-   "ev_ebitda": 7.86,
-   "ev_ebit": 161.1,
-   "p_e": 25.57,
+   "kurs": 18.34,
+   "markedsverdi_mrd": 4.34,
+   "ev_omsetning": 0.7278,
+   "ev_ebitda": 7.875,
+   "ev_ebit": 161.4,
+   "p_e": 25.64,
    "pris_bok": null,
    "utbytte": null,
    "ebitda_margin": 0.09241,
@@ -3269,7 +3214,7 @@
    "utvalg": false,
    "verdi_per_aksje": null,
    "verdi_mot_kurs": null,
-   "kursendring_1aar": 0.1282,
+   "kursendring_1aar": 0.1393,
    "kurs_1aar": [
     16.1,
     16.4,
@@ -3322,7 +3267,7 @@
     17.1,
     18.83,
     18.4,
-    18.16
+    18.34
    ]
   },
   {
@@ -3441,7 +3386,7 @@
    "utvalg": false,
    "verdi_per_aksje": null,
    "verdi_mot_kurs": null,
-   "kursendring_1aar": -0.4306,
+   "kursendring_1aar": -0.4583,
    "kurs_1aar": [
     36.0,
     36.12,
@@ -3494,7 +3439,7 @@
     20.9,
     20.7,
     20.5,
-    20.5
+    19.5
    ]
   },
   {
@@ -3527,7 +3472,7 @@
    "utvalg": false,
    "verdi_per_aksje": null,
    "verdi_mot_kurs": null,
-   "kursendring_1aar": 0.5887,
+   "kursendring_1aar": 0.6879,
    "kurs_1aar": [
     14.1,
     14.1,
@@ -3580,7 +3525,7 @@
     23.0,
     21.6,
     24.0,
-    22.4
+    23.8
    ]
   },
   {
@@ -3613,7 +3558,7 @@
    "utvalg": true,
    "verdi_per_aksje": null,
    "verdi_mot_kurs": null,
-   "kursendring_1aar": 0.3144,
+   "kursendring_1aar": 0.2944,
    "kurs_1aar": [
     375.84,
     394.33,
@@ -3666,7 +3611,7 @@
     507.0,
     515.0,
     513.0,
-    494.0
+    486.5
    ]
   },
   {
@@ -3727,7 +3672,7 @@
     38.95,
     42.55,
     41.65,
-    41.5
+    41.35
    ]
   },
   {
@@ -3760,7 +3705,7 @@
    "utvalg": false,
    "verdi_per_aksje": null,
    "verdi_mot_kurs": null,
-   "kursendring_1aar": 0.2339,
+   "kursendring_1aar": 0.2318,
    "kurs_1aar": [
     233.0,
     254.5,
@@ -3813,7 +3758,7 @@
     277.0,
     291.0,
     291.5,
-    287.5
+    287.0
    ]
   },
   {
@@ -3846,7 +3791,7 @@
    "utvalg": false,
    "verdi_per_aksje": null,
    "verdi_mot_kurs": null,
-   "kursendring_1aar": -0.1011,
+   "kursendring_1aar": -0.1068,
    "kurs_1aar": [
     17.58,
     17.71,
@@ -3899,7 +3844,7 @@
     15.65,
     15.85,
     15.6,
-    15.8
+    15.7
    ]
   },
   {
@@ -3932,7 +3877,7 @@
    "utvalg": false,
    "verdi_per_aksje": null,
    "verdi_mot_kurs": null,
-   "kursendring_1aar": 0.1927,
+   "kursendring_1aar": 0.1533,
    "kurs_1aar": [
     38.04,
     40.05,
@@ -3985,7 +3930,7 @@
     40.42,
     45.95,
     44.2,
-    45.37
+    43.87
    ]
   },
   {
@@ -4018,7 +3963,7 @@
    "utvalg": false,
    "verdi_per_aksje": null,
    "verdi_mot_kurs": null,
-   "kursendring_1aar": -0.1953,
+   "kursendring_1aar": -0.1891,
    "kurs_1aar": [
     64.5,
     61.6,
@@ -4071,7 +4016,7 @@
     49.75,
     49.5,
     52.2,
-    51.9
+    52.3
    ]
   },
   {
@@ -4104,7 +4049,7 @@
    "utvalg": false,
    "verdi_per_aksje": null,
    "verdi_mot_kurs": null,
-   "kursendring_1aar": -0.1851,
+   "kursendring_1aar": -0.1789,
    "kurs_1aar": [
     193.4,
     193.8,
@@ -4157,7 +4102,7 @@
     149.0,
     151.0,
     153.4,
-    157.6
+    158.8
    ]
   },
   {
@@ -4309,7 +4254,7 @@
    "utvalg": false,
    "verdi_per_aksje": null,
    "verdi_mot_kurs": null,
-   "kursendring_1aar": 0.2603,
+   "kursendring_1aar": 0.2487,
    "kurs_1aar": [
     38.8,
     42.1,
@@ -4362,7 +4307,7 @@
     45.5,
     50.7,
     49.35,
-    48.9
+    48.45
    ]
   },
   {
@@ -4395,7 +4340,7 @@
    "utvalg": true,
    "verdi_per_aksje": null,
    "verdi_mot_kurs": null,
-   "kursendring_1aar": 0.792,
+   "kursendring_1aar": 0.753,
    "kurs_1aar": [
     123.1,
     125.1,
@@ -4448,7 +4393,7 @@
     217.2,
     234.4,
     231.8,
-    220.6
+    215.8
    ]
   },
   {
@@ -4483,7 +4428,7 @@
    "utvalg": false,
    "verdi_per_aksje": null,
    "verdi_mot_kurs": null,
-   "kursendring_1aar": 0.07761,
+   "kursendring_1aar": 0.05852,
    "kurs_1aar": [
     39.3,
     44.2,
@@ -4536,7 +4481,7 @@
     40.7,
     41.7,
     42.8,
-    42.35
+    41.6
    ]
   },
   {
@@ -4655,7 +4600,7 @@
    "utvalg": false,
    "verdi_per_aksje": null,
    "verdi_mot_kurs": null,
-   "kursendring_1aar": 0.4881,
+   "kursendring_1aar": 0.4583,
    "kurs_1aar": [
     16.8,
     16.3,
@@ -4708,7 +4653,7 @@
     24.2,
     24.8,
     24.7,
-    25.0
+    24.5
    ]
   },
   {
@@ -4868,7 +4813,7 @@
     171.04,
     185.16,
     181.18,
-    167.4
+    170.0
    ]
   },
   {
@@ -4901,7 +4846,7 @@
    "utvalg": true,
    "verdi_per_aksje": null,
    "verdi_mot_kurs": null,
-   "kursendring_1aar": -0.5512,
+   "kursendring_1aar": -0.5326,
    "kurs_1aar": [
     7.82,
     7.58,
@@ -4954,7 +4899,7 @@
     3.92,
     4.15,
     3.9,
-    3.51
+    3.65
    ]
   },
   {
@@ -4967,12 +4912,12 @@
    "sektor_kode": "65",
    "bransje": "Kraft",
    "bransje_kode": "651010",
-   "kurs": 12.8,
-   "markedsverdi_mrd": 5.89,
-   "ev_omsetning": 16.29,
-   "ev_ebitda": 25.04,
-   "ev_ebit": 65.66,
-   "p_e": 87.97,
+   "kurs": 12.9,
+   "markedsverdi_mrd": 5.94,
+   "ev_omsetning": 16.38,
+   "ev_ebitda": 25.18,
+   "ev_ebit": 66.02,
+   "p_e": 88.66,
    "pris_bok": null,
    "utbytte": null,
    "ebitda_margin": 0.6504,
@@ -4987,7 +4932,7 @@
    "utvalg": false,
    "verdi_per_aksje": null,
    "verdi_mot_kurs": null,
-   "kursendring_1aar": 0.01749,
+   "kursendring_1aar": 0.02544,
    "kurs_1aar": [
     12.58,
     12.7,
@@ -5040,7 +4985,7 @@
     12.74,
     12.72,
     12.7,
-    12.8
+    12.9
    ]
   },
   {
@@ -5073,7 +5018,7 @@
    "utvalg": false,
    "verdi_per_aksje": null,
    "verdi_mot_kurs": null,
-   "kursendring_1aar": 0.8443,
+   "kursendring_1aar": 0.822,
    "kurs_1aar": [
     98.9,
     97.6,
@@ -5126,7 +5071,7 @@
     169.2,
     181.2,
     187.0,
-    182.4
+    180.2
    ]
   },
   {
@@ -5159,7 +5104,7 @@
    "utvalg": false,
    "verdi_per_aksje": null,
    "verdi_mot_kurs": null,
-   "kursendring_1aar": 0.6923,
+   "kursendring_1aar": 0.6731,
    "kurs_1aar": [
     2.6,
     2.46,
@@ -5212,7 +5157,7 @@
     4.63,
     4.64,
     4.37,
-    4.4
+    4.35
    ]
   },
   {
@@ -5245,7 +5190,7 @@
    "utvalg": false,
    "verdi_per_aksje": null,
    "verdi_mot_kurs": null,
-   "kursendring_1aar": 0.0806,
+   "kursendring_1aar": 0.08312,
    "kurs_1aar": [
     3.97,
     4.3,
@@ -5298,7 +5243,7 @@
     3.82,
     4.45,
     4.11,
-    4.29
+    4.3
    ]
   },
   {
@@ -5331,7 +5276,7 @@
    "utvalg": false,
    "verdi_per_aksje": null,
    "verdi_mot_kurs": null,
-   "kursendring_1aar": -0.03066,
+   "kursendring_1aar": -0.05686,
    "kurs_1aar": [
     114.51,
     115.47,
@@ -5384,7 +5329,7 @@
     116.44,
     113.0,
     115.0,
-    111.0
+    108.0
    ]
   },
   {
@@ -5417,7 +5362,7 @@
    "utvalg": true,
    "verdi_per_aksje": null,
    "verdi_mot_kurs": null,
-   "kursendring_1aar": 6.027,
+   "kursendring_1aar": 6.353,
    "kurs_1aar": [
     1.22,
     1.13,
@@ -5470,7 +5415,7 @@
     10.0,
     8.33,
     9.01,
-    8.6
+    9.0
    ]
   },
   {
@@ -5509,7 +5454,7 @@
     16.39,
     16.45,
     16.18,
-    16.77
+    16.32
    ]
   },
   {
@@ -5542,7 +5487,7 @@
    "utvalg": false,
    "verdi_per_aksje": null,
    "verdi_mot_kurs": null,
-   "kursendring_1aar": -0.6811,
+   "kursendring_1aar": -0.6946,
    "kurs_1aar": [
     37.0,
     38.4,
@@ -5595,7 +5540,7 @@
     13.5,
     12.75,
     11.8,
-    11.8
+    11.3
    ]
   },
   {
@@ -5628,7 +5573,7 @@
    "utvalg": false,
    "verdi_per_aksje": null,
    "verdi_mot_kurs": null,
-   "kursendring_1aar": -0.02381,
+   "kursendring_1aar": -0.07823,
    "kurs_1aar": [
     2.94,
     2.91,
@@ -5681,7 +5626,7 @@
     1.93,
     2.21,
     2.62,
-    2.87
+    2.71
    ]
   },
   {
@@ -5714,7 +5659,7 @@
    "utvalg": false,
    "verdi_per_aksje": null,
    "verdi_mot_kurs": null,
-   "kursendring_1aar": -0.5838,
+   "kursendring_1aar": -0.6181,
    "kurs_1aar": [
     38.49,
     37.81,
@@ -5767,7 +5712,7 @@
     17.4,
     17.04,
     16.8,
-    16.02
+    14.7
    ]
   },
   {
@@ -5800,7 +5745,7 @@
    "utvalg": false,
    "verdi_per_aksje": null,
    "verdi_mot_kurs": null,
-   "kursendring_1aar": 0.1832,
+   "kursendring_1aar": 0.2824,
    "kurs_1aar": [
     13.1,
     12.5,
@@ -5853,7 +5798,7 @@
     11.8,
     13.4,
     14.8,
-    15.5
+    16.8
    ]
   },
   {
@@ -5886,7 +5831,7 @@
    "utvalg": true,
    "verdi_per_aksje": 319.4542,
    "verdi_mot_kurs": 0.002996,
-   "kursendring_1aar": 0.1507,
+   "kursendring_1aar": 0.1254,
    "kurs_1aar": [
     276.8,
     280.9,
@@ -5939,7 +5884,7 @@
     324.7,
     327.6,
     329.0,
-    318.5
+    311.5
    ]
   },
   {
@@ -5972,7 +5917,7 @@
    "utvalg": false,
    "verdi_per_aksje": null,
    "verdi_mot_kurs": null,
-   "kursendring_1aar": 0.3325,
+   "kursendring_1aar": 0.306,
    "kurs_1aar": [
     15.13,
     15.3,
@@ -6025,7 +5970,7 @@
     20.12,
     20.72,
     20.64,
-    20.16
+    19.76
    ]
   },
   {
@@ -6058,7 +6003,7 @@
    "utvalg": false,
    "verdi_per_aksje": null,
    "verdi_mot_kurs": null,
-   "kursendring_1aar": 0.4801,
+   "kursendring_1aar": 0.4653,
    "kurs_1aar": [
     94.45,
     93.35,
@@ -6111,7 +6056,7 @@
     126.0,
     143.0,
     146.0,
-    139.8
+    138.4
    ]
   },
   {
@@ -6144,7 +6089,7 @@
    "utvalg": false,
    "verdi_per_aksje": null,
    "verdi_mot_kurs": null,
-   "kursendring_1aar": -0.8174,
+   "kursendring_1aar": -0.8199,
    "kurs_1aar": [
     1.37,
     1.38,
@@ -6230,7 +6175,7 @@
    "utvalg": false,
    "verdi_per_aksje": null,
    "verdi_mot_kurs": null,
-   "kursendring_1aar": 0.576,
+   "kursendring_1aar": 0.5589,
    "kurs_1aar": [
     1.46,
     1.41,
@@ -6283,7 +6228,7 @@
     2.58,
     2.98,
     2.71,
-    2.31
+    2.28
    ]
   },
   {
@@ -6316,7 +6261,7 @@
    "utvalg": false,
    "verdi_per_aksje": null,
    "verdi_mot_kurs": null,
-   "kursendring_1aar": 0.7235,
+   "kursendring_1aar": 0.7179,
    "kurs_1aar": [
     0.36,
     0.35,
@@ -6402,7 +6347,7 @@
    "utvalg": false,
    "verdi_per_aksje": null,
    "verdi_mot_kurs": null,
-   "kursendring_1aar": 0.4194,
+   "kursendring_1aar": 0.4758,
    "kurs_1aar": [
     12.4,
     12.25,
@@ -6455,7 +6400,7 @@
     17.35,
     18.15,
     18.5,
-    17.6
+    18.3
    ]
   },
   {
@@ -6488,7 +6433,7 @@
    "utvalg": false,
    "verdi_per_aksje": null,
    "verdi_mot_kurs": null,
-   "kursendring_1aar": -0.7473,
+   "kursendring_1aar": -0.7496,
    "kurs_1aar": [
     6.11,
     6.4,
@@ -6541,7 +6486,7 @@
     2.17,
     1.55,
     1.4,
-    1.54
+    1.53
    ]
   },
   {
@@ -6574,7 +6519,7 @@
    "utvalg": true,
    "verdi_per_aksje": null,
    "verdi_mot_kurs": null,
-   "kursendring_1aar": 0.1818,
+   "kursendring_1aar": 0.1897,
    "kurs_1aar": [
     27.94,
     29.64,
@@ -6627,7 +6572,7 @@
     29.3,
     32.76,
     33.4,
-    33.02
+    33.24
    ]
   },
   {
@@ -6662,7 +6607,7 @@
    "utvalg": false,
    "verdi_per_aksje": null,
    "verdi_mot_kurs": null,
-   "kursendring_1aar": -0.2347,
+   "kursendring_1aar": -0.2396,
    "kurs_1aar": [
     50.5,
     51.5,
@@ -6715,7 +6660,7 @@
     36.55,
     37.65,
     38.25,
-    38.65
+    38.4
    ]
   },
   {
@@ -6748,7 +6693,7 @@
    "utvalg": false,
    "verdi_per_aksje": null,
    "verdi_mot_kurs": null,
-   "kursendring_1aar": 0.8071,
+   "kursendring_1aar": 0.8118,
    "kurs_1aar": [
     85.0,
     88.4,
@@ -6801,7 +6746,7 @@
     141.0,
     142.2,
     148.2,
-    153.6
+    154.0
    ]
   },
   {
@@ -6920,7 +6865,7 @@
    "utvalg": false,
    "verdi_per_aksje": null,
    "verdi_mot_kurs": null,
-   "kursendring_1aar": -0.253,
+   "kursendring_1aar": -0.2542,
    "kurs_1aar": [
     8.34,
     8.06,
@@ -6973,7 +6918,7 @@
     6.39,
     6.56,
     6.28,
-    6.23
+    6.22
    ]
   },
   {
@@ -7006,7 +6951,7 @@
    "utvalg": false,
    "verdi_per_aksje": null,
    "verdi_mot_kurs": null,
-   "kursendring_1aar": -0.4873,
+   "kursendring_1aar": -0.4745,
    "kurs_1aar": [
     0.82,
     0.82,
@@ -7059,7 +7004,7 @@
     0.44,
     0.38,
     0.35,
-    0.42
+    0.43
    ]
   },
   {
@@ -7092,7 +7037,7 @@
    "utvalg": false,
    "verdi_per_aksje": null,
    "verdi_mot_kurs": null,
-   "kursendring_1aar": -0.05396,
+   "kursendring_1aar": -0.06475,
    "kurs_1aar": [
     111.2,
     113.2,
@@ -7145,7 +7090,7 @@
     96.2,
     103.2,
     105.2,
-    105.2
+    104.0
    ]
   },
   {
@@ -7178,7 +7123,7 @@
    "utvalg": false,
    "verdi_per_aksje": null,
    "verdi_mot_kurs": null,
-   "kursendring_1aar": -0.5248,
+   "kursendring_1aar": -0.5337,
    "kurs_1aar": [
     62.4,
     60.2,
@@ -7231,7 +7176,7 @@
     33.5,
     26.85,
     28.4,
-    29.65
+    29.1
    ]
   },
   {
@@ -7264,7 +7209,7 @@
    "utvalg": true,
    "verdi_per_aksje": null,
    "verdi_mot_kurs": null,
-   "kursendring_1aar": -0.0863,
+   "kursendring_1aar": -0.08846,
    "kurs_1aar": [
     92.7,
     94.0,
@@ -7317,7 +7262,7 @@
     82.6,
     83.7,
     85.6,
-    84.7
+    84.5
    ]
   },
   {
@@ -7350,7 +7295,7 @@
    "utvalg": true,
    "verdi_per_aksje": 277.1694,
    "verdi_mot_kurs": -0.2499,
-   "kursendring_1aar": 0.5899,
+   "kursendring_1aar": 0.5585,
    "kurs_1aar": [
     232.4,
     230.2,
@@ -7403,7 +7348,7 @@
     380.6,
     396.9,
     390.0,
-    369.5
+    362.2
    ]
   },
   {
@@ -7438,7 +7383,7 @@
    "utvalg": false,
    "verdi_per_aksje": null,
    "verdi_mot_kurs": null,
-   "kursendring_1aar": -0.4167,
+   "kursendring_1aar": -0.4613,
    "kurs_1aar": [
     3.36,
     3.38,
@@ -7491,7 +7436,7 @@
     2.15,
     2.24,
     2.13,
-    1.96
+    1.81
    ]
   },
   {
@@ -7524,7 +7469,7 @@
    "utvalg": false,
    "verdi_per_aksje": null,
    "verdi_mot_kurs": null,
-   "kursendring_1aar": -0.06981,
+   "kursendring_1aar": -0.06157,
    "kurs_1aar": [
     121.48,
     123.0,
@@ -7577,7 +7522,7 @@
     115.48,
     115.02,
     113.0,
-    113.0
+    114.0
    ]
   },
   {
@@ -7610,7 +7555,7 @@
    "utvalg": true,
    "verdi_per_aksje": 303.3184,
    "verdi_mot_kurs": -0.3045,
-   "kursendring_1aar": 0.9111,
+   "kursendring_1aar": 0.8664,
    "kurs_1aar": [
     228.2,
     218.94,
@@ -7663,7 +7608,7 @@
     463.0,
     487.1,
     472.1,
-    436.1
+    425.9
    ]
   },
   {
@@ -7696,7 +7641,7 @@
    "utvalg": false,
    "verdi_per_aksje": null,
    "verdi_mot_kurs": null,
-   "kursendring_1aar": -0.5084,
+   "kursendring_1aar": -0.4815,
    "kurs_1aar": [
     1.49,
     1.46,
@@ -7749,7 +7694,7 @@
     0.76,
     1.0,
     0.88,
-    0.73
+    0.77
    ]
   },
   {
@@ -7821,6 +7766,7 @@
     15.74,
     13.64,
     13.58,
+    13.3,
     13.3
    ]
   },
@@ -7834,14 +7780,14 @@
    "sektor_kode": "20",
    "bransje": "Legemidler og bioteknologi",
    "bransje_kode": "201030",
-   "kurs": 46.2,
-   "markedsverdi_mrd": 0.71,
-   "ev_omsetning": 3.576,
+   "kurs": 44.1,
+   "markedsverdi_mrd": 0.68,
+   "ev_omsetning": 3.393,
    "ev_ebitda": null,
-   "ev_ebit": 24.8,
-   "p_e": 53.88,
+   "ev_ebit": 23.53,
+   "p_e": 51.43,
    "pris_bok": null,
-   "utbytte": 0.008638,
+   "utbytte": 0.009049,
    "ebitda_margin": null,
    "ebit_margin": 0.1442,
    "vekst": 0.1607,
@@ -7854,7 +7800,7 @@
    "utvalg": false,
    "verdi_per_aksje": null,
    "verdi_mot_kurs": null,
-   "kursendring_1aar": -0.1923,
+   "kursendring_1aar": -0.229,
    "kurs_1aar": [
     57.2,
     56.0,
@@ -7907,7 +7853,7 @@
     39.2,
     38.5,
     41.3,
-    46.2
+    44.1
    ]
   },
   {
@@ -7920,8 +7866,8 @@
    "sektor_kode": "60",
    "bransje": "Olje, gass og kull",
    "bransje_kode": "601010",
-   "kurs": 6.7,
-   "markedsverdi_mrd": 0.47,
+   "kurs": 6.45,
+   "markedsverdi_mrd": 0.46,
    "ev_omsetning": null,
    "ev_ebitda": null,
    "ev_ebit": null,
@@ -7940,7 +7886,7 @@
    "utvalg": false,
    "verdi_per_aksje": null,
    "verdi_mot_kurs": null,
-   "kursendring_1aar": -0.1276,
+   "kursendring_1aar": -0.1602,
    "kurs_1aar": [
     7.68,
     7.58,
@@ -7993,7 +7939,7 @@
     6.2,
     6.2,
     6.6,
-    6.7
+    6.45
    ]
   },
   {
@@ -8026,7 +7972,7 @@
    "utvalg": false,
    "verdi_per_aksje": null,
    "verdi_mot_kurs": null,
-   "kursendring_1aar": -0.644,
+   "kursendring_1aar": -0.6712,
    "kurs_1aar": [
     7.36,
     7.6,
@@ -8079,7 +8025,7 @@
     4.47,
     2.67,
     2.69,
-    2.62
+    2.42
    ]
   },
   {
@@ -8112,7 +8058,7 @@
    "utvalg": true,
    "verdi_per_aksje": 252.8821,
    "verdi_mot_kurs": -0.1238,
-   "kursendring_1aar": -0.002203,
+   "kursendring_1aar": -0.01534,
    "kurs_1aar": [
     289.24,
     292.97,
@@ -8165,7 +8111,7 @@
     278.4,
     286.2,
     293.6,
-    288.6
+    284.8
    ]
   },
   {
@@ -8198,7 +8144,7 @@
    "utvalg": false,
    "verdi_per_aksje": null,
    "verdi_mot_kurs": null,
-   "kursendring_1aar": -0.09152,
+   "kursendring_1aar": -0.07827,
    "kurs_1aar": [
     26.42,
     27.0,
@@ -8243,7 +8189,7 @@
     25.2,
     25.05,
     24.25,
-    24.0
+    24.35
    ]
   },
   {
@@ -8276,7 +8222,7 @@
    "utvalg": false,
    "verdi_per_aksje": null,
    "verdi_mot_kurs": null,
-   "kursendring_1aar": 0.5817,
+   "kursendring_1aar": 0.5625,
    "kurs_1aar": [
     10.4,
     10.3,
@@ -8329,7 +8275,7 @@
     13.65,
     15.3,
     16.05,
-    16.45
+    16.25
    ]
   },
   {
@@ -8388,7 +8334,7 @@
     6.3,
     6.04,
     5.9,
-    5.82
+    5.98
    ]
   },
   {
@@ -8401,13 +8347,13 @@
    "sektor_kode": null,
    "bransje": null,
    "bransje_kode": null,
-   "kurs": 175.6,
-   "markedsverdi_mrd": 0.7,
+   "kurs": 171.1,
+   "markedsverdi_mrd": 0.68,
    "ev_omsetning": null,
    "ev_ebitda": null,
    "ev_ebit": null,
-   "p_e": 8.947,
-   "pris_bok": 1.108,
+   "p_e": 8.718,
+   "pris_bok": 1.08,
    "utbytte": null,
    "ebitda_margin": null,
    "ebit_margin": null,
@@ -8421,7 +8367,7 @@
    "utvalg": false,
    "verdi_per_aksje": null,
    "verdi_mot_kurs": null,
-   "kursendring_1aar": 0.04041,
+   "kursendring_1aar": 0.01375,
    "kurs_1aar": [
     168.78,
     167.5,
@@ -8474,7 +8420,7 @@
     179.98,
     174.5,
     170.26,
-    175.6
+    171.1
    ]
   },
   {
@@ -8509,7 +8455,7 @@
    "utvalg": false,
    "verdi_per_aksje": null,
    "verdi_mot_kurs": null,
-   "kursendring_1aar": -0.4328,
+   "kursendring_1aar": -0.4436,
    "kurs_1aar": [
     37.09,
     38.0,
@@ -8562,7 +8508,7 @@
     21.1,
     21.14,
     21.9,
-    21.04
+    20.64
    ]
   },
   {
@@ -8661,14 +8607,14 @@
    "sektor_kode": "50",
    "bransje": "Transport",
    "bransje_kode": "502060",
-   "kurs": 88.85,
-   "markedsverdi_mrd": 47.56,
+   "kurs": 88.45,
+   "markedsverdi_mrd": 47.35,
    "ev_omsetning": null,
-   "ev_ebitda": 9.942,
-   "ev_ebit": 15.37,
-   "p_e": 13.98,
+   "ev_ebitda": 9.831,
+   "ev_ebit": 15.2,
+   "p_e": 13.8,
    "pris_bok": null,
-   "utbytte": 0.04182,
+   "utbytte": 0.04239,
    "ebitda_margin": null,
    "ebit_margin": null,
    "vekst": null,
@@ -8681,7 +8627,7 @@
    "utvalg": false,
    "verdi_per_aksje": null,
    "verdi_mot_kurs": null,
-   "kursendring_1aar": 0.5654,
+   "kursendring_1aar": 0.5583,
    "kurs_1aar": [
     56.76,
     54.14,
@@ -8734,7 +8680,7 @@
     84.8,
     90.2,
     92.25,
-    88.85
+    88.45
    ]
   },
   {
@@ -8767,7 +8713,7 @@
    "utvalg": true,
    "verdi_per_aksje": null,
    "verdi_mot_kurs": null,
-   "kursendring_1aar": 0.6627,
+   "kursendring_1aar": 0.6223,
    "kurs_1aar": [
     96.65,
     95.0,
@@ -8820,7 +8766,7 @@
     157.4,
     160.2,
     168.3,
-    160.7
+    156.8
    ]
   },
   {
@@ -8939,7 +8885,7 @@
    "utvalg": false,
    "verdi_per_aksje": null,
    "verdi_mot_kurs": null,
-   "kursendring_1aar": -0.1146,
+   "kursendring_1aar": -0.0382,
    "kurs_1aar": [
     0.89,
     0.79,
@@ -8992,7 +8938,7 @@
     0.75,
     0.71,
     0.73,
-    0.79
+    0.86
    ]
   },
   {
@@ -9025,7 +8971,7 @@
    "utvalg": false,
    "verdi_per_aksje": null,
    "verdi_mot_kurs": null,
-   "kursendring_1aar": -0.3563,
+   "kursendring_1aar": -0.3534,
    "kurs_1aar": [
     1.4,
     1.37,
@@ -9111,7 +9057,7 @@
    "utvalg": false,
    "verdi_per_aksje": null,
    "verdi_mot_kurs": null,
-   "kursendring_1aar": -0.2881,
+   "kursendring_1aar": -0.2914,
    "kurs_1aar": [
     15.1,
     14.5,
@@ -9164,7 +9110,7 @@
     11.45,
     10.45,
     10.65,
-    10.75
+    10.7
    ]
   },
   {
@@ -9197,7 +9143,7 @@
    "utvalg": false,
    "verdi_per_aksje": null,
    "verdi_mot_kurs": null,
-   "kursendring_1aar": -0.0165,
+   "kursendring_1aar": -0.02186,
    "kurs_1aar": [
     183.0,
     181.0,
@@ -9250,7 +9196,7 @@
     179.98,
     173.94,
     173.1,
-    179.98
+    179.0
    ]
   },
   {
@@ -9283,7 +9229,7 @@
    "utvalg": false,
    "verdi_per_aksje": null,
    "verdi_mot_kurs": null,
-   "kursendring_1aar": -0.1335,
+   "kursendring_1aar": -0.1429,
    "kurs_1aar": [
     16.1,
     16.1,
@@ -9336,7 +9282,7 @@
     14.3,
     14.0,
     14.0,
-    13.95
+    13.8
    ]
   },
   {
@@ -9369,7 +9315,7 @@
    "utvalg": false,
    "verdi_per_aksje": null,
    "verdi_mot_kurs": null,
-   "kursendring_1aar": 0.6576,
+   "kursendring_1aar": 0.6306,
    "kurs_1aar": [
     7.39,
     7.7,
@@ -9422,7 +9368,7 @@
     11.47,
     11.44,
     12.97,
-    12.25
+    12.05
    ]
   },
   {
@@ -9455,7 +9401,7 @@
    "utvalg": false,
    "verdi_per_aksje": null,
    "verdi_mot_kurs": null,
-   "kursendring_1aar": -0.02181,
+   "kursendring_1aar": -0.01558,
    "kurs_1aar": [
     160.5,
     159.5,
@@ -9508,7 +9454,7 @@
     158.0,
     153.02,
     153.5,
-    157.0
+    158.0
    ]
   },
   {
@@ -9627,7 +9573,7 @@
    "utvalg": false,
    "verdi_per_aksje": null,
    "verdi_mot_kurs": null,
-   "kursendring_1aar": -0.8598,
+   "kursendring_1aar": -0.8701,
    "kurs_1aar": [
     16.4,
     14.1,
@@ -9680,7 +9626,7 @@
     3.75,
     2.65,
     2.4,
-    2.3
+    2.13
    ]
   },
   {
@@ -9713,7 +9659,7 @@
    "utvalg": false,
    "verdi_per_aksje": null,
    "verdi_mot_kurs": null,
-   "kursendring_1aar": 0.7442,
+   "kursendring_1aar": 0.7001,
    "kurs_1aar": [
     90.7,
     89.0,
@@ -9766,7 +9712,7 @@
     152.0,
     157.4,
     165.4,
-    158.2
+    154.2
    ]
   },
   {
@@ -9885,7 +9831,7 @@
    "utvalg": false,
    "verdi_per_aksje": null,
    "verdi_mot_kurs": null,
-   "kursendring_1aar": -0.05758,
+   "kursendring_1aar": -0.06364,
    "kurs_1aar": [
     0.66,
     0.69,
@@ -9951,14 +9897,14 @@
    "sektor_kode": "60",
    "bransje": "Olje, gass og kull",
    "bransje_kode": "601010",
-   "kurs": 23.2,
-   "markedsverdi_mrd": 3.13,
-   "ev_omsetning": 20.16,
-   "ev_ebitda": 22.79,
-   "ev_ebit": 22.91,
-   "p_e": 22.23,
+   "kurs": 25.65,
+   "markedsverdi_mrd": 3.46,
+   "ev_omsetning": 22.12,
+   "ev_ebitda": 25.01,
+   "ev_ebit": 25.14,
+   "p_e": 24.36,
    "pris_bok": null,
-   "utbytte": 0.01278,
+   "utbytte": 0.01166,
    "ebitda_margin": 0.8846,
    "ebit_margin": 0.8801,
    "vekst": null,
@@ -9971,7 +9917,7 @@
    "utvalg": false,
    "verdi_per_aksje": null,
    "verdi_mot_kurs": null,
-   "kursendring_1aar": 12.24,
+   "kursendring_1aar": 13.64,
    "kurs_1aar": [
     1.75,
     1.53,
@@ -10024,7 +9970,7 @@
     20.45,
     22.65,
     23.75,
-    23.2
+    25.65
    ]
   },
   {
@@ -10090,7 +10036,7 @@
    "utvalg": false,
    "verdi_per_aksje": null,
    "verdi_mot_kurs": null,
-   "kursendring_1aar": 2.161,
+   "kursendring_1aar": 2.329,
    "kurs_1aar": [
     3.86,
     4.88,
@@ -10143,7 +10089,7 @@
     10.65,
     10.6,
     12.4,
-    12.2
+    12.85
    ]
   },
   {
@@ -10156,7 +10102,7 @@
    "sektor_kode": "10",
    "bransje": "Programvare og IT-tjenester",
    "bransje_kode": "101010",
-   "kurs": 0.57,
+   "kurs": 0.58,
    "markedsverdi_mrd": 0.03,
    "ev_omsetning": null,
    "ev_ebitda": null,
@@ -10176,7 +10122,7 @@
    "utvalg": false,
    "verdi_per_aksje": null,
    "verdi_mot_kurs": null,
-   "kursendring_1aar": -0.867,
+   "kursendring_1aar": -0.8646,
    "kurs_1aar": [
     4.28,
     4.21,
@@ -10229,7 +10175,7 @@
     0.42,
     0.42,
     0.46,
-    0.57
+    0.58
    ]
   },
   {
@@ -10262,7 +10208,7 @@
    "utvalg": false,
    "verdi_per_aksje": null,
    "verdi_mot_kurs": null,
-   "kursendring_1aar": 0.5976,
+   "kursendring_1aar": 0.568,
    "kurs_1aar": [
     3.38,
     3.52,
@@ -10315,7 +10261,7 @@
     4.9,
     5.5,
     5.4,
-    5.4
+    5.3
    ]
   },
   {
@@ -10328,8 +10274,8 @@
    "sektor_kode": "50",
    "bransje": "Elektronikk og elektrisk utstyr",
    "bransje_kode": "502020",
-   "kurs": 3.4,
-   "markedsverdi_mrd": 0.46,
+   "kurs": 3.2,
+   "markedsverdi_mrd": 0.43,
    "ev_omsetning": null,
    "ev_ebitda": null,
    "ev_ebit": null,
@@ -10348,7 +10294,7 @@
    "utvalg": false,
    "verdi_per_aksje": null,
    "verdi_mot_kurs": null,
-   "kursendring_1aar": 0.1888,
+   "kursendring_1aar": 0.1189,
    "kurs_1aar": [
     2.86,
     2.89,
@@ -10401,7 +10347,7 @@
     3.22,
     3.1,
     3.36,
-    3.4
+    3.2
    ]
   },
   {
@@ -10414,12 +10360,12 @@
    "sektor_kode": "30",
    "bransje": "Banker",
    "bransje_kode": "301010",
-   "kurs": 4.78,
-   "markedsverdi_mrd": 2.22,
+   "kurs": 4.82,
+   "markedsverdi_mrd": 2.24,
    "ev_omsetning": null,
    "ev_ebitda": null,
    "ev_ebit": null,
-   "p_e": 14.94,
+   "p_e": 15.06,
    "pris_bok": null,
    "utbytte": null,
    "ebitda_margin": null,
@@ -10434,7 +10380,7 @@
    "utvalg": false,
    "verdi_per_aksje": null,
    "verdi_mot_kurs": null,
-   "kursendring_1aar": 0.4529,
+   "kursendring_1aar": 0.465,
    "kurs_1aar": [
     3.29,
     3.37,
@@ -10487,7 +10433,7 @@
     4.74,
     4.8,
     4.8,
-    4.78
+    4.82
    ]
   },
   {
@@ -10520,7 +10466,7 @@
    "utvalg": false,
    "verdi_per_aksje": null,
    "verdi_mot_kurs": null,
-   "kursendring_1aar": 0.7341,
+   "kursendring_1aar": 0.7177,
    "kurs_1aar": [
     0.91,
     0.63,
@@ -10573,7 +10519,7 @@
     1.7,
     1.65,
     1.77,
-    1.58
+    1.57
    ]
   },
   {
@@ -10606,7 +10552,7 @@
    "utvalg": false,
    "verdi_per_aksje": null,
    "verdi_mot_kurs": null,
-   "kursendring_1aar": -0.4118,
+   "kursendring_1aar": -0.4216,
    "kurs_1aar": [
     81.6,
     80.2,
@@ -10659,7 +10605,7 @@
     51.5,
     50.0,
     48.0,
-    48.0
+    47.2
    ]
   },
   {
@@ -10692,7 +10638,7 @@
    "utvalg": false,
    "verdi_per_aksje": null,
    "verdi_mot_kurs": null,
-   "kursendring_1aar": -0.245,
+   "kursendring_1aar": -0.275,
    "kurs_1aar": [
     8.0,
     8.1,
@@ -10745,7 +10691,7 @@
     5.62,
     5.7,
     5.9,
-    6.04
+    5.8
    ]
   },
   {
@@ -10778,7 +10724,7 @@
    "utvalg": false,
    "verdi_per_aksje": null,
    "verdi_mot_kurs": null,
-   "kursendring_1aar": 0.5685,
+   "kursendring_1aar": 0.5546,
    "kurs_1aar": [
     43.1,
     46.78,
@@ -10831,7 +10777,7 @@
     64.6,
     59.2,
     63.6,
-    67.6
+    67.0
    ]
   },
   {
@@ -10937,7 +10883,7 @@
    "utvalg": false,
    "verdi_per_aksje": null,
    "verdi_mot_kurs": null,
-   "kursendring_1aar": -0.1201,
+   "kursendring_1aar": -0.1122,
    "kurs_1aar": [
     374.8,
     386.0,
@@ -10990,7 +10936,7 @@
     325.0,
     338.0,
     334.0,
-    329.8
+    332.75
    ]
   },
   {
@@ -11023,7 +10969,7 @@
    "utvalg": false,
    "verdi_per_aksje": null,
    "verdi_mot_kurs": null,
-   "kursendring_1aar": 0.1557,
+   "kursendring_1aar": 0.1626,
    "kurs_1aar": [
     5.78,
     5.88,
@@ -11076,7 +11022,7 @@
     6.7,
     6.72,
     6.64,
-    6.68
+    6.72
    ]
   },
   {
@@ -11089,14 +11035,14 @@
    "sektor_kode": "50",
    "bransje": "Transport",
    "bransje_kode": "502060",
-   "kurs": 109.8,
-   "markedsverdi_mrd": 6.53,
-   "ev_omsetning": 3.656,
-   "ev_ebitda": 10.93,
-   "ev_ebit": 19.36,
-   "p_e": 19.53,
+   "kurs": 108.0,
+   "markedsverdi_mrd": 6.43,
+   "ev_omsetning": 3.587,
+   "ev_ebitda": 10.72,
+   "ev_ebit": 19.0,
+   "p_e": 19.04,
    "pris_bok": null,
-   "utbytte": 0.0277,
+   "utbytte": 0.02842,
    "ebitda_margin": 0.3345,
    "ebit_margin": 0.1888,
    "vekst": -0.143,
@@ -11109,7 +11055,7 @@
    "utvalg": false,
    "verdi_per_aksje": null,
    "verdi_mot_kurs": null,
-   "kursendring_1aar": 0.3506,
+   "kursendring_1aar": 0.3284,
    "kurs_1aar": [
     81.3,
     78.3,
@@ -11162,7 +11108,7 @@
     107.4,
     110.0,
     113.8,
-    109.8
+    108.0
    ]
   },
   {
@@ -11195,7 +11141,7 @@
    "utvalg": false,
    "verdi_per_aksje": null,
    "verdi_mot_kurs": null,
-   "kursendring_1aar": 0.1514,
+   "kursendring_1aar": 0.1424,
    "kurs_1aar": [
     133.4,
     132.4,
@@ -11248,7 +11194,7 @@
     146.4,
     150.8,
     154.2,
-    153.6
+    152.4
    ]
   },
   {
@@ -11281,7 +11227,7 @@
    "utvalg": false,
    "verdi_per_aksje": null,
    "verdi_mot_kurs": null,
-   "kursendring_1aar": -0.8221,
+   "kursendring_1aar": -0.8365,
    "kurs_1aar": [
     4.16,
     4.4,
@@ -11334,7 +11280,7 @@
     0.83,
     0.8,
     0.75,
-    0.74
+    0.68
    ]
   },
   {
@@ -11367,7 +11313,7 @@
    "utvalg": true,
    "verdi_per_aksje": 62.1688,
    "verdi_mot_kurs": -0.3446,
-   "kursendring_1aar": 0.401,
+   "kursendring_1aar": 0.3774,
    "kurs_1aar": [
     67.7,
     70.85,
@@ -11420,7 +11366,7 @@
     85.75,
     92.0,
     87.75,
-    94.85
+    93.25
    ]
   },
   {
@@ -11521,24 +11467,24 @@
    "bransje_kode": "502060",
    "kurs": 60.96,
    "markedsverdi_mrd": 53.62,
-   "ev_omsetning": null,
-   "ev_ebitda": null,
-   "ev_ebit": null,
-   "p_e": null,
+   "ev_omsetning": 1.886,
+   "ev_ebitda": 13.62,
+   "ev_ebit": 16.57,
+   "p_e": 23.97,
    "pris_bok": null,
-   "utbytte": null,
-   "ebitda_margin": null,
-   "ebit_margin": null,
-   "vekst": null,
-   "nettogjeld_ebitda": null,
-   "investeringsgrad": null,
-   "ek_avkastning": null,
-   "grunnlag": null,
+   "utbytte": 0.0,
+   "ebitda_margin": 0.1384,
+   "ebit_margin": 0.1138,
+   "vekst": 0.06302,
+   "nettogjeld_ebitda": -0.4569,
+   "investeringsgrad": 0.01752,
+   "ek_avkastning": 0.2549,
+   "grunnlag": "12 mnd",
    "engangs": null,
-   "status": "ingen",
+   "status": "verdsatt",
    "utvalg": true,
-   "verdi_per_aksje": null,
-   "verdi_mot_kurs": null,
+   "verdi_per_aksje": 52.3982,
+   "verdi_mot_kurs": -0.1404,
    "kursendring_1aar": null,
    "kurs_1aar": [
     67.0,
@@ -11575,7 +11521,7 @@
     55.74,
     61.2,
     62.72,
-    60.96
+    61.64
    ]
   },
   {
@@ -11608,7 +11554,7 @@
    "utvalg": true,
    "verdi_per_aksje": null,
    "verdi_mot_kurs": null,
-   "kursendring_1aar": -0.07947,
+   "kursendring_1aar": -0.06623,
    "kurs_1aar": [
     2.27,
     2.09,
@@ -11661,7 +11607,7 @@
     1.98,
     1.97,
     2.0,
-    2.08
+    2.12
    ]
   },
   {
@@ -11694,7 +11640,7 @@
    "utvalg": true,
    "verdi_per_aksje": 177.4341,
    "verdi_mot_kurs": -0.5527,
-   "kursendring_1aar": 0.9376,
+   "kursendring_1aar": 0.9562,
    "kurs_1aar": [
     204.73,
     211.29,
@@ -11747,7 +11693,7 @@
     330.8,
     366.6,
     385.0,
-    396.7
+    400.5
    ]
   },
   {
@@ -11780,7 +11726,7 @@
    "utvalg": false,
    "verdi_per_aksje": null,
    "verdi_mot_kurs": null,
-   "kursendring_1aar": -0.4126,
+   "kursendring_1aar": -0.4377,
    "kurs_1aar": [
     11.95,
     12.1,
@@ -11833,7 +11779,7 @@
     7.1,
     6.84,
     7.1,
-    7.02
+    6.72
    ]
   },
   {
@@ -11866,7 +11812,7 @@
    "utvalg": false,
    "verdi_per_aksje": null,
    "verdi_mot_kurs": null,
-   "kursendring_1aar": 0.09375,
+   "kursendring_1aar": 0.1071,
    "kurs_1aar": [
     11.2,
     11.2,
@@ -11919,7 +11865,7 @@
     12.45,
     12.2,
     12.45,
-    12.25
+    12.4
    ]
   },
   {
@@ -11932,9 +11878,9 @@
    "sektor_kode": "20",
    "bransje": "Legemidler og bioteknologi",
    "bransje_kode": "201030",
-   "kurs": 0.3175,
-   "markedsverdi_mrd": 0.14,
-   "ev_omsetning": 2037.0,
+   "kurs": 0.3135,
+   "markedsverdi_mrd": 0.13,
+   "ev_omsetning": 2022.0,
    "ev_ebitda": null,
    "ev_ebit": null,
    "p_e": null,
@@ -11952,7 +11898,7 @@
    "utvalg": false,
    "verdi_per_aksje": null,
    "verdi_mot_kurs": null,
-   "kursendring_1aar": -0.7877,
+   "kursendring_1aar": -0.7904,
    "kurs_1aar": [
     1.5,
     1.35,
@@ -12005,7 +11951,7 @@
     0.34,
     0.32,
     0.35,
-    0.32
+    0.31
    ]
   },
   {
@@ -12038,7 +11984,7 @@
    "utvalg": false,
    "verdi_per_aksje": null,
    "verdi_mot_kurs": null,
-   "kursendring_1aar": -0.227,
+   "kursendring_1aar": -0.2202,
    "kurs_1aar": [
     32.65,
     33.15,
@@ -12091,7 +12037,7 @@
     23.54,
     24.38,
     25.32,
-    25.24
+    25.46
    ]
   },
   {
@@ -12124,7 +12070,7 @@
    "utvalg": false,
    "verdi_per_aksje": null,
    "verdi_mot_kurs": null,
-   "kursendring_1aar": -0.5341,
+   "kursendring_1aar": -0.5665,
    "kurs_1aar": [
     0.82,
     0.8,
@@ -12177,7 +12123,7 @@
     0.48,
     0.48,
     0.4,
-    0.38
+    0.36
    ]
   },
   {
@@ -12210,7 +12156,7 @@
    "utvalg": true,
    "verdi_per_aksje": null,
    "verdi_mot_kurs": null,
-   "kursendring_1aar": -0.08747,
+   "kursendring_1aar": -0.09714,
    "kurs_1aar": [
     47.56,
     50.0,
@@ -12263,7 +12209,7 @@
     43.28,
     43.32,
     45.38,
-    43.4
+    42.94
    ]
   },
   {
@@ -12382,7 +12328,7 @@
    "utvalg": false,
    "verdi_per_aksje": null,
    "verdi_mot_kurs": null,
-   "kursendring_1aar": -0.06504,
+   "kursendring_1aar": -0.1423,
    "kurs_1aar": [
     9.84,
     9.62,
@@ -12435,7 +12381,7 @@
     8.2,
     7.9,
     8.1,
-    9.2
+    8.44
    ]
   },
   {
@@ -12584,7 +12530,7 @@
     13.62,
     14.84,
     15.24,
-    15.74
+    15.2
    ]
   },
   {
@@ -12617,7 +12563,7 @@
    "utvalg": false,
    "verdi_per_aksje": null,
    "verdi_mot_kurs": null,
-   "kursendring_1aar": 0.377,
+   "kursendring_1aar": 0.3651,
    "kurs_1aar": [
     252.0,
     263.0,
@@ -12670,7 +12616,7 @@
     326.0,
     344.0,
     356.0,
-    347.0
+    344.0
    ]
   },
   {
@@ -12703,7 +12649,7 @@
    "utvalg": false,
    "verdi_per_aksje": null,
    "verdi_mot_kurs": null,
-   "kursendring_1aar": -0.04144,
+   "kursendring_1aar": -0.04093,
    "kurs_1aar": [
     194.98,
     198.96,
@@ -12756,7 +12702,7 @@
     186.0,
     187.0,
     186.1,
-    186.9
+    187.0
    ]
   },
   {
@@ -12791,7 +12737,7 @@
    "utvalg": false,
    "verdi_per_aksje": null,
    "verdi_mot_kurs": null,
-   "kursendring_1aar": 0.1061,
+   "kursendring_1aar": 0.09293,
    "kurs_1aar": [
     18.94,
     19.84,
@@ -12844,7 +12790,7 @@
     18.38,
     20.2,
     20.45,
-    20.95
+    20.7
    ]
   },
   {
@@ -12877,7 +12823,7 @@
    "utvalg": true,
    "verdi_per_aksje": 201.2441,
    "verdi_mot_kurs": -0.08338,
-   "kursendring_1aar": 0.11,
+   "kursendring_1aar": 0.09226,
    "kurs_1aar": [
     197.8,
     202.1,
@@ -12930,7 +12876,7 @@
     218.4,
     218.25,
     222.8,
-    219.55
+    216.05
    ]
   },
   {
@@ -12963,7 +12909,7 @@
    "utvalg": false,
    "verdi_per_aksje": null,
    "verdi_mot_kurs": null,
-   "kursendring_1aar": 0.04229,
+   "kursendring_1aar": 0.02952,
    "kurs_1aar": [
     105.0,
     111.3,
@@ -13016,7 +12962,7 @@
     111.54,
     110.76,
     111.14,
-    109.44
+    108.1
    ]
   },
   {
@@ -13049,7 +12995,7 @@
    "utvalg": false,
    "verdi_per_aksje": null,
    "verdi_mot_kurs": null,
-   "kursendring_1aar": 0.6676,
+   "kursendring_1aar": 0.676,
    "kurs_1aar": [
     17.9,
     18.2,
@@ -13102,7 +13048,7 @@
     27.4,
     29.2,
     30.65,
-    29.85
+    30.0
    ]
   },
   {
@@ -13135,7 +13081,7 @@
    "utvalg": true,
    "verdi_per_aksje": 208.7289,
    "verdi_mot_kurs": -0.07642,
-   "kursendring_1aar": -0.04318,
+   "kursendring_1aar": -0.06012,
    "kurs_1aar": [
     236.2,
     243.4,
@@ -13188,7 +13134,7 @@
     223.2,
     223.8,
     233.8,
-    226.0
+    222.0
    ]
   },
   {
@@ -13201,14 +13147,14 @@
    "sektor_kode": "50",
    "bransje": "Transport",
    "bransje_kode": "502060",
-   "kurs": 22.15,
-   "markedsverdi_mrd": 10.81,
-   "ev_omsetning": 2.391,
-   "ev_ebitda": 3.593,
-   "ev_ebit": 4.729,
-   "p_e": 4.552,
+   "kurs": 21.78,
+   "markedsverdi_mrd": 10.63,
+   "ev_omsetning": 2.338,
+   "ev_ebitda": 3.513,
+   "ev_ebit": 4.624,
+   "p_e": 4.436,
    "pris_bok": null,
-   "utbytte": 0.1111,
+   "utbytte": 0.114,
    "ebitda_margin": 0.6654,
    "ebit_margin": 0.5056,
    "vekst": -0.04263,
@@ -13221,7 +13167,7 @@
    "utvalg": true,
    "verdi_per_aksje": null,
    "verdi_mot_kurs": null,
-   "kursendring_1aar": 0.2774,
+   "kursendring_1aar": 0.2561,
    "kurs_1aar": [
     17.34,
     16.98,
@@ -13274,7 +13220,7 @@
     24.69,
     22.79,
     23.13,
-    22.15
+    21.78
    ]
   },
   {
@@ -13307,7 +13253,7 @@
    "utvalg": false,
    "verdi_per_aksje": null,
    "verdi_mot_kurs": null,
-   "kursendring_1aar": -0.886,
+   "kursendring_1aar": -0.884,
    "kurs_1aar": [
     12.85,
     12.9,
@@ -13360,7 +13306,7 @@
     1.5,
     1.56,
     1.44,
-    1.47
+    1.49
    ]
   },
   {
@@ -13393,7 +13339,7 @@
    "utvalg": false,
    "verdi_per_aksje": null,
    "verdi_mot_kurs": null,
-   "kursendring_1aar": -0.2209,
+   "kursendring_1aar": -0.2198,
    "kurs_1aar": [
     172.0,
     177.5,
@@ -13446,7 +13392,7 @@
     131.6,
     133.0,
     134.4,
-    134.0
+    134.2
    ]
   },
   {
@@ -13479,7 +13425,7 @@
    "utvalg": false,
    "verdi_per_aksje": null,
    "verdi_mot_kurs": null,
-   "kursendring_1aar": 0.02273,
+   "kursendring_1aar": -0.03409,
    "kurs_1aar": [
     7.04,
     6.9,
@@ -13532,7 +13478,7 @@
     6.75,
     7.15,
     6.6,
-    7.2
+    6.8
    ]
   },
   {
@@ -13565,7 +13511,7 @@
    "utvalg": false,
    "verdi_per_aksje": null,
    "verdi_mot_kurs": null,
-   "kursendring_1aar": 0.2875,
+   "kursendring_1aar": 0.2543,
    "kurs_1aar": [
     31.65,
     30.15,
@@ -13618,7 +13564,7 @@
     35.15,
     37.5,
     40.65,
-    40.75
+    39.7
    ]
   },
   {
@@ -13651,7 +13597,7 @@
    "utvalg": true,
    "verdi_per_aksje": 3.6535,
    "verdi_mot_kurs": -0.7444,
-   "kursendring_1aar": -0.1862,
+   "kursendring_1aar": -0.1739,
    "kurs_1aar": [
     17.57,
     17.27,
@@ -13704,7 +13650,7 @@
     13.05,
     13.09,
     13.4,
-    14.29
+    14.51
    ]
   },
   {
@@ -13823,7 +13769,7 @@
    "utvalg": false,
    "verdi_per_aksje": null,
    "verdi_mot_kurs": null,
-   "kursendring_1aar": -0.0719,
+   "kursendring_1aar": -0.08497,
    "kurs_1aar": [
     0.46,
     0.4,
@@ -13876,7 +13822,7 @@
     0.45,
     0.49,
     0.46,
-    0.43
+    0.42
    ]
   },
   {
@@ -13995,7 +13941,7 @@
    "utvalg": true,
    "verdi_per_aksje": 0.3513,
    "verdi_mot_kurs": -0.8188,
-   "kursendring_1aar": -0.1884,
+   "kursendring_1aar": -0.2253,
    "kurs_1aar": [
     2.39,
     2.27,
@@ -14048,7 +13994,7 @@
     1.73,
     1.75,
     2.0,
-    1.94
+    1.85
    ]
   },
   {
@@ -14081,7 +14027,7 @@
    "utvalg": true,
    "verdi_per_aksje": 61.4522,
    "verdi_mot_kurs": -0.03042,
-   "kursendring_1aar": -0.1536,
+   "kursendring_1aar": -0.1552,
    "kurs_1aar": [
     74.88,
     77.52,
@@ -14134,7 +14080,7 @@
     64.0,
     66.98,
     65.42,
-    63.38
+    63.26
    ]
   },
   {
@@ -14253,7 +14199,7 @@
    "utvalg": false,
    "verdi_per_aksje": null,
    "verdi_mot_kurs": null,
-   "kursendring_1aar": 0.8926,
+   "kursendring_1aar": 0.8595,
    "kurs_1aar": [
     12.1,
     12.5,
@@ -14306,7 +14252,7 @@
     20.7,
     21.7,
     21.9,
-    22.9
+    22.5
    ]
   },
   {
@@ -14339,7 +14285,7 @@
    "utvalg": false,
    "verdi_per_aksje": null,
    "verdi_mot_kurs": null,
-   "kursendring_1aar": 0.1679,
+   "kursendring_1aar": 0.198,
    "kurs_1aar": [
     79.8,
     88.2,
@@ -14392,7 +14338,7 @@
     95.0,
     93.2,
     94.0,
-    93.2
+    95.6
    ]
   },
   {
@@ -14425,7 +14371,7 @@
    "utvalg": true,
    "verdi_per_aksje": null,
    "verdi_mot_kurs": null,
-   "kursendring_1aar": 0.4326,
+   "kursendring_1aar": 0.4481,
    "kurs_1aar": [
     129.0,
     128.5,
@@ -14478,7 +14424,7 @@
     168.0,
     175.0,
     181.5,
-    184.8
+    186.8
    ]
   },
   {
@@ -14597,7 +14543,7 @@
    "utvalg": false,
    "verdi_per_aksje": null,
    "verdi_mot_kurs": null,
-   "kursendring_1aar": 0.2663,
+   "kursendring_1aar": 0.2261,
    "kurs_1aar": [
     19.9,
     20.0,
@@ -14650,7 +14596,7 @@
     25.4,
     26.8,
     25.2,
-    25.2
+    24.4
    ]
   },
   {
@@ -14683,7 +14629,7 @@
    "utvalg": false,
    "verdi_per_aksje": null,
    "verdi_mot_kurs": null,
-   "kursendring_1aar": -0.2297,
+   "kursendring_1aar": -0.2367,
    "kurs_1aar": [
     8.62,
     8.66,
@@ -14736,7 +14682,7 @@
     6.4,
     6.82,
     6.92,
-    6.64
+    6.58
    ]
   },
   {
@@ -14769,7 +14715,7 @@
    "utvalg": false,
    "verdi_per_aksje": null,
    "verdi_mot_kurs": null,
-   "kursendring_1aar": -0.9841,
+   "kursendring_1aar": -0.9831,
    "kurs_1aar": [
     16.82,
     17.62,
@@ -14822,7 +14768,7 @@
     0.37,
     0.3,
     0.22,
-    0.27
+    0.28
    ]
   },
   {
@@ -14855,7 +14801,7 @@
    "utvalg": false,
    "verdi_per_aksje": null,
    "verdi_mot_kurs": null,
-   "kursendring_1aar": 0.2306,
+   "kursendring_1aar": 0.2032,
    "kurs_1aar": [
     148.34,
     149.84,
@@ -14908,7 +14854,7 @@
     181.24,
     179.72,
     184.42,
-    182.54
+    178.48
    ]
   },
   {
@@ -14941,7 +14887,7 @@
    "utvalg": false,
    "verdi_per_aksje": null,
    "verdi_mot_kurs": null,
-   "kursendring_1aar": 0.3282,
+   "kursendring_1aar": 0.3374,
    "kurs_1aar": [
     32.75,
     31.65,
@@ -14994,7 +14940,7 @@
     41.35,
     42.6,
     44.25,
-    43.5
+    43.8
    ]
   },
   {
@@ -15029,7 +14975,7 @@
    "utvalg": false,
    "verdi_per_aksje": null,
    "verdi_mot_kurs": null,
-   "kursendring_1aar": 0.0681,
+   "kursendring_1aar": 0.05562,
    "kurs_1aar": [
     176.2,
     181.4,
@@ -15082,7 +15028,7 @@
     154.9,
     170.7,
     181.5,
-    188.2
+    186.0
    ]
   },
   {
@@ -15115,7 +15061,7 @@
    "utvalg": false,
    "verdi_per_aksje": null,
    "verdi_mot_kurs": null,
-   "kursendring_1aar": -0.1577,
+   "kursendring_1aar": -0.1599,
    "kurs_1aar": [
     44.4,
     45.05,
@@ -15168,7 +15114,7 @@
     35.4,
     36.1,
     36.85,
-    37.4
+    37.3
    ]
   },
   {
@@ -15201,7 +15147,7 @@
    "utvalg": false,
    "verdi_per_aksje": null,
    "verdi_mot_kurs": null,
-   "kursendring_1aar": -0.2944,
+   "kursendring_1aar": -0.3,
    "kurs_1aar": [
     36.0,
     37.2,
@@ -15254,7 +15200,7 @@
     26.0,
     24.8,
     24.6,
-    25.4
+    25.2
    ]
   },
   {
@@ -15320,7 +15266,7 @@
    "utvalg": false,
    "verdi_per_aksje": null,
    "verdi_mot_kurs": null,
-   "kursendring_1aar": -0.07258,
+   "kursendring_1aar": -0.08065,
    "kurs_1aar": [
     2.48,
     2.46,
@@ -15373,7 +15319,7 @@
     2.21,
     2.3,
     2.3,
-    2.3
+    2.28
    ]
   },
   {
@@ -15406,7 +15352,7 @@
    "utvalg": false,
    "verdi_per_aksje": null,
    "verdi_mot_kurs": null,
-   "kursendring_1aar": -0.2571,
+   "kursendring_1aar": -0.2331,
    "kurs_1aar": [
     1.33,
     1.3,
@@ -15459,7 +15405,7 @@
     1.02,
     1.12,
     1.0,
-    0.99
+    1.02
    ]
   },
   {
@@ -15492,7 +15438,7 @@
    "utvalg": false,
    "verdi_per_aksje": null,
    "verdi_mot_kurs": null,
-   "kursendring_1aar": 0.01179,
+   "kursendring_1aar": 0.0343,
    "kurs_1aar": [
     9.33,
     9.11,
@@ -15545,7 +15491,7 @@
     8.68,
     8.82,
     9.21,
-    9.44
+    9.65
    ]
   },
   {
@@ -15578,7 +15524,7 @@
    "utvalg": false,
    "verdi_per_aksje": null,
    "verdi_mot_kurs": null,
-   "kursendring_1aar": 1.269,
+   "kursendring_1aar": 1.277,
    "kurs_1aar": [
     18.6,
     17.5,
@@ -15631,7 +15577,7 @@
     35.25,
     37.75,
     39.25,
-    42.2
+    42.35
    ]
   },
   {
@@ -15750,7 +15696,7 @@
    "utvalg": false,
    "verdi_per_aksje": null,
    "verdi_mot_kurs": null,
-   "kursendring_1aar": 0.1142,
+   "kursendring_1aar": 0.1234,
    "kurs_1aar": [
     1.09,
     1.15,
@@ -15803,7 +15749,7 @@
     1.1,
     1.16,
     1.27,
-    1.21
+    1.22
    ]
   },
   {
@@ -15902,9 +15848,9 @@
    "sektor_kode": "20",
    "bransje": "Medisinsk utstyr og tjenester",
    "bransje_kode": "201020",
-   "kurs": 0.838,
+   "kurs": 0.81,
    "markedsverdi_mrd": 0.11,
-   "ev_omsetning": 7.088,
+   "ev_omsetning": 6.885,
    "ev_ebitda": null,
    "ev_ebit": null,
    "p_e": null,
@@ -15922,7 +15868,7 @@
    "utvalg": false,
    "verdi_per_aksje": null,
    "verdi_mot_kurs": null,
-   "kursendring_1aar": 0.05409,
+   "kursendring_1aar": 0.01887,
    "kurs_1aar": [
     0.8,
     0.74,
@@ -15975,7 +15921,7 @@
     0.76,
     0.82,
     0.89,
-    0.84
+    0.81
    ]
   },
   {
@@ -16008,7 +15954,7 @@
    "utvalg": false,
    "verdi_per_aksje": null,
    "verdi_mot_kurs": null,
-   "kursendring_1aar": -0.824,
+   "kursendring_1aar": -0.82,
    "kurs_1aar": [
     2.5,
     2.74,
@@ -16061,7 +16007,7 @@
     0.46,
     0.45,
     0.42,
-    0.44
+    0.45
    ]
   },
   {
@@ -16094,7 +16040,7 @@
    "utvalg": false,
    "verdi_per_aksje": null,
    "verdi_mot_kurs": null,
-   "kursendring_1aar": 0.004792,
+   "kursendring_1aar": -0.01597,
    "kurs_1aar": [
     125.2,
     122.4,
@@ -16147,7 +16093,7 @@
     119.8,
     123.8,
     129.8,
-    125.8
+    123.2
    ]
   },
   {
@@ -16248,14 +16194,14 @@
    "sektor_kode": "50",
    "bransje": "Transport",
    "bransje_kode": "502060",
-   "kurs": 774.0,
-   "markedsverdi_mrd": 30.76,
-   "ev_omsetning": 9.092,
-   "ev_ebitda": 17.45,
-   "ev_ebit": 21.9,
-   "p_e": 24.98,
+   "kurs": 758.0,
+   "markedsverdi_mrd": 30.12,
+   "ev_omsetning": 8.861,
+   "ev_ebitda": 17.01,
+   "ev_ebit": 21.35,
+   "p_e": 24.25,
    "pris_bok": null,
-   "utbytte": 0.02301,
+   "utbytte": 0.02371,
    "ebitda_margin": 0.5209,
    "ebit_margin": 0.4151,
    "vekst": -0.004275,
@@ -16268,7 +16214,7 @@
    "utvalg": false,
    "verdi_per_aksje": null,
    "verdi_mot_kurs": null,
-   "kursendring_1aar": 1.144,
+   "kursendring_1aar": 1.1,
    "kurs_1aar": [
     361.0,
     343.0,
@@ -16321,7 +16267,7 @@
     781.0,
     835.0,
     834.0,
-    774.0
+    758.0
    ]
   },
   {
@@ -16354,7 +16300,7 @@
    "utvalg": false,
    "verdi_per_aksje": null,
    "verdi_mot_kurs": null,
-   "kursendring_1aar": 1.103,
+   "kursendring_1aar": 1.138,
    "kurs_1aar": [
     21.4,
     21.1,
@@ -16407,7 +16353,7 @@
     46.35,
     49.3,
     47.0,
-    45.0
+    45.75
    ]
   },
   {
@@ -16458,7 +16404,7 @@
     30.3,
     31.2,
     32.0,
-    30.7
+    30.0
    ]
   },
   {
@@ -16491,7 +16437,7 @@
    "utvalg": false,
    "verdi_per_aksje": null,
    "verdi_mot_kurs": null,
-   "kursendring_1aar": -0.008493,
+   "kursendring_1aar": -0.03397,
    "kurs_1aar": [
     47.1,
     47.8,
@@ -16544,7 +16490,7 @@
     43.7,
     44.3,
     45.2,
-    46.7
+    45.5
    ]
   },
   {
@@ -16577,7 +16523,7 @@
    "utvalg": false,
    "verdi_per_aksje": null,
    "verdi_mot_kurs": null,
-   "kursendring_1aar": 1.237,
+   "kursendring_1aar": 0.9688,
    "kurs_1aar": [
     48.05,
     47.7,
@@ -16630,7 +16576,7 @@
     70.0,
     66.4,
     69.4,
-    107.5
+    94.6
    ]
   },
   {
@@ -16752,7 +16698,7 @@
    "utvalg": false,
    "verdi_per_aksje": null,
    "verdi_mot_kurs": null,
-   "kursendring_1aar": -0.575,
+   "kursendring_1aar": -0.5902,
    "kurs_1aar": [
     1.32,
     1.28,
@@ -16805,7 +16751,7 @@
     0.47,
     0.53,
     0.52,
-    0.56
+    0.54
    ]
   },
   {
@@ -16838,7 +16784,7 @@
    "utvalg": false,
    "verdi_per_aksje": null,
    "verdi_mot_kurs": null,
-   "kursendring_1aar": -0.05851,
+   "kursendring_1aar": -0.06489,
    "kurs_1aar": [
     18.8,
     18.05,
@@ -16891,7 +16837,7 @@
     16.62,
     18.1,
     18.6,
-    17.7
+    17.58
    ]
   },
   {
@@ -16926,7 +16872,7 @@
    "utvalg": false,
    "verdi_per_aksje": null,
    "verdi_mot_kurs": null,
-   "kursendring_1aar": 0.1394,
+   "kursendring_1aar": 0.09294,
    "kurs_1aar": [
     53.8,
     53.8,
@@ -16979,7 +16925,7 @@
     58.5,
     60.4,
     63.8,
-    61.3
+    58.8
    ]
   },
   {
@@ -17012,7 +16958,7 @@
    "utvalg": false,
    "verdi_per_aksje": null,
    "verdi_mot_kurs": null,
-   "kursendring_1aar": -0.2492,
+   "kursendring_1aar": -0.2469,
    "kurs_1aar": [
     8.95,
     9.5,
@@ -17065,7 +17011,7 @@
     8.0,
     7.08,
     7.2,
-    6.72
+    6.74
    ]
   },
   {
@@ -17112,7 +17058,7 @@
     42.45,
     43.6,
     42.75,
-    41.85
+    41.35
    ]
   },
   {
@@ -17145,7 +17091,7 @@
    "utvalg": false,
    "verdi_per_aksje": null,
    "verdi_mot_kurs": null,
-   "kursendring_1aar": -0.4618,
+   "kursendring_1aar": -0.4607,
    "kurs_1aar": [
     87.7,
     89.2,
@@ -17198,7 +17144,7 @@
     47.6,
     47.05,
     48.9,
-    47.2
+    47.3
    ]
   },
   {
@@ -17231,7 +17177,7 @@
    "utvalg": false,
    "verdi_per_aksje": null,
    "verdi_mot_kurs": null,
-   "kursendring_1aar": 0.3383,
+   "kursendring_1aar": 0.3134,
    "kurs_1aar": [
     20.1,
     19.64,
@@ -17284,7 +17230,7 @@
     27.3,
     28.7,
     28.25,
-    26.9
+    26.4
    ]
   },
   {
@@ -17317,7 +17263,7 @@
    "utvalg": false,
    "verdi_per_aksje": null,
    "verdi_mot_kurs": null,
-   "kursendring_1aar": 0.048,
+   "kursendring_1aar": 0.04931,
    "kurs_1aar": [
     75.95,
     74.08,
@@ -17370,7 +17316,7 @@
     71.4,
     75.0,
     79.5,
-    79.6
+    79.7
    ]
   },
   {
@@ -17403,7 +17349,7 @@
    "utvalg": false,
    "verdi_per_aksje": null,
    "verdi_mot_kurs": null,
-   "kursendring_1aar": -0.3076,
+   "kursendring_1aar": -0.2991,
    "kurs_1aar": [
     64.7,
     69.0,
@@ -17456,7 +17402,7 @@
     40.1,
     40.7,
     44.1,
-    44.8
+    45.35
    ]
   },
   {
@@ -17515,7 +17461,7 @@
     13.7,
     13.7,
     13.7,
-    13.75
+    13.65
    ]
   },
   {
@@ -17548,7 +17494,7 @@
    "utvalg": false,
    "verdi_per_aksje": null,
    "verdi_mot_kurs": null,
-   "kursendring_1aar": null,
+   "kursendring_1aar": -0.2018,
    "kurs_1aar": [
     19.67,
     19.99,
@@ -17590,7 +17536,7 @@
     16.0,
     16.3,
     16.4,
-    16.0
+    15.7
    ]
   },
   {
@@ -17623,7 +17569,7 @@
    "utvalg": false,
    "verdi_per_aksje": null,
    "verdi_mot_kurs": null,
-   "kursendring_1aar": 0.1104,
+   "kursendring_1aar": 0.1015,
    "kurs_1aar": [
     44.94,
     42.92,
@@ -17676,7 +17622,7 @@
     47.05,
     53.8,
     51.5,
-    49.9
+    49.5
    ]
   },
   {
@@ -17709,7 +17655,7 @@
    "utvalg": false,
    "verdi_per_aksje": null,
    "verdi_mot_kurs": null,
-   "kursendring_1aar": 1.294,
+   "kursendring_1aar": 1.316,
    "kurs_1aar": [
     6.46,
     6.75,
@@ -17762,7 +17708,7 @@
     12.3,
     14.14,
     14.3,
-    14.82
+    14.96
    ]
   },
   {
@@ -17795,7 +17741,7 @@
    "utvalg": false,
    "verdi_per_aksje": null,
    "verdi_mot_kurs": null,
-   "kursendring_1aar": 0.08779,
+   "kursendring_1aar": 0.07252,
    "kurs_1aar": [
     10.48,
     10.62,
@@ -17848,7 +17794,7 @@
     10.82,
     11.86,
     11.86,
-    11.4
+    11.24
    ]
   },
   {
@@ -17883,7 +17829,7 @@
    "utvalg": false,
    "verdi_per_aksje": null,
    "verdi_mot_kurs": null,
-   "kursendring_1aar": 0.1619,
+   "kursendring_1aar": 0.1467,
    "kurs_1aar": [
     52.5,
     57.0,
@@ -17936,7 +17882,7 @@
     59.6,
     61.0,
     60.0,
-    61.0
+    60.2
    ]
   },
   {
@@ -17994,7 +17940,7 @@
     3.8,
     4.12,
     3.94,
-    3.88
+    3.61
    ]
   },
   {
@@ -18027,7 +17973,7 @@
    "utvalg": false,
    "verdi_per_aksje": null,
    "verdi_mot_kurs": null,
-   "kursendring_1aar": 0.05392,
+   "kursendring_1aar": 0.05882,
    "kurs_1aar": [
     102.0,
     102.0,
@@ -18080,7 +18026,7 @@
     106.5,
     106.5,
     107.5,
-    107.5
+    108.0
    ]
   },
   {
@@ -18113,7 +18059,7 @@
    "utvalg": false,
    "verdi_per_aksje": null,
    "verdi_mot_kurs": null,
-   "kursendring_1aar": 0.02729,
+   "kursendring_1aar": 0.01949,
    "kurs_1aar": [
     513.0,
     524.0,
@@ -18166,7 +18112,7 @@
     474.6,
     498.6,
     528.0,
-    527.0
+    523.0
    ]
   },
   {
@@ -18199,7 +18145,7 @@
    "utvalg": false,
    "verdi_per_aksje": null,
    "verdi_mot_kurs": null,
-   "kursendring_1aar": -0.9669,
+   "kursendring_1aar": -0.9677,
    "kurs_1aar": [
     0.7,
     0.69,
@@ -18285,7 +18231,7 @@
    "utvalg": false,
    "verdi_per_aksje": null,
    "verdi_mot_kurs": null,
-   "kursendring_1aar": 0.04801,
+   "kursendring_1aar": 0.1235,
    "kurs_1aar": [
     3.65,
     3.6,
@@ -18338,7 +18284,7 @@
     3.6,
     4.12,
     3.9,
-    3.82
+    4.09
    ]
   },
   {
@@ -18371,7 +18317,7 @@
    "utvalg": false,
    "verdi_per_aksje": null,
    "verdi_mot_kurs": null,
-   "kursendring_1aar": 0.342,
+   "kursendring_1aar": 0.2987,
    "kurs_1aar": [
     4.62,
     4.54,
@@ -18424,7 +18370,7 @@
     6.05,
     6.05,
     6.4,
-    6.2
+    6.0
    ]
   },
   {
@@ -18489,7 +18435,7 @@
     16.85,
     19.3,
     19.23,
-    18.95
+    18.42
    ]
   },
   {
@@ -18608,7 +18554,7 @@
    "utvalg": false,
    "verdi_per_aksje": null,
    "verdi_mot_kurs": null,
-   "kursendring_1aar": -0.2279,
+   "kursendring_1aar": -0.248,
    "kurs_1aar": [
     2.19,
     2.22,
@@ -18661,7 +18607,7 @@
     1.8,
     1.66,
     1.72,
-    1.69
+    1.65
    ]
   },
   {
@@ -18720,7 +18666,8 @@
     14.43,
     12.9,
     13.5,
-    12.52
+    12.52,
+    12.6
    ]
   },
   {
@@ -18755,7 +18702,7 @@
    "utvalg": false,
    "verdi_per_aksje": null,
    "verdi_mot_kurs": null,
-   "kursendring_1aar": -0.127,
+   "kursendring_1aar": -0.1349,
    "kurs_1aar": [
     6.3,
     6.25,
@@ -18808,7 +18755,7 @@
     4.21,
     4.87,
     5.4,
-    5.5
+    5.45
    ]
   },
   {
@@ -18841,7 +18788,7 @@
    "utvalg": false,
    "verdi_per_aksje": null,
    "verdi_mot_kurs": null,
-   "kursendring_1aar": -0.1111,
+   "kursendring_1aar": -0.08889,
    "kurs_1aar": [
     13.5,
     13.6,
@@ -18894,7 +18841,7 @@
     12.9,
     12.8,
     12.2,
-    12.0
+    12.3
    ]
   },
   {
@@ -18927,7 +18874,7 @@
    "utvalg": false,
    "verdi_per_aksje": null,
    "verdi_mot_kurs": null,
-   "kursendring_1aar": 0.2002,
+   "kursendring_1aar": 0.2007,
    "kurs_1aar": [
     378.93,
     389.37,
@@ -18980,7 +18927,7 @@
     448.0,
     450.0,
     453.0,
-    454.8
+    455.0
    ]
   },
   {
@@ -19046,7 +18993,7 @@
    "utvalg": false,
    "verdi_per_aksje": null,
    "verdi_mot_kurs": null,
-   "kursendring_1aar": 0.06887,
+   "kursendring_1aar": 0.08178,
    "kurs_1aar": [
     139.4,
     140.0,
@@ -19099,7 +19046,7 @@
     150.98,
     148.04,
     151.0,
-    149.0
+    150.8
    ]
   },
   {
@@ -19198,13 +19145,13 @@
    "sektor_kode": null,
    "bransje": null,
    "bransje_kode": null,
-   "kurs": 155.5,
+   "kurs": 155.0,
    "markedsverdi_mrd": 1.23,
    "ev_omsetning": null,
    "ev_ebitda": null,
    "ev_ebit": null,
-   "p_e": 15.09,
-   "pris_bok": 1.136,
+   "p_e": 15.04,
+   "pris_bok": 1.132,
    "utbytte": null,
    "ebitda_margin": null,
    "ebit_margin": null,
@@ -19218,7 +19165,7 @@
    "utvalg": false,
    "verdi_per_aksje": null,
    "verdi_mot_kurs": null,
-   "kursendring_1aar": 0.1176,
+   "kursendring_1aar": 0.114,
    "kurs_1aar": [
     139.14,
     140.44,
@@ -19271,7 +19218,7 @@
     154.5,
     156.0,
     155.96,
-    155.5
+    155.0
    ]
   },
   {
@@ -19304,7 +19251,7 @@
    "utvalg": false,
    "verdi_per_aksje": null,
    "verdi_mot_kurs": null,
-   "kursendring_1aar": 0.03947,
+   "kursendring_1aar": 0.07566,
    "kurs_1aar": [
     1.52,
     1.62,
@@ -19357,7 +19304,7 @@
     1.67,
     1.67,
     1.66,
-    1.58
+    1.64
    ]
   },
   {
@@ -19390,7 +19337,7 @@
    "utvalg": true,
    "verdi_per_aksje": null,
    "verdi_mot_kurs": null,
-   "kursendring_1aar": -0.07072,
+   "kursendring_1aar": -0.09539,
    "kurs_1aar": [
     608.0,
     618.0,
@@ -19443,7 +19390,7 @@
     576.0,
     562.0,
     593.0,
-    565.0
+    550.0
    ]
   },
   {
@@ -19476,7 +19423,7 @@
    "utvalg": true,
    "verdi_per_aksje": null,
    "verdi_mot_kurs": null,
-   "kursendring_1aar": -0.543,
+   "kursendring_1aar": -0.5338,
    "kurs_1aar": [
     4.88,
     5.12,
@@ -19529,7 +19476,7 @@
     2.52,
     2.35,
     2.17,
-    2.23
+    2.27
    ]
   },
   {
@@ -19562,7 +19509,7 @@
    "utvalg": false,
    "verdi_per_aksje": null,
    "verdi_mot_kurs": null,
-   "kursendring_1aar": 0.1705,
+   "kursendring_1aar": 0.1669,
    "kurs_1aar": [
     41.35,
     40.35,
@@ -19615,7 +19562,7 @@
     45.95,
     45.75,
     49.3,
-    48.4
+    48.25
    ]
   },
   {
@@ -19648,7 +19595,7 @@
    "utvalg": true,
    "verdi_per_aksje": null,
    "verdi_mot_kurs": null,
-   "kursendring_1aar": 0.1846,
+   "kursendring_1aar": 0.1611,
    "kurs_1aar": [
     191.2,
     195.6,
@@ -19701,7 +19648,7 @@
     231.0,
     232.0,
     235.5,
-    226.5
+    222.0
    ]
   },
   {
@@ -19820,7 +19767,7 @@
    "utvalg": true,
    "verdi_per_aksje": null,
    "verdi_mot_kurs": null,
-   "kursendring_1aar": 0.06733,
+   "kursendring_1aar": 0.04478,
    "kurs_1aar": [
     189.82,
     194.32,
@@ -19873,7 +19820,7 @@
     202.95,
     203.8,
     206.0,
-    202.6
+    198.32
    ]
   },
   {
@@ -19906,7 +19853,7 @@
    "utvalg": false,
    "verdi_per_aksje": null,
    "verdi_mot_kurs": null,
-   "kursendring_1aar": -0.1397,
+   "kursendring_1aar": -0.1439,
    "kurs_1aar": [
     35.8,
     36.15,
@@ -19959,7 +19906,7 @@
     30.4,
     31.25,
     30.3,
-    30.8
+    30.65
    ]
   },
   {
@@ -20078,7 +20025,7 @@
    "utvalg": false,
    "verdi_per_aksje": null,
    "verdi_mot_kurs": null,
-   "kursendring_1aar": -0.08977,
+   "kursendring_1aar": -0.1004,
    "kurs_1aar": [
     103.6,
     103.9,
@@ -20131,7 +20078,7 @@
     81.3,
     85.2,
     91.4,
-    94.3
+    93.2
    ]
   },
   {
@@ -20164,7 +20111,7 @@
    "utvalg": false,
    "verdi_per_aksje": null,
    "verdi_mot_kurs": null,
-   "kursendring_1aar": -0.08267,
+   "kursendring_1aar": -0.07467,
    "kurs_1aar": [
     1.88,
     1.86,
@@ -20217,7 +20164,7 @@
     1.8,
     1.82,
     1.75,
-    1.72
+    1.74
    ]
   },
   {
@@ -20250,7 +20197,7 @@
    "utvalg": false,
    "verdi_per_aksje": null,
    "verdi_mot_kurs": null,
-   "kursendring_1aar": 0.2432,
+   "kursendring_1aar": 0.2384,
    "kurs_1aar": [
     20.87,
     20.25,
@@ -20303,7 +20250,7 @@
     24.5,
     26.15,
     27.6,
-    25.95
+    25.85
    ]
   },
   {
@@ -20336,7 +20283,7 @@
    "utvalg": false,
    "verdi_per_aksje": null,
    "verdi_mot_kurs": null,
-   "kursendring_1aar": 0.2286,
+   "kursendring_1aar": 0.2514,
    "kurs_1aar": [
     1.75,
     1.79,
@@ -20389,7 +20336,7 @@
     1.55,
     1.9,
     1.91,
-    2.15
+    2.19
    ]
   },
   {
@@ -20402,81 +20349,28 @@
    "sektor_kode": "30",
    "bransje": "Banker",
    "bransje_kode": "301010",
-   "kurs": 350.0,
-   "markedsverdi_mrd": 2.02,
+   "kurs": null,
+   "markedsverdi_mrd": null,
    "ev_omsetning": null,
    "ev_ebitda": null,
    "ev_ebit": null,
-   "p_e": 13.55,
-   "pris_bok": 1.149,
+   "p_e": null,
+   "pris_bok": null,
    "utbytte": null,
    "ebitda_margin": null,
    "ebit_margin": null,
    "vekst": null,
    "nettogjeld_ebitda": null,
    "investeringsgrad": null,
-   "ek_avkastning": 0.087,
-   "grunnlag": "3. kv. 2026",
+   "ek_avkastning": null,
+   "grunnlag": null,
    "engangs": null,
    "status": "ingen",
    "utvalg": false,
    "verdi_per_aksje": null,
    "verdi_mot_kurs": null,
-   "kursendring_1aar": 0.06125,
-   "kurs_1aar": [
-    329.8,
-    332.85,
-    341.35,
-    350.0,
-    345.0,
-    342.0,
-    345.35,
-    340.0,
-    346.0,
-    349.0,
-    347.6,
-    354.0,
-    348.0,
-    351.5,
-    354.9,
-    330.5,
-    332.0,
-    343.0,
-    336.0,
-    339.0,
-    333.35,
-    331.0,
-    329.0,
-    333.95,
-    328.0,
-    333.3,
-    333.0,
-    330.35,
-    331.5,
-    328.0,
-    331.0,
-    334.5,
-    328.0,
-    336.0,
-    332.0,
-    331.0,
-    330.25,
-    326.0,
-    329.95,
-    332.0,
-    330.15,
-    332.0,
-    347.2,
-    349.0,
-    346.0,
-    341.6,
-    354.9,
-    350.05,
-    345.0,
-    355.95,
-    349.95,
-    350.0
-   ]
+   "kursendring_1aar": null,
+   "kurs_1aar": null
   },
   {
    "ticker": "SMOP",
@@ -20508,7 +20402,7 @@
    "utvalg": false,
    "verdi_per_aksje": null,
    "verdi_mot_kurs": null,
-   "kursendring_1aar": 1.069,
+   "kursendring_1aar": 1.117,
    "kurs_1aar": [
     29.0,
     29.3,
@@ -20561,7 +20455,7 @@
     54.0,
     57.2,
     60.0,
-    60.0
+    61.4
    ]
   },
   {
@@ -20596,7 +20490,7 @@
    "utvalg": false,
    "verdi_per_aksje": null,
    "verdi_mot_kurs": null,
-   "kursendring_1aar": -0.001517,
+   "kursendring_1aar": -0.007587,
    "kurs_1aar": [
     329.5,
     315.5,
@@ -20649,7 +20543,7 @@
     313.0,
     325.5,
     336.0,
-    329.0
+    327.0
    ]
   },
   {
@@ -20712,7 +20606,7 @@
     1.55,
     1.56,
     1.54,
-    1.53
+    1.54
    ]
   },
   {
@@ -20745,7 +20639,7 @@
    "utvalg": false,
    "verdi_per_aksje": null,
    "verdi_mot_kurs": null,
-   "kursendring_1aar": 0.06845,
+   "kursendring_1aar": 0.06274,
    "kurs_1aar": [
     175.02,
     179.98,
@@ -20798,7 +20692,7 @@
     185.5,
     186.5,
     186.0,
-    187.0
+    186.0
    ]
   },
   {
@@ -20831,7 +20725,7 @@
    "utvalg": false,
    "verdi_per_aksje": null,
    "verdi_mot_kurs": null,
-   "kursendring_1aar": 0.6567,
+   "kursendring_1aar": 0.665,
    "kurs_1aar": [
     60.3,
     60.38,
@@ -20884,7 +20778,7 @@
     93.0,
     97.2,
     103.0,
-    99.9
+    100.4
    ]
   },
   {
@@ -20917,7 +20811,7 @@
    "utvalg": false,
    "verdi_per_aksje": null,
    "verdi_mot_kurs": null,
-   "kursendring_1aar": 0.02661,
+   "kursendring_1aar": 0.05556,
    "kurs_1aar": [
     449.05,
     457.0,
@@ -20970,7 +20864,7 @@
     465.0,
     462.95,
     463.0,
-    461.0
+    474.0
    ]
   },
   {
@@ -21003,7 +20897,7 @@
    "utvalg": false,
    "verdi_per_aksje": null,
    "verdi_mot_kurs": null,
-   "kursendring_1aar": 0.698,
+   "kursendring_1aar": 0.658,
    "kurs_1aar": [
     42.46,
     42.17,
@@ -21056,7 +20950,7 @@
     64.5,
     71.4,
     74.5,
-    72.1
+    70.4
    ]
   },
   {
@@ -21089,7 +20983,7 @@
    "utvalg": false,
    "verdi_per_aksje": null,
    "verdi_mot_kurs": null,
-   "kursendring_1aar": 0.7797,
+   "kursendring_1aar": 0.7898,
    "kurs_1aar": [
     0.06,
     0.06,
@@ -21142,7 +21036,7 @@
     0.11,
     0.1,
     0.1,
-    0.1
+    0.11
    ]
   },
   {
@@ -21175,7 +21069,7 @@
    "utvalg": false,
    "verdi_per_aksje": null,
    "verdi_mot_kurs": null,
-   "kursendring_1aar": 0.08398,
+   "kursendring_1aar": 0.08324,
    "kurs_1aar": [
     272.1,
     282.95,
@@ -21228,7 +21122,7 @@
     294.0,
     293.1,
     289.4,
-    294.95
+    294.75
    ]
   },
   {
@@ -21261,7 +21155,7 @@
    "utvalg": false,
    "verdi_per_aksje": null,
    "verdi_mot_kurs": null,
-   "kursendring_1aar": 0.6022,
+   "kursendring_1aar": 0.5608,
    "kurs_1aar": [
     18.1,
     17.88,
@@ -21314,7 +21208,7 @@
     26.25,
     28.05,
     29.7,
-    29.0
+    28.25
    ]
   },
   {
@@ -21347,7 +21241,7 @@
    "utvalg": false,
    "verdi_per_aksje": null,
    "verdi_mot_kurs": null,
-   "kursendring_1aar": -0.06013,
+   "kursendring_1aar": -0.06812,
    "kurs_1aar": [
     75.01,
     77.49,
@@ -21400,7 +21294,7 @@
     72.25,
     70.81,
     70.34,
-    70.5
+    69.9
    ]
   },
   {
@@ -21433,7 +21327,7 @@
    "utvalg": false,
    "verdi_per_aksje": null,
    "verdi_mot_kurs": null,
-   "kursendring_1aar": 0.05041,
+   "kursendring_1aar": 0.01951,
    "kurs_1aar": [
     195.78,
     201.0,
@@ -21486,7 +21380,7 @@
     208.95,
     207.9,
     209.2,
-    205.65
+    199.6
    ]
   },
   {
@@ -21519,7 +21413,7 @@
    "utvalg": true,
    "verdi_per_aksje": null,
    "verdi_mot_kurs": null,
-   "kursendring_1aar": 0.1781,
+   "kursendring_1aar": 0.1633,
    "kurs_1aar": [
     168.4,
     171.0,
@@ -21572,7 +21466,7 @@
     199.3,
     202.6,
     207.6,
-    198.4
+    195.9
    ]
   },
   {
@@ -21605,7 +21499,7 @@
    "utvalg": false,
    "verdi_per_aksje": null,
    "verdi_mot_kurs": null,
-   "kursendring_1aar": 0.5121,
+   "kursendring_1aar": 0.497,
    "kurs_1aar": [
     66.0,
     68.0,
@@ -21658,7 +21552,7 @@
     92.4,
     97.0,
     96.8,
-    99.8
+    98.8
    ]
   },
   {
@@ -21691,7 +21585,7 @@
    "utvalg": false,
    "verdi_per_aksje": null,
    "verdi_mot_kurs": null,
-   "kursendring_1aar": 0.09709,
+   "kursendring_1aar": 0.09223,
    "kurs_1aar": [
     10.3,
     10.3,
@@ -21744,7 +21638,7 @@
     10.6,
     11.6,
     11.9,
-    11.3
+    11.25
    ]
   },
   {
@@ -21777,7 +21671,7 @@
    "utvalg": false,
    "verdi_per_aksje": null,
    "verdi_mot_kurs": null,
-   "kursendring_1aar": 0.1321,
+   "kursendring_1aar": 0.1295,
    "kurs_1aar": [
     38.6,
     39.5,
@@ -21830,7 +21724,7 @@
     42.8,
     41.3,
     42.0,
-    43.7
+    43.6
    ]
   },
   {
@@ -21865,7 +21759,7 @@
    "utvalg": true,
    "verdi_per_aksje": null,
    "verdi_mot_kurs": null,
-   "kursendring_1aar": 0.9305,
+   "kursendring_1aar": 0.8998,
    "kurs_1aar": [
     195.6,
     205.6,
@@ -21918,7 +21812,7 @@
     325.6,
     378.0,
     383.0,
-    377.6
+    371.6
    ]
   },
   {
@@ -21951,7 +21845,7 @@
    "utvalg": false,
    "verdi_per_aksje": null,
    "verdi_mot_kurs": null,
-   "kursendring_1aar": -0.134,
+   "kursendring_1aar": -0.1312,
    "kurs_1aar": [
     107.16,
     113.68,
@@ -22004,7 +21898,7 @@
     96.7,
     93.8,
     96.1,
-    92.8
+    93.1
    ]
   },
   {
@@ -22037,7 +21931,7 @@
    "utvalg": false,
    "verdi_per_aksje": null,
    "verdi_mot_kurs": null,
-   "kursendring_1aar": -0.7844,
+   "kursendring_1aar": -0.7909,
    "kurs_1aar": [
     6.19,
     6.26,
@@ -22090,7 +21984,7 @@
     1.64,
     1.38,
     1.37,
-    1.33
+    1.29
    ]
   },
   {
@@ -22123,7 +22017,7 @@
    "utvalg": false,
    "verdi_per_aksje": null,
    "verdi_mot_kurs": null,
-   "kursendring_1aar": 1.626,
+   "kursendring_1aar": 1.497,
    "kurs_1aar": [
     3.1,
     3.08,
@@ -22176,7 +22070,7 @@
     6.36,
     7.4,
     9.68,
-    8.14
+    7.74
    ]
   },
   {
@@ -22209,7 +22103,7 @@
    "utvalg": true,
    "verdi_per_aksje": 138.4078,
    "verdi_mot_kurs": 0.008804,
-   "kursendring_1aar": -0.05379,
+   "kursendring_1aar": -0.06138,
    "kurs_1aar": [
     145.0,
     143.2,
@@ -22262,7 +22156,7 @@
     131.0,
     132.1,
     133.7,
-    137.2
+    136.1
    ]
   },
   {
@@ -22295,7 +22189,7 @@
    "utvalg": true,
    "verdi_per_aksje": null,
    "verdi_mot_kurs": null,
-   "kursendring_1aar": 0.517,
+   "kursendring_1aar": 0.4556,
    "kurs_1aar": [
     91.3,
     88.0,
@@ -22348,7 +22242,7 @@
     123.9,
     137.6,
     143.6,
-    138.5
+    132.9
    ]
   },
   {
@@ -22467,7 +22361,7 @@
    "utvalg": true,
    "verdi_per_aksje": null,
    "verdi_mot_kurs": null,
-   "kursendring_1aar": -0.3977,
+   "kursendring_1aar": -0.3913,
    "kurs_1aar": [
     133.4,
     131.5,
@@ -22520,7 +22414,7 @@
     79.55,
     82.35,
     79.15,
-    80.35
+    81.2
    ]
   },
   {
@@ -22553,7 +22447,7 @@
    "utvalg": true,
    "verdi_per_aksje": null,
    "verdi_mot_kurs": null,
-   "kursendring_1aar": -0.284,
+   "kursendring_1aar": -0.2363,
    "kurs_1aar": [
     4.19,
     4.82,
@@ -22606,7 +22500,7 @@
     3.83,
     2.99,
     2.99,
-    3.0
+    3.2
    ]
   },
   {
@@ -22639,7 +22533,7 @@
    "utvalg": false,
    "verdi_per_aksje": null,
    "verdi_mot_kurs": null,
-   "kursendring_1aar": -0.06942,
+   "kursendring_1aar": -0.05576,
    "kurs_1aar": [
     111.2,
     116.94,
@@ -22692,7 +22586,7 @@
     105.0,
     103.5,
     104.98,
-    103.48
+    105.0
    ]
   },
   {
@@ -22725,7 +22619,7 @@
    "utvalg": true,
    "verdi_per_aksje": null,
    "verdi_mot_kurs": null,
-   "kursendring_1aar": 0.334,
+   "kursendring_1aar": 0.3143,
    "kurs_1aar": [
     32.1,
     31.6,
@@ -22778,7 +22672,7 @@
     44.65,
     44.89,
     45.04,
-    42.82
+    42.19
    ]
   },
   {
@@ -22811,7 +22705,7 @@
    "utvalg": true,
    "verdi_per_aksje": null,
    "verdi_mot_kurs": null,
-   "kursendring_1aar": 0.3902,
+   "kursendring_1aar": 0.3844,
    "kurs_1aar": [
     173.0,
     173.6,
@@ -22864,7 +22758,7 @@
     229.5,
     235.0,
     242.5,
-    240.5
+    239.5
    ]
   },
   {
@@ -22899,7 +22793,7 @@
    "utvalg": true,
    "verdi_per_aksje": null,
    "verdi_mot_kurs": null,
-   "kursendring_1aar": -0.1333,
+   "kursendring_1aar": -0.1451,
    "kurs_1aar": [
     273.0,
     266.4,
@@ -22952,7 +22846,7 @@
     221.6,
     221.2,
     235.2,
-    236.6
+    233.4
    ]
   },
   {
@@ -22987,7 +22881,7 @@
    "utvalg": false,
    "verdi_per_aksje": null,
    "verdi_mot_kurs": null,
-   "kursendring_1aar": -0.08209,
+   "kursendring_1aar": -0.07463,
    "kurs_1aar": [
     20.1,
     20.4,
@@ -23040,7 +22934,7 @@
     18.45,
     19.25,
     18.7,
-    18.45
+    18.6
    ]
   },
   {
@@ -23086,7 +22980,7 @@
     154.86,
     152.26,
     149.5,
-    144.6
+    141.0
    ]
   },
   {
@@ -23119,7 +23013,7 @@
    "utvalg": false,
    "verdi_per_aksje": null,
    "verdi_mot_kurs": null,
-   "kursendring_1aar": -0.5833,
+   "kursendring_1aar": -0.5644,
    "kurs_1aar": [
     0.26,
     0.27,
@@ -23172,7 +23066,7 @@
     0.11,
     0.07,
     0.09,
-    0.11
+    0.12
    ]
   },
   {
@@ -23205,7 +23099,7 @@
    "utvalg": false,
    "verdi_per_aksje": null,
    "verdi_mot_kurs": null,
-   "kursendring_1aar": -0.3905,
+   "kursendring_1aar": -0.4102,
    "kurs_1aar": [
     3.15,
     2.58,
@@ -23258,7 +23152,7 @@
     2.2,
     2.03,
     1.86,
-    1.92
+    1.86
    ]
   },
   {
@@ -23291,7 +23185,7 @@
    "utvalg": false,
    "verdi_per_aksje": null,
    "verdi_mot_kurs": null,
-   "kursendring_1aar": 0.6471,
+   "kursendring_1aar": 0.6364,
    "kurs_1aar": [
     18.7,
     18.3,
@@ -23344,7 +23238,7 @@
     31.2,
     30.8,
     32.0,
-    30.8
+    30.6
    ]
   },
   {
@@ -23465,7 +23359,7 @@
    "utvalg": false,
    "verdi_per_aksje": null,
    "verdi_mot_kurs": null,
-   "kursendring_1aar": 0.6792,
+   "kursendring_1aar": 0.6681,
    "kurs_1aar": [
     98.32,
     93.32,
@@ -23518,7 +23412,7 @@
     159.4,
     163.6,
     176.2,
-    165.1
+    164.0
    ]
   },
   {
@@ -23551,7 +23445,7 @@
    "utvalg": false,
    "verdi_per_aksje": null,
    "verdi_mot_kurs": null,
-   "kursendring_1aar": 0.5521,
+   "kursendring_1aar": 0.6442,
    "kurs_1aar": [
     16.3,
     16.9,
@@ -23604,7 +23498,7 @@
     23.8,
     24.5,
     24.2,
-    25.3
+    26.8
    ]
   },
   {
@@ -23637,7 +23531,7 @@
    "utvalg": false,
    "verdi_per_aksje": null,
    "verdi_mot_kurs": null,
-   "kursendring_1aar": -0.3483,
+   "kursendring_1aar": -0.3624,
    "kurs_1aar": [
     17.8,
     18.7,
@@ -23690,7 +23584,7 @@
     11.05,
     11.5,
     11.9,
-    11.6
+    11.35
    ]
   },
   {
@@ -23723,7 +23617,7 @@
    "utvalg": false,
    "verdi_per_aksje": null,
    "verdi_mot_kurs": null,
-   "kursendring_1aar": 0.6261,
+   "kursendring_1aar": 0.5826,
    "kurs_1aar": [
     575.0,
     570.0,
@@ -23776,7 +23670,7 @@
     894.0,
     916.0,
     954.0,
-    935.0
+    910.0
    ]
   },
   {
@@ -23809,7 +23703,7 @@
    "utvalg": false,
    "verdi_per_aksje": null,
    "verdi_mot_kurs": null,
-   "kursendring_1aar": -0.4894,
+   "kursendring_1aar": -0.4691,
    "kurs_1aar": [
     51.8,
     52.8,
@@ -23862,7 +23756,7 @@
     21.45,
     24.45,
     26.55,
-    26.45
+    27.5
    ]
   },
   {
@@ -23895,7 +23789,7 @@
    "utvalg": true,
    "verdi_per_aksje": 596.1382,
    "verdi_mot_kurs": 0.5208,
-   "kursendring_1aar": -0.01532,
+   "kursendring_1aar": -0.03617,
    "kurs_1aar": [
     398.1,
     413.0,
@@ -23948,7 +23842,7 @@
     372.4,
     379.4,
     386.3,
-    392.0
+    383.7
    ]
   },
   {
@@ -23981,7 +23875,7 @@
    "utvalg": false,
    "verdi_per_aksje": null,
    "verdi_mot_kurs": null,
-   "kursendring_1aar": 2.095,
+   "kursendring_1aar": 2.041,
    "kurs_1aar": [
     22.2,
     22.15,
@@ -24034,7 +23928,7 @@
     56.5,
     60.1,
     64.4,
-    68.7
+    67.5
    ]
   },
   {
@@ -24047,8 +23941,8 @@
    "sektor_kode": "60",
    "bransje": "Olje, gass og kull",
    "bransje_kode": "601010",
-   "kurs": 0.571,
-   "markedsverdi_mrd": 0.44,
+   "kurs": 0.544,
+   "markedsverdi_mrd": 0.42,
    "ev_omsetning": null,
    "ev_ebitda": null,
    "ev_ebit": null,
@@ -24067,7 +23961,7 @@
    "utvalg": false,
    "verdi_per_aksje": null,
    "verdi_mot_kurs": null,
-   "kursendring_1aar": 0.1606,
+   "kursendring_1aar": 0.1057,
    "kurs_1aar": [
     0.49,
     0.46,
@@ -24120,7 +24014,7 @@
     0.45,
     0.4,
     0.66,
-    0.57
+    0.54
    ]
   },
   {
@@ -24153,7 +24047,7 @@
    "utvalg": false,
    "verdi_per_aksje": null,
    "verdi_mot_kurs": null,
-   "kursendring_1aar": 0.5957,
+   "kursendring_1aar": 0.5667,
    "kurs_1aar": [
     10.34,
     15.39,
@@ -24206,7 +24100,7 @@
     16.95,
     16.1,
     17.4,
-    16.5
+    16.2
    ]
   }
  ],
@@ -24372,6 +24266,21 @@
    "verdi_mot_kurs": 0.2819,
    "spenn_lav": 907.5097,
    "spenn_hoy": 1569.5265,
+   "spenn_navn": "scenarioene",
+   "usikkerhet": "middels",
+   "kurs_mot_spenn": "innenfor"
+  },
+  {
+   "ticker": "KMAR",
+   "navn": "Kongsberg Maritime ASA",
+   "analysetype": "industri",
+   "analysetype_navn": "Industri",
+   "grunnlag_tekst": "analysert fra bunnen",
+   "verdi_per_aksje": 52.3982,
+   "kurs": 60.96,
+   "verdi_mot_kurs": -0.1404,
+   "spenn_lav": 38.4829,
+   "spenn_hoy": 63.5641,
    "spenn_navn": "scenarioene",
    "usikkerhet": "middels",
    "kurs_mot_spenn": "innenfor"

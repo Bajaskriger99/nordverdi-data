@@ -7,21 +7,21 @@
  "kursdato": "2026-12-14",
  "regnskapsaar": "2025",
  "kort_fortalt": [
-  "Selskapene som rapporterer i dollar, veier 41 % av OBX og står for 39 % av overskuddet og 45 % av utbyttet i 2025. De som rapporterer i euro: 7 %, 9 % og 4 %.",
-  "Olje og gass, oljeservice, sjømat, råvarer og rederi veier 54 % av OBX og står for 52 % av overskuddet og 55 % av utbyttet i 2025.",
+  "Selskapene som rapporterer i dollar, veier 41 % av OBX og står for 38 % av overskuddet og 45 % av utbyttet i 2025. De som rapporterer i euro: 7 %, 8 % og 4 %.",
+  "Olje og gass, oljeservice, sjømat, råvarer og rederi veier 54 % av OBX og står for 51 % av overskuddet og 55 % av utbyttet i 2025.",
   "I 2025 ga OBX 20,2 % med utbytte og 14,1 % uten. Resultatene i dagens selskaper falt 21 % målt i kroner, og P/E gikk fra 11,0 til 15,6.",
   "Hittil i 2026 har OBX gitt 25,4 % med utbytte. Mest bidro Kongsberg Gruppen ASA og Equinor ASA, med 7,2 og 5,8 prosentpoeng."
  ],
  "selskapene": {
   "tittel": "Hvem bærer indeksen",
   "ingress": "Vekten i OBX mot andelen av overskuddet og utbyttet. Et selskap som veier mindre enn det tjener, er priset lavere enn snittet i indeksen. Vår verdi mot kurs og kursen mot spennet står der vi har en godkjent verdi.",
-  "verdsatt": "12 av 25 har godkjent verdi.",
+  "verdsatt": "13 av 25 har godkjent verdi.",
   "rader": [
    {
     "ticker": "EQNR",
     "navn": "Equinor ASA",
     "vekt": 0.1466,
-    "resultat": 0.143409,
+    "resultat": 0.140307,
     "utbytte": 0.162377,
     "valuta": "USD",
     "sektor": "Energi",
@@ -31,7 +31,7 @@
     "ticker": "DNB",
     "navn": "DNB Bank ASA",
     "vekt": 0.1034,
-    "resultat": 0.183959,
+    "resultat": 0.17998,
     "utbytte": 0.129816,
     "valuta": "NOK",
     "sektor": "Finans",
@@ -41,7 +41,7 @@
     "ticker": "KOG",
     "navn": "Kongsberg Gruppen ASA",
     "vekt": 0.0851,
-    "resultat": 0.046416,
+    "resultat": 0.045411,
     "utbytte": 0.026919,
     "valuta": "NOK",
     "sektor": "Industri",
@@ -51,7 +51,7 @@
     "ticker": "AKRBP",
     "navn": "Aker BP ASA",
     "vekt": 0.0651,
-    "resultat": 0.007419,
+    "resultat": 0.007259,
     "utbytte": 0.106448,
     "valuta": "USD",
     "sektor": "Energi",
@@ -61,7 +61,7 @@
     "ticker": "NHY",
     "navn": "Norsk Hydro ASA",
     "vekt": 0.0643,
-    "resultat": 0.050976,
+    "resultat": 0.049874,
     "utbytte": 0.041435,
     "valuta": "NOK",
     "sektor": "Råvarer",
@@ -71,7 +71,7 @@
     "ticker": "MOWI",
     "navn": "Mowi ASA",
     "vekt": 0.0552,
-    "resultat": 0.077731,
+    "resultat": 0.07605,
     "utbytte": 0.038352,
     "valuta": "EUR",
     "sektor": "Konsumvarer",
@@ -81,7 +81,7 @@
     "ticker": "STB",
     "navn": "Storebrand ASA",
     "vekt": 0.0496,
-    "resultat": 0.058243,
+    "resultat": 0.056983,
     "utbytte": 0.028054,
     "valuta": "NOK",
     "sektor": "Finans",
@@ -91,7 +91,7 @@
     "ticker": "TEL",
     "navn": "Telenor ASA",
     "vekt": 0.0478,
-    "resultat": 0.036987,
+    "resultat": 0.036187,
     "utbytte": 0.082317,
     "valuta": "NOK",
     "sektor": "Telekommunikasjon",
@@ -101,7 +101,7 @@
     "ticker": "SUBC",
     "navn": "Subsea 7 S.A.",
     "vekt": 0.0442,
-    "resultat": 0.034599,
+    "resultat": 0.033851,
     "utbytte": 0.037708,
     "valuta": "USD",
     "sektor": "Energi",
@@ -113,7 +113,7 @@
     "ticker": "YAR",
     "navn": "Yara International ASA",
     "vekt": 0.0423,
-    "resultat": 0.099735,
+    "resultat": 0.097577,
     "utbytte": 0.011035,
     "valuta": "USD",
     "sektor": "Råvarer",
@@ -123,7 +123,7 @@
     "ticker": "ORK",
     "navn": "Orkla ASA",
     "vekt": 0.0415,
-    "resultat": 0.100475,
+    "resultat": 0.098302,
     "utbytte": 0.105971,
     "valuta": "NOK",
     "sektor": "Konsumvarer",
@@ -136,7 +136,7 @@
     "ticker": "GJF",
     "navn": "Gjensidige Forsikring ASA",
     "vekt": 0.0313,
-    "resultat": 0.030603,
+    "resultat": 0.029941,
     "utbytte": 0.027815,
     "valuta": "NOK",
     "sektor": "Finans",
@@ -146,7 +146,7 @@
     "ticker": "VAR",
     "navn": "Vår Energi ASA",
     "vekt": 0.0269,
-    "resultat": 0.033249,
+    "resultat": 0.03253,
     "utbytte": 0.054778,
     "valuta": "USD",
     "sektor": "Energi",
@@ -156,7 +156,7 @@
     "ticker": "FRO",
     "navn": "Frontline plc",
     "vekt": 0.026,
-    "resultat": 0.017225,
+    "resultat": 0.016852,
     "utbytte": 0.011212,
     "valuta": "USD",
     "sektor": "Industri",
@@ -166,7 +166,7 @@
     "ticker": "SALM",
     "navn": "SalMar ASA",
     "vekt": 0.0258,
-    "resultat": 0.007093,
+    "resultat": 0.00694,
     "utbytte": 0.023135,
     "valuta": "NOK",
     "sektor": "Konsumvarer",
@@ -176,7 +176,7 @@
     "ticker": "VEND",
     "navn": "Vend Marketplaces ASA",
     "vekt": 0.0216,
-    "resultat": -0.001719,
+    "resultat": -0.001681,
     "utbytte": 0.011221,
     "valuta": "NOK",
     "sektor": "Teknologi",
@@ -188,7 +188,7 @@
     "ticker": "NOD",
     "navn": "Nordic Semiconductor ASA",
     "vekt": 0.0199,
-    "resultat": 0.001654,
+    "resultat": 0.001618,
     "utbytte": null,
     "valuta": "USD",
     "sektor": "Teknologi",
@@ -198,7 +198,7 @@
     "ticker": "AKER",
     "navn": "Aker ASA",
     "vekt": 0.0186,
-    "resultat": 0.013754,
+    "resultat": 0.013456,
     "utbytte": 0.032896,
     "valuta": "NOK",
     "sektor": "Finans",
@@ -210,9 +210,9 @@
     "ticker": "KMAR",
     "navn": "Kongsberg Maritime ASA",
     "vekt": 0.0162,
-    "resultat": null,
+    "resultat": 0.021633,
     "utbytte": null,
-    "valuta": null,
+    "valuta": "NOK",
     "sektor": "Industri",
     "engangs": null
    },
@@ -220,7 +220,7 @@
     "ticker": "TGS",
     "navn": "TGS ASA",
     "vekt": 0.0161,
-    "resultat": 0.002051,
+    "resultat": 0.002006,
     "utbytte": 0.016253,
     "valuta": "USD",
     "sektor": "Energi",
@@ -230,7 +230,7 @@
     "ticker": "BWLPG",
     "navn": "BW LPG Limited",
     "vekt": 0.0151,
-    "resultat": 0.017659,
+    "resultat": 0.017277,
     "utbytte": 0.017359,
     "valuta": "USD",
     "sektor": "Energi",
@@ -240,7 +240,7 @@
     "ticker": "HAUTO",
     "navn": "Höegh Autoliners ASA",
     "vekt": 0.012,
-    "resultat": 0.030184,
+    "resultat": 0.029531,
     "utbytte": 0.029074,
     "valuta": "USD",
     "sektor": "Industri",
@@ -250,7 +250,7 @@
     "ticker": "TOM",
     "navn": "Tomra Systems ASA",
     "vekt": 0.0115,
-    "resultat": 0.008297,
+    "resultat": 0.008118,
     "utbytte": 0.005827,
     "valuta": "EUR",
     "sektor": "Industri",
@@ -275,56 +275,56 @@
    "vekt": 0.0139,
    "tekst": "BlueNord ASA og Norwegian Air Shuttle ASA: 1,4 % til sammen. Euronext viser ikke vektene hver for seg for de minste."
   },
-  "uten_tall": "Uten regnskap for 2025: Kongsberg Maritime ASA.",
+  "uten_tall": null,
   "sektor_tittel": "Per sektor",
   "sektorer": [
    {
     "navn": "Energi",
     "antall": 6,
     "vekt": 0.314,
-    "resultat": 0.238387,
+    "resultat": 0.23323,
     "utbytte": 0.394923
    },
    {
     "navn": "Finans",
     "antall": 4,
     "vekt": 0.2029,
-    "resultat": 0.286559,
+    "resultat": 0.28036,
     "utbytte": 0.21858
    },
    {
     "navn": "Industri",
     "antall": 5,
     "vekt": 0.1508,
-    "resultat": 0.102121,
+    "resultat": 0.121544,
     "utbytte": 0.073031
    },
    {
     "navn": "Konsumvarer",
     "antall": 3,
     "vekt": 0.1225,
-    "resultat": 0.185299,
+    "resultat": 0.181291,
     "utbytte": 0.167458
    },
    {
     "navn": "Råvarer",
     "antall": 2,
     "vekt": 0.1066,
-    "resultat": 0.150711,
+    "resultat": 0.147451,
     "utbytte": 0.05247
    },
    {
     "navn": "Telekommunikasjon",
     "antall": 1,
     "vekt": 0.0478,
-    "resultat": 0.036987,
+    "resultat": 0.036187,
     "utbytte": 0.082317
    },
    {
     "navn": "Teknologi",
     "antall": 2,
     "vekt": 0.0415,
-    "resultat": -6.4e-05,
+    "resultat": -6.3e-05,
     "utbytte": 0.011221
    }
   ],
@@ -332,31 +332,24 @@
   "valutaer": [
    {
     "navn": "NOK",
-    "antall": 10,
-    "vekt": 0.489,
-    "resultat": 0.526787,
+    "antall": 11,
+    "vekt": 0.5052,
+    "resultat": 0.537024,
     "utbytte": 0.509577
    },
    {
     "navn": "USD",
     "antall": 10,
     "vekt": 0.4142,
-    "resultat": 0.387184,
+    "resultat": 0.378808,
     "utbytte": 0.446243
    },
    {
     "navn": "EUR",
     "antall": 2,
     "vekt": 0.0667,
-    "resultat": 0.086028,
+    "resultat": 0.084167,
     "utbytte": 0.044179
-   },
-   {
-    "navn": "Uten regnskap",
-    "antall": 1,
-    "vekt": 0.0162,
-    "resultat": null,
-    "utbytte": null
    }
   ],
   "note": "Andelen av overskuddet er vekten ganget med resultatet for 2025 delt på markedsverdien per 30.09.2026, delt på summen for alle. Utbyttet er regnet på samme måte, med utbyttet som ble betalt i 2025. Beløpene er regnet om til kroner med Norges Banks kurs samme dag, og et tap gir en negativ andel. Resultatet er det selskapet rapporterte; * betyr at det har med virksomhet som er solgt eller skal selges, eller at utbyttet var ekstraordinært.",
@@ -5541,7 +5534,9 @@
       "fisjon": null
      }
     ],
-    "ute": [],
+    "ute": [
+     "KMAR"
+    ],
     "resultat_mangler": null
    },
    {
@@ -5647,7 +5642,9 @@
       "fisjon": null
      }
     ],
-    "ute": [],
+    "ute": [
+     "KMAR"
+    ],
     "resultat_mangler": "Resultatene for 2026 kommer med årsrapportene."
    }
   ],
@@ -5690,32 +5687,32 @@
    {
     "id": "obx",
     "navn": "OBX",
-    "pe": 17.77,
-    "pb": 2.305,
+    "pe": 17.7,
+    "pb": 2.332,
     "utbytte": 0.05099,
-    "antall": 24,
-    "mrd": 3445.8
+    "antall": 25,
+    "mrd": 3499.5
    },
    {
     "id": "borsen",
     "navn": "Oslo Børs samlet",
-    "pe": 16.81,
-    "pb": 2.057,
-    "utbytte": 0.05157,
+    "pe": 16.76,
+    "pb": 2.073,
+    "utbytte": 0.05164,
     "antall": 172,
-    "mrd": 4650.3
+    "mrd": 4697.3
    },
    {
     "id": "uten_storst",
     "navn": "OBX uten Equinor ASA",
-    "pe": 17.86,
-    "pb": 2.353,
+    "pe": 17.77,
+    "pb": 2.389,
     "utbytte": 0.04982,
-    "antall": 23,
-    "mrd": 2562.5
+    "antall": 24,
+    "mrd": 2616.1
    }
   ],
-  "note": "Kursene per 14.12.2026, den samme måneden som markedssiden. Utbyttet er det som ble betalt i 2025, delt på markedsverdien. Tap trekker fra i summen.",
+  "note": "Kursene per 15.12.2026, den samme måneden som markedssiden. Utbyttet er det som ble betalt i 2025, delt på markedsverdien. Tap trekker fra i summen.",
   "mangler": null
  },
  "bygd": {

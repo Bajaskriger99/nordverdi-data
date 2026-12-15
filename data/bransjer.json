@@ -1,5 +1,5 @@
 {
- "laget": "2026-12-14",
+ "laget": "2026-12-15",
  "typer": [
   {
    "id": "olje_gass",
@@ -20,7 +20,7 @@
     "pris_bok": null,
     "ebitda_margin": 0.5232,
     "ek_avkastning": 0.07753,
-    "kursendring_1aar": 0.2873
+    "kursendring_1aar": 0.2716
    },
    "bransjetall": [
     {
@@ -745,7 +745,7 @@
    "antall": 21,
    "med_tall": 10,
    "verdsatt": 0,
-   "markedsverdi_mrd": 183.7,
+   "markedsverdi_mrd": 183.6,
    "sektor": "Energi, Industri",
    "regel": "Offshore Drilling; eiere av rigger og fartøy etter egen beskrivelse",
    "tall": "enhetene (antall, type, alder), dagrate, utnyttelse, kontraktsreserve per enhet, driftskost per døgn, kostnad for å ta enheter i drift igjen",
@@ -758,7 +758,7 @@
     "pris_bok": null,
     "ebitda_margin": 0.4718,
     "ek_avkastning": 0.1174,
-    "kursendring_1aar": 0.1991
+    "kursendring_1aar": 0.1794
    },
    "bransjetall": []
   },
@@ -781,7 +781,7 @@
     "pris_bok": null,
     "ebitda_margin": 0.1034,
     "ek_avkastning": 0.09256,
-    "kursendring_1aar": 0.07536
+    "kursendring_1aar": 0.05213
    },
    "bransjetall": []
   },
@@ -804,7 +804,7 @@
     "pris_bok": null,
     "ebitda_margin": -0.4811,
     "ek_avkastning": -0.7459,
-    "kursendring_1aar": -0.2
+    "kursendring_1aar": -0.2253
    },
    "bransjetall": []
   },
@@ -814,7 +814,7 @@
    "antall": 27,
    "med_tall": 14,
    "verdsatt": 1,
-   "markedsverdi_mrd": 475.2,
+   "markedsverdi_mrd": 474.4,
    "sektor": "Industri, Energi, Finans",
    "regel": "Marine Transportation; skipseiere etter egen beskrivelse",
    "tall": "flåten per segment (antall, alder, eid og innleid), TCE per segment, andelen på spot og på tidsbefraktning, kontraktsreserve, driftskost per døgn, raten som gir null i resultat, skipsverdier der de er oppgitt, nybygg; andre segmenter (logistikk, terminaler) for seg",
@@ -827,7 +827,7 @@
     "pris_bok": null,
     "ebitda_margin": 0.49,
     "ek_avkastning": 0.1258,
-    "kursendring_1aar": 0.5521
+    "kursendring_1aar": 0.5583
    },
    "bransjetall": []
   },
@@ -835,9 +835,9 @@
    "id": "industri",
    "navn": "Industri",
    "antall": 39,
-   "med_tall": 29,
-   "verdsatt": 2,
-   "markedsverdi_mrd": 663.3,
+   "med_tall": 30,
+   "verdsatt": 3,
+   "markedsverdi_mrd": 657.4,
    "sektor": "Industri",
    "regel": "resten av Industri",
    "tall": "ordreinngang, ordrereserve, omsetning og margin per segment, arbeidskapital",
@@ -846,11 +846,11 @@
    "hviler_paa": "vekst, margin, arbeidskapital",
    "median": {
     "ev_ebitda": 9.898,
-    "p_e": 25.34,
+    "p_e": 23.97,
     "pris_bok": null,
-    "ebitda_margin": 0.08439,
-    "ek_avkastning": 0.08996,
-    "kursendring_1aar": 0.1832
+    "ebitda_margin": 0.08819,
+    "ek_avkastning": 0.1089,
+    "kursendring_1aar": 0.1578
    },
    "bransjetall": []
   },
@@ -860,7 +860,7 @@
    "antall": 33,
    "med_tall": 16,
    "verdsatt": 2,
-   "markedsverdi_mrd": 704.9,
+   "markedsverdi_mrd": 702.9,
    "sektor": "Finans",
    "regel": "Banks",
    "tall": "rentenetto, provisjoner, kostnadsgrad, tap, utlån, innskudd, ren kjernekapital, kravet til den og bankens eget mål, egenkapitalbevisbrøken",
@@ -870,10 +870,10 @@
    "median": {
     "ev_ebitda": null,
     "p_e": 13.11,
-    "pris_bok": 1.164,
+    "pris_bok": 1.173,
     "ebitda_margin": null,
-    "ek_avkastning": 0.098,
-    "kursendring_1aar": 0.04229
+    "ek_avkastning": 0.1,
+    "kursendring_1aar": 0.03445
    },
    "bransjetall": [
     {
@@ -1258,7 +1258,7 @@
     "pris_bok": 5.244,
     "ebitda_margin": null,
     "ek_avkastning": 0.325,
-    "kursendring_1aar": 0.02729
+    "kursendring_1aar": 0.01949
    },
    "bransjetall": []
   },
@@ -1281,7 +1281,7 @@
     "pris_bok": null,
     "ebitda_margin": 0.1382,
     "ek_avkastning": 0.04804,
-    "kursendring_1aar": -0.03867
+    "kursendring_1aar": -0.03584
    },
    "bransjetall": []
   },
@@ -1304,7 +1304,7 @@
     "pris_bok": null,
     "ebitda_margin": 0.4854,
     "ek_avkastning": 0.1088,
-    "kursendring_1aar": -0.1255
+    "kursendring_1aar": -0.1717
    },
    "bransjetall": []
   },
@@ -1327,7 +1327,7 @@
     "pris_bok": null,
     "ebitda_margin": null,
     "ek_avkastning": 0.05192,
-    "kursendring_1aar": -0.04564
+    "kursendring_1aar": -0.05103
    },
    "bransjetall": []
   },
@@ -1350,7 +1350,7 @@
     "pris_bok": null,
     "ebitda_margin": 0.07694,
     "ek_avkastning": 0.08379,
-    "kursendring_1aar": -0.08289
+    "kursendring_1aar": -0.07734
    },
    "bransjetall": []
   },
@@ -1373,7 +1373,7 @@
     "pris_bok": null,
     "ebitda_margin": 0.1774,
     "ek_avkastning": 0.05142,
-    "kursendring_1aar": -0.08747
+    "kursendring_1aar": -0.09714
    },
    "bransjetall": [
     {
@@ -2043,7 +2043,7 @@
     "pris_bok": null,
     "ebitda_margin": -0.2867,
     "ek_avkastning": null,
-    "kursendring_1aar": -0.47
+    "kursendring_1aar": -0.4858
    },
    "bransjetall": []
   },
@@ -2066,7 +2066,7 @@
     "pris_bok": null,
     "ebitda_margin": 0.08147,
     "ek_avkastning": 0.01942,
-    "kursendring_1aar": -0.1647
+    "kursendring_1aar": -0.1671
    },
    "bransjetall": []
   },
@@ -2112,7 +2112,7 @@
     "pris_bok": null,
     "ebitda_margin": null,
     "ek_avkastning": null,
-    "kursendring_1aar": 0.6877
+    "kursendring_1aar": 0.6783
    },
    "bransjetall": []
   },
@@ -2122,7 +2122,7 @@
    "antall": 13,
    "med_tall": 9,
    "verdsatt": 0,
-   "markedsverdi_mrd": 15.0,
+   "markedsverdi_mrd": 14.9,
    "sektor": "Helse",
    "regel": "resten av Helse",
    "tall": "vekst per produkt og marked, bruttomargin, forskning og utvikling",
@@ -2131,11 +2131,11 @@
    "hviler_paa": "vekst, margin, godkjenninger",
    "median": {
     "ev_ebitda": 23.36,
-    "p_e": 46.92,
+    "p_e": 45.7,
     "pris_bok": null,
     "ebitda_margin": 0.1046,
     "ek_avkastning": null,
-    "kursendring_1aar": -0.08209
+    "kursendring_1aar": -0.07463
    },
    "bransjetall": []
   },
@@ -2158,7 +2158,7 @@
     "pris_bok": null,
     "ebitda_margin": 0.137,
     "ek_avkastning": 0.1055,
-    "kursendring_1aar": 0.1142
+    "kursendring_1aar": 0.1234
    },
    "bransjetall": []
   },
@@ -2181,7 +2181,7 @@
     "pris_bok": null,
     "ebitda_margin": null,
     "ek_avkastning": null,
-    "kursendring_1aar": -0.5084
+    "kursendring_1aar": -0.4815
    },
    "bransjetall": []
   },
@@ -2204,7 +2204,7 @@
     "pris_bok": null,
     "ebitda_margin": null,
     "ek_avkastning": null,
-    "kursendring_1aar": -0.03614
+    "kursendring_1aar": -0.03748
    },
    "bransjetall": []
   }
