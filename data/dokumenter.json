@@ -14,10 +14,11 @@
  "excel/NAS_modell.xlsx": "7dc2de5a01a5ff311d6949f97db8a6bd707b869c9342f4c1f63c089f3920891a",
  "excel/NEL_modell.xlsx": "7cc0eca7c0ae160f47db5bafd9f70afe4dcb077ad258e5fb6fac90fdb191a925",
  "excel/NHY_modell.xlsx": "e52b5cff137110830b34a536ef7cbf883be3cb2433bf16edf7b2625cc80cba72",
- "excel/ORK_modell.xlsx": "e3e732f271b1ad534472e3b72de5564f026d17174e0b6e38a60799424184939a",
+ "excel/ORK_modell.xlsx": "2f93c0c8ff898e9e4b201fdae2f706d8b9d421e11d592133eac0a33175e9500e",
+ "excel/STB_modell.xlsx": "b8f73487983a23ac72fa2a4e03866ecbd0273487aa45c121430652bb89612887",
  "excel/TEL_modell.xlsx": "94969ea57390fc21d9d1b86fd4386b66cc8a7ef11145623a63e83f84d33b3dfc",
  "excel/YAR_modell.xlsx": "3e01961424fdc12b1970973fa1d065820ffdcf776ea37d984691c150d024f535",
- "pdf/AKER_analyse.pdf": "7e4044c101737a7671ffc20ef091d3361ba8191f0a5702f802182b21467aafbe",
+ "pdf/AKER_analyse.pdf": "5f99c1e1bc2ccc3985a8d9af81282a431d2a6da044154cb23d7661bf6b2c8915",
  "pdf/AKRBP_analyse.pdf": "8b38f9d27d2b5775bd3d6096fec4cdd0ee6bcb903b5056a2b411044cdaa0f09f",
  "pdf/AKSO_analyse.pdf": "ea331f1123b3343ba2f8e727dc17db0f197fec4e43971302c708f4e13881a88e",
  "pdf/DNB_analyse.pdf": "70529035bb8e29209abe410d39e4cf8f88283011dc56d07a17bd90e6d9276912",
@@ -32,7 +33,8 @@
  "pdf/NAS_analyse.pdf": "b8b0501033c878032830eb4c105a070a96aad044007596254f9cf12d48f1cd25",
  "pdf/NEL_analyse.pdf": "135bb507afc2f6e6c98ef659723c7f3f6387caeac0659dfabab8ac82e6b0371d",
  "pdf/NHY_analyse.pdf": "d50450230ef3c8228db71d54a817cad05ada1ba261f23bceb13c5c7deeee9bfa",
- "pdf/ORK_analyse.pdf": "6dde7bf9de28f920ec7364d7f65f453aac9a3be4cbf2e32a081f6c4f9a149b68",
+ "pdf/ORK_analyse.pdf": "daa1753d1fa3019c46e8154a48ad76c4df440d8d9a471466094d9c20a020035c",
+ "pdf/STB_analyse.pdf": "36f025c3bcbf5211f65d5ba9ad2dc3ada6f5dca77d21cebb4d5f93b440ae5e88",
  "pdf/TEL_analyse.pdf": "37bc150816c37ec2beef271753f1fd9a9bdaafcac421c377bd628b1a72122d46",
  "pdf/YAR_analyse.pdf": "0f1a84530b305ef173f5e45d1731943e3953ab45f2d9c9a4492710fd09599086"
 }
