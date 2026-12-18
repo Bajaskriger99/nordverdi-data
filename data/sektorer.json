@@ -1,11 +1,11 @@
 {
- "laget": "2026-12-17",
+ "laget": "2026-12-18",
  "kilde": "Euronext, ICB, hentet 20.11.2026",
  "borsen": {
   "antall": 288,
   "med_tall": 179,
-  "verdsatt": 19,
-  "markedsverdi_mrd": 5001.5,
+  "verdsatt": 20,
+  "markedsverdi_mrd": 4959.5,
   "andel_av_borsen": 1.0,
   "median": {
    "vekst": {
@@ -21,8 +21,8 @@
     "antall": 141
    },
    "ek_avkastning": {
-    "verdi": 0.09192,
-    "antall": 144
+    "verdi": 0.09256,
+    "antall": 143
    },
    "nettogjeld_ebitda": {
     "verdi": 1.113,
@@ -33,20 +33,20 @@
     "antall": 92
    },
    "ev_omsetning": {
-    "verdi": 2.037,
-    "antall": 139
+    "verdi": 2.0,
+    "antall": 138
    },
    "ev_ebitda": {
     "verdi": 8.474,
     "antall": 99
    },
    "ev_ebit": {
-    "verdi": 14.45,
-    "antall": 102
+    "verdi": 14.33,
+    "antall": 101
    },
    "p_e": {
     "verdi": 15.04,
-    "antall": 141
+    "antall": 139
    },
    "pris_bok": {
     "verdi": 1.195,
@@ -58,7 +58,7 @@
    },
    "kursendring_1aar": {
     "verdi": 0.02115,
-    "antall": 266
+    "antall": 264
    }
   }
  },
@@ -106,9 +106,9 @@
    ],
    "antall": 57,
    "med_tall": 37,
-   "verdsatt": 4,
+   "verdsatt": 5,
    "markedsverdi_mrd": 1567.7,
-   "andel_av_borsen": 0.3134,
+   "andel_av_borsen": 0.3161,
    "median": {
     "vekst": {
      "verdi": 0.04231,
@@ -135,7 +135,7 @@
      "antall": 26
     },
     "ev_omsetning": {
-     "verdi": 2.01,
+     "verdi": 1.837,
      "antall": 32
     },
     "ev_ebitda": {
@@ -147,7 +147,7 @@
      "antall": 25
     },
     "p_e": {
-     "verdi": 11.27,
+     "verdi": 11.03,
      "antall": 24
     },
     "pris_bok": {
@@ -170,9 +170,9 @@
      "navn_icb": "Oil, Gas and Coal",
      "antall": 49,
      "med_tall": 32,
-     "verdsatt": 3,
+     "verdsatt": 4,
      "markedsverdi_mrd": 1559.8,
-     "andel_av_borsen": 0.3119,
+     "andel_av_borsen": 0.3145,
      "median": {
       "vekst": {
        "verdi": 0.04816,
@@ -199,7 +199,7 @@
        "antall": 21
       },
       "ev_omsetning": {
-       "verdi": 1.636,
+       "verdi": 1.606,
        "antall": 29
       },
       "ev_ebitda": {
@@ -211,7 +211,7 @@
        "antall": 24
       },
       "p_e": {
-       "verdi": 11.03,
+       "verdi": 10.25,
        "antall": 22
       },
       "pris_bok": {
@@ -236,7 +236,7 @@
      "med_tall": 5,
      "verdsatt": 1,
      "markedsverdi_mrd": 7.9,
-     "andel_av_borsen": 0.001578,
+     "andel_av_borsen": 0.001591,
      "median": {
       "vekst": {
        "verdi": -0.3071,
@@ -1055,8 +1055,8 @@
    "antall": 68,
    "med_tall": 46,
    "verdsatt": 4,
-   "markedsverdi_mrd": 1218.3,
-   "andel_av_borsen": 0.2436,
+   "markedsverdi_mrd": 1176.9,
+   "andel_av_borsen": 0.2373,
    "median": {
     "vekst": {
      "verdi": 0.02295,
@@ -1083,20 +1083,20 @@
      "antall": 26
     },
     "ev_omsetning": {
-     "verdi": 1.863,
-     "antall": 42
+     "verdi": 1.86,
+     "antall": 41
     },
     "ev_ebitda": {
      "verdi": 8.431,
      "antall": 32
     },
     "ev_ebit": {
-     "verdi": 15.71,
-     "antall": 34
+     "verdi": 15.37,
+     "antall": 33
     },
     "p_e": {
-     "verdi": 18.36,
-     "antall": 34
+     "verdi": 18.41,
+     "antall": 33
     },
     "pris_bok": {
      "verdi": null,
@@ -1107,8 +1107,8 @@
      "antall": 28
     },
     "kursendring_1aar": {
-     "verdi": 0.2501,
-     "antall": 60
+     "verdi": 0.2577,
+     "antall": 59
     }
    },
    "bransjer": [
@@ -1120,7 +1120,7 @@
      "med_tall": 15,
      "verdsatt": 2,
      "markedsverdi_mrd": 534.7,
-     "andel_av_borsen": 0.1069,
+     "andel_av_borsen": 0.1078,
      "median": {
       "vekst": {
        "verdi": -0.00888,
@@ -1184,7 +1184,7 @@
      "med_tall": 6,
      "verdsatt": 1,
      "markedsverdi_mrd": 372.1,
-     "andel_av_borsen": 0.0744,
+     "andel_av_borsen": 0.07503,
      "median": {
       "vekst": {
        "verdi": 0.1615,
@@ -1247,8 +1247,8 @@
      "antall": 10,
      "med_tall": 9,
      "verdsatt": 0,
-     "markedsverdi_mrd": 168.3,
-     "andel_av_borsen": 0.03365,
+     "markedsverdi_mrd": 126.9,
+     "andel_av_borsen": 0.02558,
      "median": {
       "vekst": {
        "verdi": 0.09458,
@@ -1275,20 +1275,20 @@
        "antall": 6
       },
       "ev_omsetning": {
-       "verdi": 0.757,
-       "antall": 9
+       "verdi": 0.7356,
+       "antall": 8
       },
       "ev_ebitda": {
        "verdi": 7.903,
        "antall": 7
       },
       "ev_ebit": {
-       "verdi": 14.57,
-       "antall": 9
+       "verdi": 13.84,
+       "antall": 8
       },
       "p_e": {
-       "verdi": 18.41,
-       "antall": 9
+       "verdi": 18.49,
+       "antall": 8
       },
       "pris_bok": {
        "verdi": null,
@@ -1299,8 +1299,8 @@
        "antall": 7
       },
       "kursendring_1aar": {
-       "verdi": 0.3083,
-       "antall": 10
+       "verdi": 0.3777,
+       "antall": 9
       }
      }
     },
@@ -1312,7 +1312,7 @@
      "med_tall": 7,
      "verdsatt": 0,
      "markedsverdi_mrd": 90.9,
-     "andel_av_borsen": 0.01818,
+     "andel_av_borsen": 0.01833,
      "median": {
       "vekst": {
        "verdi": -0.08407,
@@ -1376,7 +1376,7 @@
      "med_tall": 8,
      "verdsatt": 1,
      "markedsverdi_mrd": 49.8,
-     "andel_av_borsen": 0.009953,
+     "andel_av_borsen": 0.01004,
      "median": {
       "vekst": {
        "verdi": -0.09932,
@@ -1440,7 +1440,7 @@
      "med_tall": 1,
      "verdsatt": 0,
      "markedsverdi_mrd": 2.0,
-     "andel_av_borsen": 0.0003999,
+     "andel_av_borsen": 0.0004033,
      "median": {
       "vekst": {
        "verdi": null,
@@ -1504,7 +1504,7 @@
      "med_tall": 0,
      "verdsatt": 0,
      "markedsverdi_mrd": 0.4,
-     "andel_av_borsen": 8.197e-05,
+     "andel_av_borsen": 8.267e-05,
      "median": {
       "vekst": {
        "verdi": null,
@@ -1593,8 +1593,8 @@
    "antall": 45,
    "med_tall": 25,
    "verdsatt": 5,
-   "markedsverdi_mrd": 1058.5,
-   "andel_av_borsen": 0.2116,
+   "markedsverdi_mrd": 1057.9,
+   "andel_av_borsen": 0.2133,
    "median": {
     "vekst": {
      "verdi": 0.1238,
@@ -1609,8 +1609,8 @@
      "antall": 6
     },
     "ek_avkastning": {
-     "verdi": 0.1005,
-     "antall": 38
+     "verdi": 0.101,
+     "antall": 37
     },
     "nettogjeld_ebitda": {
      "verdi": 2.661,
@@ -1633,8 +1633,8 @@
      "antall": 5
     },
     "p_e": {
-     "verdi": 13.17,
-     "antall": 36
+     "verdi": 13.12,
+     "antall": 35
     },
     "pris_bok": {
      "verdi": 1.223,
@@ -1645,8 +1645,8 @@
      "antall": 19
     },
     "kursendring_1aar": {
-     "verdi": 0.01326,
-     "antall": 44
+     "verdi": 0.01506,
+     "antall": 43
     }
    },
    "bransjer": [
@@ -1657,8 +1657,8 @@
      "antall": 31,
      "med_tall": 16,
      "verdsatt": 2,
-     "markedsverdi_mrd": 687.8,
-     "andel_av_borsen": 0.1375,
+     "markedsverdi_mrd": 687.2,
+     "andel_av_borsen": 0.1386,
      "median": {
       "vekst": {
        "verdi": null,
@@ -1673,8 +1673,8 @@
        "antall": 0
       },
       "ek_avkastning": {
-       "verdi": 0.098,
-       "antall": 30
+       "verdi": 0.1,
+       "antall": 29
       },
       "nettogjeld_ebitda": {
        "verdi": null,
@@ -1697,8 +1697,8 @@
        "antall": 0
       },
       "p_e": {
-       "verdi": 12.96,
-       "antall": 28
+       "verdi": 12.8,
+       "antall": 27
       },
       "pris_bok": {
        "verdi": 1.172,
@@ -1709,8 +1709,8 @@
        "antall": 13
       },
       "kursendring_1aar": {
-       "verdi": 0.04201,
-       "antall": 31
+       "verdi": 0.051,
+       "antall": 30
       }
      }
     },
@@ -1722,7 +1722,7 @@
      "med_tall": 1,
      "verdsatt": 1,
      "markedsverdi_mrd": 184.0,
-     "andel_av_borsen": 0.03679,
+     "andel_av_borsen": 0.0371,
      "median": {
       "vekst": {
        "verdi": null,
@@ -1786,7 +1786,7 @@
      "med_tall": 6,
      "verdsatt": 1,
      "markedsverdi_mrd": 92.8,
-     "andel_av_borsen": 0.01855,
+     "andel_av_borsen": 0.0187,
      "median": {
       "vekst": {
        "verdi": 0.2744,
@@ -1850,7 +1850,7 @@
      "med_tall": 1,
      "verdsatt": 1,
      "markedsverdi_mrd": 85.2,
-     "andel_av_borsen": 0.01703,
+     "andel_av_borsen": 0.01718,
      "median": {
       "vekst": {
        "verdi": null,
@@ -1914,7 +1914,7 @@
      "med_tall": 1,
      "verdsatt": 0,
      "markedsverdi_mrd": 8.7,
-     "andel_av_borsen": 0.001743,
+     "andel_av_borsen": 0.001758,
      "median": {
       "vekst": {
        "verdi": null,
@@ -2435,7 +2435,7 @@
    "med_tall": 11,
    "verdsatt": 2,
    "markedsverdi_mrd": 386.0,
-   "andel_av_borsen": 0.07717,
+   "andel_av_borsen": 0.07783,
    "median": {
     "vekst": {
      "verdi": 0.03566,
@@ -2499,7 +2499,7 @@
      "med_tall": 10,
      "verdsatt": 2,
      "markedsverdi_mrd": 385.9,
-     "andel_av_borsen": 0.07716,
+     "andel_av_borsen": 0.07781,
      "median": {
       "vekst": {
        "verdi": 0.03614,
@@ -2563,7 +2563,7 @@
      "med_tall": 1,
      "verdsatt": 0,
      "markedsverdi_mrd": 0.1,
-     "andel_av_borsen": 1.4e-05,
+     "andel_av_borsen": 1.411e-05,
      "median": {
       "vekst": {
        "verdi": null,
@@ -3305,7 +3305,7 @@
    "med_tall": 8,
    "verdsatt": 2,
    "markedsverdi_mrd": 264.3,
-   "andel_av_borsen": 0.05285,
+   "andel_av_borsen": 0.0533,
    "median": {
     "vekst": {
      "verdi": 0.0126,
@@ -3369,7 +3369,7 @@
      "med_tall": 2,
      "verdsatt": 1,
      "markedsverdi_mrd": 130.7,
-     "andel_av_borsen": 0.02614,
+     "andel_av_borsen": 0.02636,
      "median": {
       "vekst": {
        "verdi": null,
@@ -3433,7 +3433,7 @@
      "med_tall": 3,
      "verdsatt": 1,
      "markedsverdi_mrd": 127.0,
-     "andel_av_borsen": 0.02539,
+     "andel_av_borsen": 0.02561,
      "median": {
       "vekst": {
        "verdi": 0.0126,
@@ -3497,7 +3497,7 @@
      "med_tall": 3,
      "verdsatt": 0,
      "markedsverdi_mrd": 5.9,
-     "andel_av_borsen": 0.001172,
+     "andel_av_borsen": 0.001182,
      "median": {
       "vekst": {
        "verdi": -0.0303,
@@ -3561,7 +3561,7 @@
      "med_tall": 0,
      "verdsatt": 0,
      "markedsverdi_mrd": 0.8,
-     "andel_av_borsen": 0.00015,
+     "andel_av_borsen": 0.0001512,
      "median": {
       "vekst": {
        "verdi": null,
@@ -3656,7 +3656,7 @@
    "med_tall": 4,
    "verdsatt": 1,
    "markedsverdi_mrd": 199.0,
-   "andel_av_borsen": 0.03979,
+   "andel_av_borsen": 0.04013,
    "median": {
     "vekst": {
      "verdi": 0.291,
@@ -3720,7 +3720,7 @@
      "med_tall": 2,
      "verdsatt": 1,
      "markedsverdi_mrd": 192.2,
-     "andel_av_borsen": 0.03844,
+     "andel_av_borsen": 0.03876,
      "median": {
       "vekst": {
        "verdi": null,
@@ -3784,7 +3784,7 @@
      "med_tall": 2,
      "verdsatt": 0,
      "markedsverdi_mrd": 6.8,
-     "andel_av_borsen": 0.00135,
+     "andel_av_borsen": 0.001361,
      "median": {
       "vekst": {
        "verdi": null,
@@ -3879,7 +3879,7 @@
    "med_tall": 16,
    "verdsatt": 0,
    "markedsverdi_mrd": 155.0,
-   "andel_av_borsen": 0.03099,
+   "andel_av_borsen": 0.03125,
    "median": {
     "vekst": {
      "verdi": 0.01277,
@@ -3943,7 +3943,7 @@
      "med_tall": 14,
      "verdsatt": 0,
      "markedsverdi_mrd": 114.2,
-     "andel_av_borsen": 0.02283,
+     "andel_av_borsen": 0.02302,
      "median": {
       "vekst": {
        "verdi": -0.002309,
@@ -4007,7 +4007,7 @@
      "med_tall": 2,
      "verdsatt": 0,
      "markedsverdi_mrd": 40.8,
-     "andel_av_borsen": 0.008161,
+     "andel_av_borsen": 0.008231,
      "median": {
       "vekst": {
        "verdi": null,
@@ -4102,7 +4102,7 @@
    "med_tall": 11,
    "verdsatt": 1,
    "markedsverdi_mrd": 65.6,
-   "andel_av_borsen": 0.01312,
+   "andel_av_borsen": 0.01323,
    "median": {
     "vekst": {
      "verdi": 0.05865,
@@ -4166,7 +4166,7 @@
      "med_tall": 3,
      "verdsatt": 0,
      "markedsverdi_mrd": 30.0,
-     "andel_av_borsen": 0.00599,
+     "andel_av_borsen": 0.006041,
      "median": {
       "vekst": {
        "verdi": 0.04217,
@@ -4230,7 +4230,7 @@
      "med_tall": 3,
      "verdsatt": 1,
      "markedsverdi_mrd": 24.5,
-     "andel_av_borsen": 0.004892,
+     "andel_av_borsen": 0.004934,
      "median": {
       "vekst": {
        "verdi": 0.08788,
@@ -4294,7 +4294,7 @@
      "med_tall": 2,
      "verdsatt": 0,
      "markedsverdi_mrd": 4.0,
-     "andel_av_borsen": 0.0007938,
+     "andel_av_borsen": 0.0008005,
      "median": {
       "vekst": {
        "verdi": null,
@@ -4358,7 +4358,7 @@
      "med_tall": 1,
      "verdsatt": 0,
      "markedsverdi_mrd": 2.9,
-     "andel_av_borsen": 0.0005718,
+     "andel_av_borsen": 0.0005767,
      "median": {
       "vekst": {
        "verdi": null,
@@ -4422,7 +4422,7 @@
      "med_tall": 1,
      "verdsatt": 0,
      "markedsverdi_mrd": 2.0,
-     "andel_av_borsen": 0.0003959,
+     "andel_av_borsen": 0.0003992,
      "median": {
       "vekst": {
        "verdi": null,
@@ -4486,7 +4486,7 @@
      "med_tall": 1,
      "verdsatt": 0,
      "markedsverdi_mrd": 1.5,
-     "andel_av_borsen": 0.0002939,
+     "andel_av_borsen": 0.0002964,
      "median": {
       "vekst": {
        "verdi": null,
@@ -4550,7 +4550,7 @@
      "med_tall": 0,
      "verdsatt": 0,
      "markedsverdi_mrd": 0.9,
-     "andel_av_borsen": 0.0001839,
+     "andel_av_borsen": 0.0001855,
      "median": {
       "vekst": {
        "verdi": null,
@@ -4619,7 +4619,7 @@
    "med_tall": 3,
    "verdsatt": 0,
    "markedsverdi_mrd": 38.5,
-   "andel_av_borsen": 0.007698,
+   "andel_av_borsen": 0.007763,
    "median": {
     "vekst": {
      "verdi": null,
@@ -4683,7 +4683,7 @@
      "med_tall": 3,
      "verdsatt": 0,
      "markedsverdi_mrd": 38.5,
-     "andel_av_borsen": 0.007698,
+     "andel_av_borsen": 0.007763,
      "median": {
       "vekst": {
        "verdi": null,
@@ -4778,7 +4778,7 @@
    "med_tall": 5,
    "verdsatt": 0,
    "markedsverdi_mrd": 26.0,
-   "andel_av_borsen": 0.005192,
+   "andel_av_borsen": 0.005236,
    "median": {
     "vekst": {
      "verdi": 0.2027,
@@ -4842,7 +4842,7 @@
      "med_tall": 3,
      "verdsatt": 0,
      "markedsverdi_mrd": 21.6,
-     "andel_av_borsen": 0.004319,
+     "andel_av_borsen": 0.004355,
      "median": {
       "vekst": {
        "verdi": -0.2012,
@@ -4906,7 +4906,7 @@
      "med_tall": 1,
      "verdsatt": 0,
      "markedsverdi_mrd": 2.8,
-     "andel_av_borsen": 0.0005538,
+     "andel_av_borsen": 0.0005585,
      "median": {
       "vekst": {
        "verdi": null,
@@ -4970,7 +4970,7 @@
      "med_tall": 1,
      "verdsatt": 0,
      "markedsverdi_mrd": 1.6,
-     "andel_av_borsen": 0.0003199,
+     "andel_av_borsen": 0.0003226,
      "median": {
       "vekst": {
        "verdi": null,
@@ -5055,7 +5055,7 @@
    "med_tall": 13,
    "verdsatt": 0,
    "markedsverdi_mrd": 20.7,
-   "andel_av_borsen": 0.004143,
+   "andel_av_borsen": 0.004178,
    "median": {
     "vekst": {
      "verdi": 0.06383,
@@ -5119,7 +5119,7 @@
      "med_tall": 11,
      "verdsatt": 0,
      "markedsverdi_mrd": 12.1,
-     "andel_av_borsen": 0.002417,
+     "andel_av_borsen": 0.002438,
      "median": {
       "vekst": {
        "verdi": 0.05407,
@@ -5183,7 +5183,7 @@
      "med_tall": 2,
      "verdsatt": 0,
      "markedsverdi_mrd": 6.4,
-     "andel_av_borsen": 0.001274,
+     "andel_av_borsen": 0.001284,
      "median": {
       "vekst": {
        "verdi": null,
@@ -5247,7 +5247,7 @@
      "med_tall": 0,
      "verdsatt": 0,
      "markedsverdi_mrd": 2.3,
-     "andel_av_borsen": 0.0004519,
+     "andel_av_borsen": 0.0004557,
      "median": {
       "vekst": {
        "verdi": null,

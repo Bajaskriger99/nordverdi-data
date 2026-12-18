@@ -1,12 +1,12 @@
 {
- "laget": "2026-12-17",
+ "laget": "2026-12-18",
  "typer": [
   {
    "id": "olje_gass",
    "navn": "Olje og gass",
    "antall": 16,
    "med_tall": 11,
-   "verdsatt": 2,
+   "verdsatt": 3,
    "markedsverdi_mrd": 1240.8,
    "sektor": "Energi",
    "regel": "Integrated Oil and Gas, Crude Producers",
@@ -15,8 +15,8 @@
    "metode": "Verdien del for del: 2P per felt og risikojustert 2C, uten terminalverdi; videre drift for seg; skatten og avtalene i hvert land",
    "hviler_paa": "olje- og gasspris, profil per felt, investeringer",
    "median": {
-    "ev_ebitda": 2.33,
-    "p_e": 11.15,
+    "ev_ebitda": 2.279,
+    "p_e": 9.605,
     "pris_bok": null,
     "ebitda_margin": 0.5232,
     "ek_avkastning": 0.07753,
@@ -745,7 +745,7 @@
    "antall": 21,
    "med_tall": 10,
    "verdsatt": 0,
-   "markedsverdi_mrd": 186.4,
+   "markedsverdi_mrd": 145.0,
    "sektor": "Energi, Industri",
    "regel": "Offshore Drilling; eiere av rigger og fartøy etter egen beskrivelse",
    "tall": "enhetene (antall, type, alder), dagrate, utnyttelse, kontraktsreserve per enhet, driftskost per døgn, kostnad for å ta enheter i drift igjen",
@@ -754,11 +754,11 @@
    "hviler_paa": "dagraten etter kontraktene, utnyttelse, levetid",
    "median": {
     "ev_ebitda": 6.111,
-    "p_e": 9.066,
+    "p_e": 7.232,
     "pris_bok": null,
     "ebitda_margin": 0.4718,
     "ek_avkastning": 0.1174,
-    "kursendring_1aar": 0.243
+    "kursendring_1aar": 0.2438
    },
    "bransjetall": []
   },
@@ -860,7 +860,7 @@
    "antall": 33,
    "med_tall": 16,
    "verdsatt": 2,
-   "markedsverdi_mrd": 689.7,
+   "markedsverdi_mrd": 689.1,
    "sektor": "Finans",
    "regel": "Banks",
    "tall": "rentenetto, provisjoner, kostnadsgrad, tap, utlån, innskudd, ren kjernekapital, kravet til den og bankens eget mål, egenkapitalbevisbrøken",
@@ -869,11 +869,11 @@
    "hviler_paa": "egenkapitalavkastning, tap, kapitalmålet, avkastningskrav",
    "median": {
     "ev_ebitda": null,
-    "p_e": 12.96,
+    "p_e": 12.8,
     "pris_bok": 1.153,
     "ebitda_margin": null,
-    "ek_avkastning": 0.098,
-    "kursendring_1aar": 0.04201
+    "ek_avkastning": 0.1,
+    "kursendring_1aar": 0.051
    },
    "bransjetall": [
     {
