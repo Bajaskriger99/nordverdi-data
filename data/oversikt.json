@@ -1,6 +1,6 @@
 {
- "laget": "2026-12-21",
- "kursdato": "2026-12-21",
+ "laget": "2026-12-22",
+ "kursdato": "2026-12-22",
  "analysetyper": [
   {
    "id": "olje_gass",
@@ -118,7 +118,7 @@
    "utvalg": false,
    "verdi_per_aksje": null,
    "verdi_mot_kurs": null,
-   "kursendring_1aar": 4.849,
+   "kursendring_1aar": 4.432,
    "kurs_1aar": [
     2.45,
     2.53,
@@ -171,7 +171,7 @@
     24.5,
     17.44,
     17.87,
-    14.33
+    13.31
    ]
   },
   {
@@ -186,7 +186,7 @@
    "bransje_kode": "402030",
    "kurs": 0.461,
    "markedsverdi_mrd": 0.12,
-   "ev_omsetning": 22.19,
+   "ev_omsetning": 22.29,
    "ev_ebitda": null,
    "ev_ebit": null,
    "p_e": null,
@@ -270,8 +270,8 @@
    "sektor_kode": "30",
    "bransje": "Banker",
    "bransje_kode": "301010",
-   "kurs": 133.5,
-   "markedsverdi_mrd": 0.23,
+   "kurs": 139.98,
+   "markedsverdi_mrd": 0.24,
    "ev_omsetning": null,
    "ev_ebitda": null,
    "ev_ebit": null,
@@ -290,7 +290,7 @@
    "utvalg": false,
    "verdi_per_aksje": null,
    "verdi_mot_kurs": null,
-   "kursendring_1aar": -0.01096,
+   "kursendring_1aar": 0.03704,
    "kurs_1aar": [
     134.98,
     139.98,
@@ -343,7 +343,7 @@
     137.98,
     139.98,
     136.0,
-    133.5
+    139.98
    ]
   },
   {
@@ -356,14 +356,14 @@
    "sektor_kode": "30",
    "bransje": "Investeringsbank og megling",
    "bransje_kode": "302020",
-   "kurs": 6.86,
-   "markedsverdi_mrd": 3.62,
-   "ev_omsetning": 1.507,
-   "ev_ebitda": 5.651,
-   "ev_ebit": 6.667,
-   "p_e": 9.935,
+   "kurs": 6.88,
+   "markedsverdi_mrd": 3.63,
+   "ev_omsetning": 1.512,
+   "ev_ebitda": 5.669,
+   "ev_ebit": 6.689,
+   "p_e": 9.964,
    "pris_bok": null,
-   "utbytte": 0.07315,
+   "utbytte": 0.07294,
    "ebitda_margin": 0.2666,
    "ebit_margin": 0.226,
    "vekst": 0.1238,
@@ -376,7 +376,7 @@
    "utvalg": false,
    "verdi_per_aksje": null,
    "verdi_mot_kurs": null,
-   "kursendring_1aar": -0.1593,
+   "kursendring_1aar": -0.1569,
    "kurs_1aar": [
     8.16,
     8.23,
@@ -429,7 +429,7 @@
     6.7,
     6.63,
     6.8,
-    6.86
+    6.88
    ]
   },
   {
@@ -442,7 +442,7 @@
    "sektor_kode": "45",
    "bransje": "Matprodusenter",
    "bransje_kode": "451020",
-   "kurs": 2.35,
+   "kurs": 2.26,
    "markedsverdi_mrd": 0.06,
    "ev_omsetning": null,
    "ev_ebitda": null,
@@ -462,7 +462,7 @@
    "utvalg": false,
    "verdi_per_aksje": null,
    "verdi_mot_kurs": null,
-   "kursendring_1aar": -0.3614,
+   "kursendring_1aar": -0.3859,
    "kurs_1aar": [
     3.68,
     3.28,
@@ -515,7 +515,7 @@
     2.45,
     2.2,
     2.45,
-    2.35
+    2.26
    ]
   },
   {
@@ -528,12 +528,12 @@
    "sektor_kode": "45",
    "bransje": "Personlig pleie, apotek og dagligvarer",
    "bransje_kode": "452010",
-   "kurs": 4.56,
+   "kurs": 4.72,
    "markedsverdi_mrd": 0.07,
-   "ev_omsetning": 132.4,
+   "ev_omsetning": 134.3,
    "ev_ebitda": null,
    "ev_ebit": null,
-   "p_e": 0.7288,
+   "p_e": 0.7544,
    "pris_bok": null,
    "utbytte": null,
    "ebitda_margin": -7.999,
@@ -550,7 +550,7 @@
    "utvalg": false,
    "verdi_per_aksje": null,
    "verdi_mot_kurs": null,
-   "kursendring_1aar": -0.8152,
+   "kursendring_1aar": -0.8087,
    "kurs_1aar": [
     24.68,
     22.93,
@@ -603,7 +603,7 @@
     4.11,
     4.7,
     4.7,
-    4.56
+    4.72
    ]
   },
   {
@@ -616,8 +616,8 @@
    "sektor_kode": "30",
    "bransje": "Investeringsbank og megling",
    "bransje_kode": "302020",
-   "kurs": 0.322,
-   "markedsverdi_mrd": 0.04,
+   "kurs": 0.378,
+   "markedsverdi_mrd": 0.05,
    "ev_omsetning": null,
    "ev_ebitda": null,
    "ev_ebit": null,
@@ -636,7 +636,7 @@
    "utvalg": false,
    "verdi_per_aksje": null,
    "verdi_mot_kurs": null,
-   "kursendring_1aar": -0.2844,
+   "kursendring_1aar": -0.16,
    "kurs_1aar": [
     0.45,
     0.48,
@@ -689,7 +689,7 @@
     0.33,
     0.31,
     0.35,
-    0.32
+    0.38
    ]
   },
   {
@@ -702,12 +702,12 @@
    "sektor_kode": "30",
    "bransje": "Investeringsbank og megling",
    "bransje_kode": "302020",
-   "kurs": 4.3,
-   "markedsverdi_mrd": 3.46,
-   "ev_omsetning": 4.383,
-   "ev_ebitda": 8.526,
-   "ev_ebit": 9.042,
-   "p_e": 9.026,
+   "kurs": 4.375,
+   "markedsverdi_mrd": 3.52,
+   "ev_omsetning": 4.41,
+   "ev_ebitda": 8.579,
+   "ev_ebit": 9.098,
+   "p_e": 9.221,
    "pris_bok": null,
    "utbytte": null,
    "ebitda_margin": 0.514,
@@ -722,7 +722,7 @@
    "utvalg": false,
    "verdi_per_aksje": null,
    "verdi_mot_kurs": null,
-   "kursendring_1aar": -0.4173,
+   "kursendring_1aar": -0.4072,
    "kurs_1aar": [
     7.38,
     7.78,
@@ -775,7 +775,7 @@
     4.44,
     4.33,
     4.33,
-    4.3
+    4.38
    ]
   },
   {
@@ -788,8 +788,8 @@
    "sektor_kode": "50",
    "bransje": "Transport",
    "bransje_kode": "502060",
-   "kurs": 2.46,
-   "markedsverdi_mrd": 0.17,
+   "kurs": 2.56,
+   "markedsverdi_mrd": 0.18,
    "ev_omsetning": null,
    "ev_ebitda": null,
    "ev_ebit": null,
@@ -808,7 +808,7 @@
    "utvalg": false,
    "verdi_per_aksje": null,
    "verdi_mot_kurs": null,
-   "kursendring_1aar": 0.03361,
+   "kursendring_1aar": 0.07563,
    "kurs_1aar": [
     2.38,
     2.4,
@@ -861,7 +861,7 @@
     2.6,
     2.64,
     2.42,
-    2.46
+    2.56
    ]
   },
   {
@@ -874,14 +874,14 @@
    "sektor_kode": "50",
    "bransje": "Bygg og byggematerialer",
    "bransje_kode": "501010",
-   "kurs": 224.0,
-   "markedsverdi_mrd": 25.62,
-   "ev_omsetning": 0.7731,
-   "ev_ebitda": 10.16,
-   "ev_ebit": 14.88,
-   "p_e": 23.44,
+   "kurs": 225.0,
+   "markedsverdi_mrd": 25.73,
+   "ev_omsetning": 0.7766,
+   "ev_ebitda": 10.21,
+   "ev_ebit": 14.95,
+   "p_e": 23.54,
    "pris_bok": null,
-   "utbytte": 0.03849,
+   "utbytte": 0.03832,
    "ebitda_margin": 0.07608,
    "ebit_margin": 0.05195,
    "vekst": 0.04419,
@@ -894,7 +894,7 @@
    "utvalg": false,
    "verdi_per_aksje": null,
    "verdi_mot_kurs": null,
-   "kursendring_1aar": 0.22,
+   "kursendring_1aar": 0.2255,
    "kurs_1aar": [
     183.6,
     188.2,
@@ -947,7 +947,7 @@
     203.0,
     216.5,
     219.5,
-    224.0
+    225.0
    ]
   },
   {
@@ -960,8 +960,8 @@
    "sektor_kode": "45",
    "bransje": "Matprodusenter",
    "bransje_kode": "451020",
-   "kurs": 18.5,
-   "markedsverdi_mrd": 0.83,
+   "kurs": 19.0,
+   "markedsverdi_mrd": 0.86,
    "ev_omsetning": null,
    "ev_ebitda": null,
    "ev_ebit": null,
@@ -980,7 +980,7 @@
    "utvalg": false,
    "verdi_per_aksje": null,
    "verdi_mot_kurs": null,
-   "kursendring_1aar": -0.4714,
+   "kursendring_1aar": -0.4571,
    "kurs_1aar": [
     35.0,
     32.0,
@@ -1033,7 +1033,7 @@
     21.8,
     21.0,
     22.0,
-    18.5
+    19.0
    ]
   },
   {
@@ -1046,14 +1046,14 @@
    "sektor_kode": "30",
    "bransje": "Investeringsbank og megling",
    "bransje_kode": "302020",
-   "kurs": 189.0,
-   "markedsverdi_mrd": 10.58,
-   "ev_omsetning": 2.853,
-   "ev_ebitda": 71.66,
+   "kurs": 187.0,
+   "markedsverdi_mrd": 10.47,
+   "ev_omsetning": 2.823,
+   "ev_ebitda": 70.9,
    "ev_ebit": null,
    "p_e": null,
    "pris_bok": null,
-   "utbytte": 0.0128,
+   "utbytte": 0.01293,
    "ebitda_margin": 0.03982,
    "ebit_margin": -0.005102,
    "vekst": -0.1493,
@@ -1066,7 +1066,7 @@
    "utvalg": false,
    "verdi_per_aksje": null,
    "verdi_mot_kurs": null,
-   "kursendring_1aar": 0.4,
+   "kursendring_1aar": 0.3852,
    "kurs_1aar": [
     135.0,
     135.0,
@@ -1119,7 +1119,7 @@
     185.0,
     198.0,
     193.0,
-    189.0
+    187.0
    ]
   },
   {
@@ -1132,9 +1132,9 @@
    "sektor_kode": "65",
    "bransje": "Avfallshåndtering",
    "bransje_kode": "651030",
-   "kurs": 12.7,
-   "markedsverdi_mrd": 1.6,
-   "ev_omsetning": 189.5,
+   "kurs": 12.75,
+   "markedsverdi_mrd": 1.61,
+   "ev_omsetning": 190.4,
    "ev_ebitda": null,
    "ev_ebit": null,
    "p_e": null,
@@ -1152,7 +1152,7 @@
    "utvalg": false,
    "verdi_per_aksje": null,
    "verdi_mot_kurs": null,
-   "kursendring_1aar": -0.5058,
+   "kursendring_1aar": -0.5039,
    "kurs_1aar": [
     25.7,
     24.5,
@@ -1205,7 +1205,7 @@
     12.4,
     13.15,
     13.0,
-    12.7
+    12.75
    ]
   },
   {
@@ -1348,14 +1348,14 @@
    "sektor_kode": "60",
    "bransje": "Olje, gass og kull",
    "bransje_kode": "601010",
-   "kurs": 10.4,
-   "markedsverdi_mrd": 2.85,
-   "ev_omsetning": 7.925,
+   "kurs": 10.74,
+   "markedsverdi_mrd": 2.94,
+   "ev_omsetning": 8.163,
    "ev_ebitda": null,
    "ev_ebit": null,
    "p_e": null,
    "pris_bok": null,
-   "utbytte": 0.07159,
+   "utbytte": 0.06932,
    "ebitda_margin": null,
    "ebit_margin": -0.04103,
    "vekst": -0.577,
@@ -1368,7 +1368,7 @@
    "utvalg": false,
    "verdi_per_aksje": null,
    "verdi_mot_kurs": null,
-   "kursendring_1aar": -0.03181,
+   "kursendring_1aar": -0.0001563,
    "kurs_1aar": [
     10.74,
     10.78,
@@ -1421,7 +1421,7 @@
     9.25,
     10.0,
     9.95,
-    10.4
+    10.74
    ]
   },
   {
@@ -1434,14 +1434,14 @@
    "sektor_kode": "30",
    "bransje": "Investeringsbank og megling",
    "bransje_kode": "302020",
-   "kurs": 1012.0,
-   "markedsverdi_mrd": 75.21,
-   "ev_omsetning": 6.263,
-   "ev_ebitda": 23.19,
-   "ev_ebit": 33.42,
-   "p_e": 19.14,
+   "kurs": 1014.0,
+   "markedsverdi_mrd": 75.36,
+   "ev_omsetning": 6.272,
+   "ev_ebitda": 23.22,
+   "ev_ebit": 33.46,
+   "p_e": 19.18,
    "pris_bok": null,
-   "utbytte": 0.1049,
+   "utbytte": 0.1047,
    "ebitda_margin": 0.27,
    "ebit_margin": 0.1874,
    "vekst": 0.4251,
@@ -1455,8 +1455,8 @@
    "status": "verdsatt",
    "utvalg": true,
    "verdi_per_aksje": 1240.8868,
-   "verdi_mot_kurs": 0.2262,
-   "kursendring_1aar": 0.3602,
+   "verdi_mot_kurs": 0.2238,
+   "kursendring_1aar": 0.3629,
    "kurs_1aar": [
     744.0,
     768.0,
@@ -1509,7 +1509,7 @@
     1074.0,
     1062.0,
     954.0,
-    1012.0
+    1014.0
    ]
   },
   {
@@ -1522,7 +1522,7 @@
    "sektor_kode": "55",
    "bransje": "Edelmetaller og gruvedrift",
    "bransje_kode": "551030",
-   "kurs": 1.72,
+   "kurs": 1.69,
    "markedsverdi_mrd": 0.39,
    "ev_omsetning": null,
    "ev_ebitda": null,
@@ -1542,7 +1542,7 @@
    "utvalg": false,
    "verdi_per_aksje": null,
    "verdi_mot_kurs": null,
-   "kursendring_1aar": -0.1848,
+   "kursendring_1aar": -0.1991,
    "kurs_1aar": [
     2.11,
     2.04,
@@ -1595,7 +1595,7 @@
     1.58,
     1.58,
     1.57,
-    1.72
+    1.69
    ]
   },
   {
@@ -1608,14 +1608,14 @@
    "sektor_kode": "60",
    "bransje": "Olje, gass og kull",
    "bransje_kode": "601010",
-   "kurs": 309.0,
-   "markedsverdi_mrd": 195.29,
-   "ev_omsetning": 2.11,
-   "ev_ebitda": 2.361,
-   "ev_ebit": 2.984,
-   "p_e": 9.259,
+   "kurs": 313.7,
+   "markedsverdi_mrd": 198.27,
+   "ev_omsetning": 2.137,
+   "ev_ebitda": 2.391,
+   "ev_ebit": 3.023,
+   "p_e": 9.424,
    "pris_bok": null,
-   "utbytte": 0.08115,
+   "utbytte": 0.07972,
    "ebitda_margin": 0.8936,
    "ebit_margin": 0.7069,
    "vekst": -0.116,
@@ -1626,9 +1626,9 @@
    "engangs": null,
    "status": "verdsatt",
    "utvalg": true,
-   "verdi_per_aksje": 132.768,
-   "verdi_mot_kurs": -0.5703,
-   "kursendring_1aar": 0.2291,
+   "verdi_per_aksje": 132.4237,
+   "verdi_mot_kurs": -0.5779,
+   "kursendring_1aar": 0.2478,
    "kurs_1aar": [
     251.4,
     256.9,
@@ -1681,7 +1681,7 @@
     320.0,
     317.1,
     289.0,
-    309.0
+    313.7
    ]
   },
   {
@@ -1694,14 +1694,14 @@
    "sektor_kode": "60",
    "bransje": "Olje, gass og kull",
    "bransje_kode": "601010",
-   "kurs": 37.26,
-   "markedsverdi_mrd": 18.34,
-   "ev_omsetning": 0.2726,
-   "ev_ebitda": 3.259,
-   "ev_ebit": 4.882,
-   "p_e": 5.987,
+   "kurs": 37.56,
+   "markedsverdi_mrd": 18.49,
+   "ev_omsetning": 0.2752,
+   "ev_ebitda": 3.291,
+   "ev_ebit": 4.93,
+   "p_e": 6.035,
    "pris_bok": null,
-   "utbytte": 0.2278,
+   "utbytte": 0.226,
    "ebitda_margin": 0.08363,
    "ebit_margin": 0.05583,
    "vekst": 0.1916,
@@ -1713,8 +1713,8 @@
    "status": "verdsatt",
    "utvalg": true,
    "verdi_per_aksje": 38.0803,
-   "verdi_mot_kurs": 0.02202,
-   "kursendring_1aar": 0.3778,
+   "verdi_mot_kurs": 0.01385,
+   "kursendring_1aar": 0.3889,
    "kurs_1aar": [
     27.04,
     27.4,
@@ -1767,7 +1767,7 @@
     36.74,
     36.46,
     35.28,
-    37.26
+    37.56
    ]
   },
   {
@@ -1813,11 +1813,11 @@
    "sektor_kode": "50",
    "bransje": "Transport",
    "bransje_kode": "502060",
-   "kurs": 3.58,
-   "markedsverdi_mrd": 0.78,
+   "kurs": 3.66,
+   "markedsverdi_mrd": 0.8,
    "ev_omsetning": null,
-   "ev_ebitda": 14.74,
-   "ev_ebit": 242.6,
+   "ev_ebitda": 14.86,
+   "ev_ebit": 244.6,
    "p_e": null,
    "pris_bok": null,
    "utbytte": 0.0,
@@ -1833,7 +1833,7 @@
    "utvalg": false,
    "verdi_per_aksje": null,
    "verdi_mot_kurs": null,
-   "kursendring_1aar": 0.03618,
+   "kursendring_1aar": 0.05933,
    "kurs_1aar": [
     3.46,
     3.3,
@@ -1886,7 +1886,7 @@
     3.95,
     3.9,
     3.62,
-    3.58
+    3.66
    ]
   },
   {
@@ -1899,8 +1899,8 @@
    "sektor_kode": "45",
    "bransje": "Matprodusenter",
    "bransje_kode": "451020",
-   "kurs": 28.6,
-   "markedsverdi_mrd": 3.47,
+   "kurs": 28.4,
+   "markedsverdi_mrd": 3.44,
    "ev_omsetning": null,
    "ev_ebitda": null,
    "ev_ebit": null,
@@ -1919,7 +1919,7 @@
    "utvalg": false,
    "verdi_per_aksje": null,
    "verdi_mot_kurs": null,
-   "kursendring_1aar": 0.1216,
+   "kursendring_1aar": 0.1137,
    "kurs_1aar": [
     25.5,
     24.6,
@@ -1972,7 +1972,7 @@
     28.6,
     29.0,
     29.1,
-    28.6
+    28.4
    ]
   },
   {
@@ -1985,12 +1985,12 @@
    "sektor_kode": "15",
    "bransje": "Telekomutstyr",
    "bransje_kode": "151010",
-   "kurs": 41.8,
-   "markedsverdi_mrd": 1.72,
-   "ev_omsetning": 2.153,
-   "ev_ebitda": 9.118,
-   "ev_ebit": 10.1,
-   "p_e": 13.34,
+   "kurs": 41.6,
+   "markedsverdi_mrd": 1.71,
+   "ev_omsetning": 2.143,
+   "ev_ebitda": 9.075,
+   "ev_ebit": 10.05,
+   "p_e": 13.28,
    "pris_bok": null,
    "utbytte": null,
    "ebitda_margin": 0.2361,
@@ -2005,7 +2005,7 @@
    "utvalg": false,
    "verdi_per_aksje": null,
    "verdi_mot_kurs": null,
-   "kursendring_1aar": -0.5024,
+   "kursendring_1aar": -0.5048,
    "kurs_1aar": [
     84.0,
     83.32,
@@ -2058,7 +2058,7 @@
     36.0,
     39.5,
     41.1,
-    41.8
+    41.6
    ]
   },
   {
@@ -2071,14 +2071,14 @@
    "sektor_kode": "60",
    "bransje": "Olje, gass og kull",
    "bransje_kode": "601010",
-   "kurs": 8.02,
-   "markedsverdi_mrd": 1.07,
-   "ev_omsetning": 0.345,
-   "ev_ebitda": 8.15,
-   "ev_ebit": 39.22,
+   "kurs": 8.12,
+   "markedsverdi_mrd": 1.08,
+   "ev_omsetning": 0.3495,
+   "ev_ebitda": 8.258,
+   "ev_ebit": 39.74,
    "p_e": null,
    "pris_bok": null,
-   "utbytte": 0.1097,
+   "utbytte": 0.1081,
    "ebitda_margin": 0.04233,
    "ebit_margin": 0.008796,
    "vekst": 0.1445,
@@ -2091,7 +2091,7 @@
    "utvalg": false,
    "verdi_per_aksje": null,
    "verdi_mot_kurs": null,
-   "kursendring_1aar": -0.07604,
+   "kursendring_1aar": -0.06452,
    "kurs_1aar": [
     8.68,
     8.66,
@@ -2144,7 +2144,7 @@
     8.04,
     7.9,
     8.0,
-    8.02
+    8.12
    ]
   },
   {
@@ -2157,11 +2157,11 @@
    "sektor_kode": "60",
    "bransje": "Olje, gass og kull",
    "bransje_kode": "601010",
-   "kurs": 17.02,
-   "markedsverdi_mrd": 1.7,
-   "ev_omsetning": 0.5491,
-   "ev_ebitda": 5.312,
-   "ev_ebit": 14.41,
+   "kurs": 17.24,
+   "markedsverdi_mrd": 1.72,
+   "ev_omsetning": 0.5513,
+   "ev_ebitda": 5.333,
+   "ev_ebit": 14.47,
    "p_e": null,
    "pris_bok": null,
    "utbytte": null,
@@ -2177,7 +2177,7 @@
    "utvalg": false,
    "verdi_per_aksje": null,
    "verdi_mot_kurs": null,
-   "kursendring_1aar": -0.2246,
+   "kursendring_1aar": -0.2146,
    "kurs_1aar": [
     21.95,
     23.05,
@@ -2230,7 +2230,7 @@
     17.36,
     17.38,
     16.22,
-    17.02
+    17.24
    ]
   },
   {
@@ -2243,12 +2243,12 @@
    "sektor_kode": "10",
    "bransje": "Programvare og IT-tjenester",
    "bransje_kode": "101010",
-   "kurs": 5.8,
+   "kurs": 5.86,
    "markedsverdi_mrd": 0.39,
-   "ev_omsetning": 0.5855,
-   "ev_ebitda": 7.199,
-   "ev_ebit": 10.6,
-   "p_e": 7.191,
+   "ev_omsetning": 0.5925,
+   "ev_ebitda": 7.285,
+   "ev_ebit": 10.73,
+   "p_e": 7.265,
    "pris_bok": null,
    "utbytte": null,
    "ebitda_margin": 0.08133,
@@ -2265,7 +2265,7 @@
    "utvalg": false,
    "verdi_per_aksje": null,
    "verdi_mot_kurs": null,
-   "kursendring_1aar": -0.2668,
+   "kursendring_1aar": -0.2592,
    "kurs_1aar": [
     7.91,
     7.98,
@@ -2318,7 +2318,7 @@
     4.69,
     5.54,
     5.76,
-    5.8
+    5.86
    ]
   },
   {
@@ -2331,14 +2331,14 @@
    "sektor_kode": "10",
    "bransje": "Programvare og IT-tjenester",
    "bransje_kode": "101010",
-   "kurs": 186.0,
-   "markedsverdi_mrd": 20.9,
-   "ev_omsetning": 0.5752,
-   "ev_ebitda": 9.971,
-   "ev_ebit": 15.61,
-   "p_e": 23.81,
+   "kurs": 188.0,
+   "markedsverdi_mrd": 21.13,
+   "ev_omsetning": 0.5812,
+   "ev_ebitda": 10.08,
+   "ev_ebit": 15.78,
+   "p_e": 24.06,
    "pris_bok": null,
-   "utbytte": 0.03731,
+   "utbytte": 0.03692,
    "ebitda_margin": 0.05768,
    "ebit_margin": 0.03684,
    "vekst": 0.08092,
@@ -2351,7 +2351,7 @@
    "utvalg": false,
    "verdi_per_aksje": null,
    "verdi_mot_kurs": null,
-   "kursendring_1aar": 0.1923,
+   "kursendring_1aar": 0.2051,
    "kurs_1aar": [
     156.0,
     157.8,
@@ -2404,7 +2404,7 @@
     167.0,
     173.8,
     181.4,
-    186.0
+    188.0
    ]
   },
   {
@@ -2417,14 +2417,14 @@
    "sektor_kode": "30",
    "bransje": "Banker",
    "bransje_kode": "301010",
-   "kurs": 262.0,
+   "kurs": 262.05,
    "markedsverdi_mrd": 1.21,
    "ev_omsetning": null,
    "ev_ebitda": null,
    "ev_ebit": null,
-   "p_e": 15.42,
-   "pris_bok": 1.44,
-   "utbytte": 0.03817,
+   "p_e": 15.43,
+   "pris_bok": 1.441,
+   "utbytte": 0.03816,
    "ebitda_margin": null,
    "ebit_margin": null,
    "vekst": null,
@@ -2437,7 +2437,7 @@
    "utvalg": false,
    "verdi_per_aksje": null,
    "verdi_mot_kurs": null,
-   "kursendring_1aar": 0.02745,
+   "kursendring_1aar": 0.02765,
    "kurs_1aar": [
     255.0,
     270.15,
@@ -2490,7 +2490,7 @@
     260.05,
     261.0,
     264.0,
-    262.0
+    262.05
    ]
   },
   {
@@ -2503,14 +2503,14 @@
    "sektor_kode": "45",
    "bransje": "Matprodusenter",
    "bransje_kode": "451020",
-   "kurs": 88.1,
-   "markedsverdi_mrd": 17.86,
-   "ev_omsetning": 0.6453,
+   "kurs": 89.4,
+   "markedsverdi_mrd": 18.12,
+   "ev_omsetning": 0.652,
    "ev_ebitda": null,
    "ev_ebit": null,
-   "p_e": 39.78,
+   "p_e": 40.36,
    "pris_bok": null,
-   "utbytte": 0.07346,
+   "utbytte": 0.07239,
    "ebitda_margin": null,
    "ebit_margin": null,
    "vekst": 0.1114,
@@ -2523,7 +2523,7 @@
    "utvalg": false,
    "verdi_per_aksje": null,
    "verdi_mot_kurs": null,
-   "kursendring_1aar": -0.06376,
+   "kursendring_1aar": -0.04995,
    "kurs_1aar": [
     94.1,
     97.5,
@@ -2576,7 +2576,7 @@
     87.5,
     92.0,
     86.0,
-    88.1
+    89.4
    ]
   },
   {
@@ -2589,12 +2589,12 @@
    "sektor_kode": "50",
    "bransje": "Maskiner og industriutstyr",
    "bransje_kode": "502040",
-   "kurs": 17.85,
-   "markedsverdi_mrd": 60.9,
-   "ev_omsetning": 11.75,
-   "ev_ebitda": 39.84,
-   "ev_ebit": 45.16,
-   "p_e": 74.83,
+   "kurs": 17.79,
+   "markedsverdi_mrd": 60.7,
+   "ev_omsetning": 11.74,
+   "ev_ebitda": 39.81,
+   "ev_ebit": 45.12,
+   "p_e": 74.77,
    "pris_bok": null,
    "utbytte": null,
    "ebitda_margin": 0.2948,
@@ -2609,7 +2609,7 @@
    "utvalg": false,
    "verdi_per_aksje": null,
    "verdi_mot_kurs": null,
-   "kursendring_1aar": 0.684,
+   "kursendring_1aar": 0.6783,
    "kurs_1aar": [
     10.6,
     11.81,
@@ -2662,7 +2662,7 @@
     16.51,
     15.72,
     16.87,
-    17.85
+    17.79
    ]
   },
   {
@@ -2675,12 +2675,12 @@
    "sektor_kode": "20",
    "bransje": "Legemidler og bioteknologi",
    "bransje_kode": "201030",
-   "kurs": 24.3,
-   "markedsverdi_mrd": 1.24,
+   "kurs": 24.5,
+   "markedsverdi_mrd": 1.25,
    "ev_omsetning": null,
    "ev_ebitda": null,
    "ev_ebit": null,
-   "p_e": 127.4,
+   "p_e": 128.5,
    "pris_bok": null,
    "utbytte": null,
    "ebitda_margin": 0.1046,
@@ -2695,7 +2695,7 @@
    "utvalg": false,
    "verdi_per_aksje": null,
    "verdi_mot_kurs": null,
-   "kursendring_1aar": 0.1096,
+   "kursendring_1aar": 0.1187,
    "kurs_1aar": [
     21.9,
     20.6,
@@ -2748,7 +2748,7 @@
     20.4,
     25.0,
     23.9,
-    24.3
+    24.5
    ]
   },
   {
@@ -2761,14 +2761,14 @@
    "sektor_kode": "30",
    "bransje": "Finansiering og kreditt",
    "bransje_kode": "302010",
-   "kurs": 23.5,
-   "markedsverdi_mrd": 8.72,
-   "ev_omsetning": 4.871,
-   "ev_ebitda": 10.03,
-   "ev_ebit": 10.61,
-   "p_e": 14.03,
+   "kurs": 23.8,
+   "markedsverdi_mrd": 8.83,
+   "ev_omsetning": 4.9,
+   "ev_ebitda": 10.09,
+   "ev_ebit": 10.68,
+   "p_e": 14.21,
    "pris_bok": null,
-   "utbytte": 0.06345,
+   "utbytte": 0.06265,
    "ebitda_margin": 0.4854,
    "ebit_margin": 0.459,
    "vekst": 0.02579,
@@ -2783,7 +2783,7 @@
    "utvalg": false,
    "verdi_per_aksje": null,
    "verdi_mot_kurs": null,
-   "kursendring_1aar": 0.3695,
+   "kursendring_1aar": 0.3869,
    "kurs_1aar": [
     17.16,
     18.24,
@@ -2836,7 +2836,7 @@
     24.45,
     25.3,
     23.6,
-    23.5
+    23.8
    ]
   },
   {
@@ -2849,14 +2849,14 @@
    "sektor_kode": "45",
    "bransje": "Matprodusenter",
    "bransje_kode": "451020",
-   "kurs": 400.0,
-   "markedsverdi_mrd": 23.76,
-   "ev_omsetning": 3.056,
-   "ev_ebitda": 12.8,
-   "ev_ebit": 24.13,
-   "p_e": 31.44,
+   "kurs": 408.4,
+   "markedsverdi_mrd": 24.25,
+   "ev_omsetning": 3.116,
+   "ev_ebitda": 13.05,
+   "ev_ebit": 24.6,
+   "p_e": 32.24,
    "pris_bok": null,
-   "utbytte": 0.03003,
+   "utbytte": 0.02928,
    "ebitda_margin": 0.2387,
    "ebit_margin": 0.1267,
    "vekst": -0.04452,
@@ -2869,7 +2869,7 @@
    "utvalg": false,
    "verdi_per_aksje": null,
    "verdi_mot_kurs": null,
-   "kursendring_1aar": -0.2278,
+   "kursendring_1aar": -0.2116,
    "kurs_1aar": [
     518.0,
     516.5,
@@ -2922,7 +2922,7 @@
     411.8,
     420.4,
     400.2,
-    400.0
+    408.4
    ]
   },
   {
@@ -3021,7 +3021,7 @@
    "sektor_kode": "45",
    "bransje": "Matprodusenter",
    "bransje_kode": "451020",
-   "kurs": 0.412,
+   "kurs": 0.402,
    "markedsverdi_mrd": 0.07,
    "ev_omsetning": null,
    "ev_ebitda": null,
@@ -3041,7 +3041,7 @@
    "utvalg": false,
    "verdi_per_aksje": null,
    "verdi_mot_kurs": null,
-   "kursendring_1aar": -0.2342,
+   "kursendring_1aar": -0.2528,
    "kurs_1aar": [
     0.54,
     0.6,
@@ -3094,7 +3094,7 @@
     0.48,
     0.48,
     0.46,
-    0.41
+    0.4
    ]
   },
   {
@@ -3193,12 +3193,12 @@
    "sektor_kode": "50",
    "bransje": "Generell industri",
    "bransje_kode": "502030",
-   "kurs": 17.7,
-   "markedsverdi_mrd": 4.19,
-   "ev_omsetning": 0.719,
-   "ev_ebitda": 7.78,
-   "ev_ebit": 159.5,
-   "p_e": 25.19,
+   "kurs": 17.2,
+   "markedsverdi_mrd": 4.07,
+   "ev_omsetning": 0.7071,
+   "ev_ebitda": 7.651,
+   "ev_ebit": 156.9,
+   "p_e": 24.58,
    "pris_bok": null,
    "utbytte": null,
    "ebitda_margin": 0.09241,
@@ -3215,7 +3215,7 @@
    "utvalg": false,
    "verdi_per_aksje": null,
    "verdi_mot_kurs": null,
-   "kursendring_1aar": 0.07937,
+   "kursendring_1aar": 0.04888,
    "kurs_1aar": [
     16.4,
     17.68,
@@ -3268,7 +3268,7 @@
     18.83,
     18.4,
     18.34,
-    17.7
+    17.2
    ]
   },
   {
@@ -3367,9 +3367,9 @@
    "sektor_kode": "50",
    "bransje": "Generell industri",
    "bransje_kode": "502030",
-   "kurs": 19.6,
-   "markedsverdi_mrd": 2.02,
-   "ev_omsetning": 13.04,
+   "kurs": 19.3,
+   "markedsverdi_mrd": 1.99,
+   "ev_omsetning": 12.97,
    "ev_ebitda": null,
    "ev_ebit": null,
    "p_e": null,
@@ -3387,7 +3387,7 @@
    "utvalg": false,
    "verdi_per_aksje": null,
    "verdi_mot_kurs": null,
-   "kursendring_1aar": -0.4574,
+   "kursendring_1aar": -0.4657,
    "kurs_1aar": [
     36.12,
     36.89,
@@ -3440,7 +3440,7 @@
     20.7,
     20.5,
     19.5,
-    19.6
+    19.3
    ]
   },
   {
@@ -3539,14 +3539,14 @@
    "sektor_kode": "60",
    "bransje": "Olje, gass og kull",
    "bransje_kode": "601010",
-   "kurs": 507.0,
-   "markedsverdi_mrd": 12.96,
+   "kurs": 512.0,
+   "markedsverdi_mrd": 13.09,
    "ev_omsetning": null,
    "ev_ebitda": null,
    "ev_ebit": null,
-   "p_e": 11.67,
+   "p_e": 11.82,
    "pris_bok": null,
-   "utbytte": 0.2617,
+   "utbytte": 0.2585,
    "ebitda_margin": 0.5142,
    "ebit_margin": 0.2723,
    "vekst": 0.467,
@@ -3559,7 +3559,7 @@
    "utvalg": true,
    "verdi_per_aksje": null,
    "verdi_mot_kurs": null,
-   "kursendring_1aar": 0.2857,
+   "kursendring_1aar": 0.2984,
    "kurs_1aar": [
     394.33,
     412.36,
@@ -3612,7 +3612,7 @@
     515.0,
     513.0,
     486.5,
-    507.0
+    512.0
    ]
   },
   {
@@ -3625,8 +3625,8 @@
    "sektor_kode": "40",
    "bransje": "Detaljhandel",
    "bransje_kode": "404010",
-   "kurs": 43.0,
-   "markedsverdi_mrd": 4.28,
+   "kurs": 43.5,
+   "markedsverdi_mrd": 4.33,
    "ev_omsetning": null,
    "ev_ebitda": null,
    "ev_ebit": null,
@@ -3674,7 +3674,7 @@
     42.55,
     41.65,
     41.7,
-    43.0
+    43.5
    ]
   },
   {
@@ -3687,14 +3687,14 @@
    "sektor_kode": "50",
    "bransje": "Generell industri",
    "bransje_kode": "502030",
-   "kurs": 289.0,
-   "markedsverdi_mrd": 12.29,
-   "ev_omsetning": 1.169,
-   "ev_ebitda": 3.872,
-   "ev_ebit": 5.861,
-   "p_e": 8.641,
+   "kurs": 292.5,
+   "markedsverdi_mrd": 12.44,
+   "ev_omsetning": 1.181,
+   "ev_ebitda": 3.912,
+   "ev_ebit": 5.921,
+   "p_e": 8.745,
    "pris_bok": null,
-   "utbytte": 0.04196,
+   "utbytte": 0.04146,
    "ebitda_margin": 0.3019,
    "ebit_margin": 0.1995,
    "vekst": -0.1076,
@@ -3707,7 +3707,7 @@
    "utvalg": false,
    "verdi_per_aksje": null,
    "verdi_mot_kurs": null,
-   "kursendring_1aar": 0.1356,
+   "kursendring_1aar": 0.1493,
    "kurs_1aar": [
     254.5,
     251.5,
@@ -3760,7 +3760,7 @@
     291.0,
     291.5,
     287.0,
-    289.0
+    292.5
    ]
   },
   {
@@ -3773,14 +3773,14 @@
    "sektor_kode": "55",
    "bransje": "Industrimaterialer",
    "bransje_kode": "551010",
-   "kurs": 15.85,
-   "markedsverdi_mrd": 0.56,
-   "ev_omsetning": 0.7677,
-   "ev_ebitda": 9.183,
-   "ev_ebit": 16.14,
-   "p_e": 36.3,
+   "kurs": 15.7,
+   "markedsverdi_mrd": 0.55,
+   "ev_omsetning": 0.7629,
+   "ev_ebitda": 9.126,
+   "ev_ebit": 16.04,
+   "p_e": 35.96,
    "pris_bok": null,
-   "utbytte": 0.05047,
+   "utbytte": 0.05096,
    "ebitda_margin": 0.0836,
    "ebit_margin": 0.04758,
    "vekst": -0.0303,
@@ -3793,7 +3793,7 @@
    "utvalg": false,
    "verdi_per_aksje": null,
    "verdi_mot_kurs": null,
-   "kursendring_1aar": -0.1053,
+   "kursendring_1aar": -0.1137,
    "kurs_1aar": [
     17.71,
     17.85,
@@ -3846,7 +3846,7 @@
     15.85,
     15.6,
     15.7,
-    15.85
+    15.7
    ]
   },
   {
@@ -3859,8 +3859,8 @@
    "sektor_kode": "60",
    "bransje": "Olje, gass og kull",
    "bransje_kode": "601010",
-   "kurs": 48.44,
-   "markedsverdi_mrd": 15.28,
+   "kurs": 50.0,
+   "markedsverdi_mrd": 15.77,
    "ev_omsetning": null,
    "ev_ebitda": null,
    "ev_ebit": null,
@@ -3879,7 +3879,7 @@
    "utvalg": false,
    "verdi_per_aksje": null,
    "verdi_mot_kurs": null,
-   "kursendring_1aar": 0.1398,
+   "kursendring_1aar": 0.1765,
    "kurs_1aar": [
     42.5,
     41.23,
@@ -3932,7 +3932,7 @@
     43.22,
     44.24,
     43.87,
-    48.44
+    50.0
    ]
   },
   {
@@ -3945,14 +3945,14 @@
    "sektor_kode": "10",
    "bransje": "Programvare og IT-tjenester",
    "bransje_kode": "101010",
-   "kurs": 54.1,
-   "markedsverdi_mrd": 5.62,
-   "ev_omsetning": 1.351,
-   "ev_ebitda": 9.374,
-   "ev_ebit": 11.16,
-   "p_e": 15.66,
+   "kurs": 55.5,
+   "markedsverdi_mrd": 5.76,
+   "ev_omsetning": 1.388,
+   "ev_ebitda": 9.631,
+   "ev_ebit": 11.47,
+   "p_e": 16.06,
    "pris_bok": null,
-   "utbytte": 0.06765,
+   "utbytte": 0.06594,
    "ebitda_margin": 0.1441,
    "ebit_margin": 0.121,
    "vekst": -0.002309,
@@ -3965,7 +3965,7 @@
    "utvalg": false,
    "verdi_per_aksje": null,
    "verdi_mot_kurs": null,
-   "kursendring_1aar": -0.1218,
+   "kursendring_1aar": -0.09903,
    "kurs_1aar": [
     61.6,
     61.6,
@@ -4018,7 +4018,7 @@
     49.5,
     52.2,
     52.3,
-    54.1
+    55.5
    ]
   },
   {
@@ -4031,14 +4031,14 @@
    "sektor_kode": "55",
    "bransje": "Kjemikalier",
    "bransje_kode": "552010",
-   "kurs": 160.0,
-   "markedsverdi_mrd": 16.0,
-   "ev_omsetning": 2.345,
+   "kurs": 162.4,
+   "markedsverdi_mrd": 16.24,
+   "ev_omsetning": 2.377,
    "ev_ebitda": null,
-   "ev_ebit": 14.06,
-   "p_e": 25.81,
+   "ev_ebit": 14.24,
+   "p_e": 26.19,
    "pris_bok": null,
-   "utbytte": 0.0265,
+   "utbytte": 0.02611,
    "ebitda_margin": null,
    "ebit_margin": 0.1669,
    "vekst": 0.0126,
@@ -4051,7 +4051,7 @@
    "utvalg": false,
    "verdi_per_aksje": null,
    "verdi_mot_kurs": null,
-   "kursendring_1aar": -0.1744,
+   "kursendring_1aar": -0.162,
    "kurs_1aar": [
     193.8,
     199.4,
@@ -4104,7 +4104,7 @@
     151.0,
     153.4,
     158.8,
-    160.0
+    162.4
    ]
   },
   {
@@ -4236,12 +4236,12 @@
    "sektor_kode": "60",
    "bransje": "Olje, gass og kull",
    "bransje_kode": "601010",
-   "kurs": 50.9,
-   "markedsverdi_mrd": 13.15,
-   "ev_omsetning": 2.772,
-   "ev_ebitda": 5.208,
-   "ev_ebit": 9.964,
-   "p_e": 9.932,
+   "kurs": 52.7,
+   "markedsverdi_mrd": 13.62,
+   "ev_omsetning": 2.836,
+   "ev_ebitda": 5.33,
+   "ev_ebit": 10.2,
+   "p_e": 10.31,
    "pris_bok": null,
    "utbytte": null,
    "ebitda_margin": 0.5322,
@@ -4256,7 +4256,7 @@
    "utvalg": false,
    "verdi_per_aksje": null,
    "verdi_mot_kurs": null,
-   "kursendring_1aar": 0.209,
+   "kursendring_1aar": 0.2518,
    "kurs_1aar": [
     42.1,
     47.05,
@@ -4309,7 +4309,7 @@
     50.7,
     49.35,
     48.45,
-    50.9
+    52.7
    ]
   },
   {
@@ -4322,14 +4322,14 @@
    "sektor_kode": "60",
    "bransje": "Olje, gass og kull",
    "bransje_kode": "601010",
-   "kurs": 230.0,
-   "markedsverdi_mrd": 36.63,
+   "kurs": 229.8,
+   "markedsverdi_mrd": 36.6,
    "ev_omsetning": null,
-   "ev_ebitda": 7.339,
-   "ev_ebit": 12.73,
-   "p_e": 15.19,
+   "ev_ebitda": 7.35,
+   "ev_ebit": 12.75,
+   "p_e": 15.22,
    "pris_bok": null,
-   "utbytte": 0.05428,
+   "utbytte": 0.05419,
    "ebitda_margin": null,
    "ebit_margin": null,
    "vekst": null,
@@ -4342,7 +4342,7 @@
    "utvalg": true,
    "verdi_per_aksje": null,
    "verdi_mot_kurs": null,
-   "kursendring_1aar": 0.8385,
+   "kursendring_1aar": 0.8369,
    "kurs_1aar": [
     125.1,
     132.0,
@@ -4395,7 +4395,7 @@
     234.4,
     231.8,
     215.8,
-    230.0
+    229.8
    ]
   },
   {
@@ -4408,14 +4408,14 @@
    "sektor_kode": "60",
    "bransje": "Olje, gass og kull",
    "bransje_kode": "601010",
-   "kurs": 43.85,
-   "markedsverdi_mrd": 8.11,
-   "ev_omsetning": 1.22,
-   "ev_ebitda": 2.586,
-   "ev_ebit": 4.29,
-   "p_e": 6.069,
+   "kurs": 46.3,
+   "markedsverdi_mrd": 8.56,
+   "ev_omsetning": 1.314,
+   "ev_ebitda": 2.784,
+   "ev_ebit": 4.62,
+   "p_e": 6.425,
    "pris_bok": null,
-   "utbytte": 0.07263,
+   "utbytte": 0.06861,
    "ebitda_margin": 0.4718,
    "ebit_margin": 0.2844,
    "vekst": -0.1602,
@@ -4430,7 +4430,7 @@
    "utvalg": false,
    "verdi_per_aksje": null,
    "verdi_mot_kurs": null,
-   "kursendring_1aar": -0.007919,
+   "kursendring_1aar": 0.04751,
    "kurs_1aar": [
     44.2,
     45.2,
@@ -4483,7 +4483,7 @@
     41.7,
     42.8,
     41.6,
-    43.85
+    46.3
    ]
   },
   {
@@ -4615,7 +4615,7 @@
    "sektor_kode": "50",
    "bransje": "Elektronikk og elektrisk utstyr",
    "bransje_kode": "502020",
-   "kurs": 4.16,
+   "kurs": 4.15,
    "markedsverdi_mrd": 0.31,
    "ev_omsetning": null,
    "ev_ebitda": null,
@@ -4635,7 +4635,7 @@
    "utvalg": false,
    "verdi_per_aksje": null,
    "verdi_mot_kurs": null,
-   "kursendring_1aar": -0.3397,
+   "kursendring_1aar": -0.3413,
    "kurs_1aar": [
     6.3,
     6.48,
@@ -4688,7 +4688,7 @@
     4.0,
     4.19,
     4.0,
-    4.16
+    4.15
    ]
   },
   {
@@ -4701,8 +4701,8 @@
    "sektor_kode": "50",
    "bransje": "Transport",
    "bransje_kode": "502060",
-   "kurs": 187.02,
-   "markedsverdi_mrd": 25.09,
+   "kurs": 188.0,
+   "markedsverdi_mrd": 25.23,
    "ev_omsetning": null,
    "ev_ebitda": null,
    "ev_ebit": null,
@@ -4763,7 +4763,7 @@
     185.16,
     181.18,
     179.9,
-    187.02
+    188.0
    ]
   },
   {
@@ -4776,7 +4776,7 @@
    "sektor_kode": "60",
    "bransje": "Alternativ energi",
    "bransje_kode": "601020",
-   "kurs": 3.3,
+   "kurs": 3.4,
    "markedsverdi_mrd": 0.13,
    "ev_omsetning": null,
    "ev_ebitda": null,
@@ -4796,7 +4796,7 @@
    "utvalg": true,
    "verdi_per_aksje": null,
    "verdi_mot_kurs": null,
-   "kursendring_1aar": -0.5646,
+   "kursendring_1aar": -0.5515,
    "kurs_1aar": [
     7.58,
     7.2,
@@ -4849,7 +4849,7 @@
     4.15,
     3.9,
     3.65,
-    3.3
+    3.4
    ]
   },
   {
@@ -4862,12 +4862,12 @@
    "sektor_kode": "65",
    "bransje": "Kraft",
    "bransje_kode": "651010",
-   "kurs": 13.64,
-   "markedsverdi_mrd": 6.28,
-   "ev_omsetning": 17.04,
-   "ev_ebitda": 26.2,
-   "ev_ebit": 68.71,
-   "p_e": 93.74,
+   "kurs": 13.5,
+   "markedsverdi_mrd": 6.22,
+   "ev_omsetning": 16.92,
+   "ev_ebitda": 26.01,
+   "ev_ebit": 68.2,
+   "p_e": 92.78,
    "pris_bok": null,
    "utbytte": null,
    "ebitda_margin": 0.6504,
@@ -4882,7 +4882,7 @@
    "utvalg": false,
    "verdi_per_aksje": null,
    "verdi_mot_kurs": null,
-   "kursendring_1aar": 0.07402,
+   "kursendring_1aar": 0.06299,
    "kurs_1aar": [
     12.7,
     12.86,
@@ -4935,7 +4935,7 @@
     12.72,
     12.7,
     12.9,
-    13.64
+    13.5
    ]
   },
   {
@@ -4948,8 +4948,8 @@
    "sektor_kode": "50",
    "bransje": "Transport",
    "bransje_kode": "502060",
-   "kurs": 198.6,
-   "markedsverdi_mrd": 62.75,
+   "kurs": 201.0,
+   "markedsverdi_mrd": 63.51,
    "ev_omsetning": null,
    "ev_ebitda": null,
    "ev_ebit": null,
@@ -4968,7 +4968,7 @@
    "utvalg": false,
    "verdi_per_aksje": null,
    "verdi_mot_kurs": null,
-   "kursendring_1aar": 1.035,
+   "kursendring_1aar": 1.059,
    "kurs_1aar": [
     97.6,
     98.2,
@@ -5021,7 +5021,7 @@
     181.2,
     187.0,
     180.2,
-    198.6
+    201.0
    ]
   },
   {
@@ -5034,8 +5034,8 @@
    "sektor_kode": "20",
    "bransje": "Helsetjenester",
    "bransje_kode": "201010",
-   "kurs": 4.3,
-   "markedsverdi_mrd": 0.16,
+   "kurs": 4.6,
+   "markedsverdi_mrd": 0.17,
    "ev_omsetning": null,
    "ev_ebitda": null,
    "ev_ebit": null,
@@ -5054,7 +5054,7 @@
    "utvalg": false,
    "verdi_per_aksje": null,
    "verdi_mot_kurs": null,
-   "kursendring_1aar": 0.748,
+   "kursendring_1aar": 0.8699,
    "kurs_1aar": [
     2.46,
     2.3,
@@ -5107,7 +5107,7 @@
     4.64,
     4.37,
     4.35,
-    4.3
+    4.6
    ]
   },
   {
@@ -5120,12 +5120,12 @@
    "sektor_kode": "10",
    "bransje": "Programvare og IT-tjenester",
    "bransje_kode": "101010",
-   "kurs": 4.22,
+   "kurs": 4.29,
    "markedsverdi_mrd": 0.33,
-   "ev_omsetning": 2.606,
-   "ev_ebitda": 38.53,
-   "ev_ebit": 689.2,
-   "p_e": 851.0,
+   "ev_omsetning": 2.674,
+   "ev_ebitda": 39.53,
+   "ev_ebit": 707.1,
+   "p_e": 869.4,
    "pris_bok": null,
    "utbytte": null,
    "ebitda_margin": 0.06764,
@@ -5140,7 +5140,7 @@
    "utvalg": false,
    "verdi_per_aksje": null,
    "verdi_mot_kurs": null,
-   "kursendring_1aar": -0.0186,
+   "kursendring_1aar": -0.002326,
    "kurs_1aar": [
     4.3,
     4.24,
@@ -5193,7 +5193,7 @@
     4.45,
     4.11,
     4.3,
-    4.22
+    4.29
    ]
   },
   {
@@ -5292,8 +5292,8 @@
    "sektor_kode": "20",
    "bransje": "Legemidler og bioteknologi",
    "bransje_kode": "201030",
-   "kurs": 9.08,
-   "markedsverdi_mrd": 2.65,
+   "kurs": 9.27,
+   "markedsverdi_mrd": 2.7,
    "ev_omsetning": null,
    "ev_ebitda": null,
    "ev_ebit": null,
@@ -5312,7 +5312,7 @@
    "utvalg": true,
    "verdi_per_aksje": null,
    "verdi_mot_kurs": null,
-   "kursendring_1aar": 7.029,
+   "kursendring_1aar": 7.197,
    "kurs_1aar": [
     1.13,
     1.13,
@@ -5365,7 +5365,7 @@
     8.33,
     9.01,
     9.0,
-    9.08
+    9.27
    ]
   },
   {
@@ -5418,7 +5418,7 @@
    "sektor_kode": "15",
    "bransje": "Telekomutstyr",
    "bransje_kode": "151010",
-   "kurs": 11.45,
+   "kurs": 11.5,
    "markedsverdi_mrd": 0.15,
    "ev_omsetning": null,
    "ev_ebitda": null,
@@ -5438,7 +5438,7 @@
    "utvalg": false,
    "verdi_per_aksje": null,
    "verdi_mot_kurs": null,
-   "kursendring_1aar": -0.7018,
+   "kursendring_1aar": -0.7005,
    "kurs_1aar": [
     38.4,
     37.9,
@@ -5491,7 +5491,7 @@
     12.75,
     11.8,
     11.3,
-    11.45
+    11.5
    ]
   },
   {
@@ -5504,8 +5504,8 @@
    "sektor_kode": "60",
    "bransje": "Olje, gass og kull",
    "bransje_kode": "601010",
-   "kurs": 3.07,
-   "markedsverdi_mrd": 1.25,
+   "kurs": 2.95,
+   "markedsverdi_mrd": 1.2,
    "ev_omsetning": null,
    "ev_ebitda": null,
    "ev_ebit": null,
@@ -5524,7 +5524,7 @@
    "utvalg": false,
    "verdi_per_aksje": null,
    "verdi_mot_kurs": null,
-   "kursendring_1aar": 0.05498,
+   "kursendring_1aar": 0.01375,
    "kurs_1aar": [
     2.91,
     2.7,
@@ -5577,7 +5577,7 @@
     2.21,
     2.62,
     2.71,
-    3.07
+    2.95
    ]
   },
   {
@@ -5590,12 +5590,12 @@
    "sektor_kode": "45",
    "bransje": "Matprodusenter",
    "bransje_kode": "451020",
-   "kurs": 14.76,
-   "markedsverdi_mrd": 0.68,
-   "ev_omsetning": 0.8383,
-   "ev_ebitda": 6.943,
-   "ev_ebit": 7.186,
-   "p_e": 13.85,
+   "kurs": 14.3,
+   "markedsverdi_mrd": 0.66,
+   "ev_omsetning": 0.805,
+   "ev_ebitda": 6.667,
+   "ev_ebit": 6.901,
+   "p_e": 13.42,
    "pris_bok": null,
    "utbytte": 0.0,
    "ebitda_margin": 0.1207,
@@ -5610,7 +5610,7 @@
    "utvalg": false,
    "verdi_per_aksje": null,
    "verdi_mot_kurs": null,
-   "kursendring_1aar": -0.6097,
+   "kursendring_1aar": -0.6218,
    "kurs_1aar": [
     37.81,
     41.0,
@@ -5663,7 +5663,7 @@
     17.04,
     16.8,
     14.7,
-    14.76
+    14.3
    ]
   },
   {
@@ -5676,9 +5676,9 @@
    "sektor_kode": "50",
    "bransje": "Luftfart og forsvar",
    "bransje_kode": "502010",
-   "kurs": 18.05,
-   "markedsverdi_mrd": 2.11,
-   "ev_omsetning": 32.77,
+   "kurs": 17.5,
+   "markedsverdi_mrd": 2.05,
+   "ev_omsetning": 31.68,
    "ev_ebitda": null,
    "ev_ebit": null,
    "p_e": null,
@@ -5696,7 +5696,7 @@
    "utvalg": false,
    "verdi_per_aksje": null,
    "verdi_mot_kurs": null,
-   "kursendring_1aar": 0.4445,
+   "kursendring_1aar": 0.4004,
    "kurs_1aar": [
     12.5,
     12.62,
@@ -5749,7 +5749,7 @@
     13.4,
     14.8,
     16.8,
-    18.05
+    17.5
    ]
   },
   {
@@ -5762,14 +5762,14 @@
    "sektor_kode": "30",
    "bransje": "Banker",
    "bransje_kode": "301010",
-   "kurs": 312.6,
-   "markedsverdi_mrd": 450.35,
+   "kurs": 316.2,
+   "markedsverdi_mrd": 455.54,
    "ev_omsetning": null,
    "ev_ebitda": null,
    "ev_ebit": null,
-   "p_e": 11.97,
-   "pris_bok": 1.713,
-   "utbytte": 0.05515,
+   "p_e": 12.11,
+   "pris_bok": 1.733,
+   "utbytte": 0.05452,
    "ebitda_margin": null,
    "ebit_margin": null,
    "vekst": null,
@@ -5781,8 +5781,8 @@
    "status": "verdsatt",
    "utvalg": true,
    "verdi_per_aksje": 319.4542,
-   "verdi_mot_kurs": 0.02193,
-   "kursendring_1aar": 0.1129,
+   "verdi_mot_kurs": 0.01029,
+   "kursendring_1aar": 0.1257,
    "kurs_1aar": [
     280.9,
     281.5,
@@ -5835,7 +5835,7 @@
     327.6,
     329.0,
     311.5,
-    312.6
+    316.2
    ]
   },
   {
@@ -5848,14 +5848,14 @@
    "sektor_kode": "60",
    "bransje": "Olje, gass og kull",
    "bransje_kode": "601010",
-   "kurs": 21.4,
-   "markedsverdi_mrd": 20.86,
-   "ev_omsetning": 0.8206,
-   "ev_ebitda": 1.149,
-   "ev_ebit": 1.54,
-   "p_e": 13.26,
+   "kurs": 21.48,
+   "markedsverdi_mrd": 20.94,
+   "ev_omsetning": 0.8252,
+   "ev_ebitda": 1.156,
+   "ev_ebit": 1.549,
+   "p_e": 13.35,
    "pris_bok": null,
-   "utbytte": 0.07291,
+   "utbytte": 0.07245,
    "ebitda_margin": 0.714,
    "ebit_margin": 0.5327,
    "vekst": 1.211,
@@ -5868,7 +5868,7 @@
    "utvalg": false,
    "verdi_per_aksje": null,
    "verdi_mot_kurs": null,
-   "kursendring_1aar": 0.3987,
+   "kursendring_1aar": 0.4039,
    "kurs_1aar": [
     15.3,
     15.9,
@@ -5921,7 +5921,7 @@
     20.72,
     20.64,
     19.76,
-    21.4
+    21.48
    ]
   },
   {
@@ -5934,14 +5934,14 @@
    "sektor_kode": "50",
    "bransje": "Bygg og byggematerialer",
    "bransje_kode": "501010",
-   "kurs": 148.1,
-   "markedsverdi_mrd": 36.47,
-   "ev_omsetning": 2.201,
-   "ev_ebitda": 5.709,
-   "ev_ebit": 7.854,
-   "p_e": 7.669,
+   "kurs": 150.6,
+   "markedsverdi_mrd": 37.09,
+   "ev_omsetning": 2.232,
+   "ev_ebitda": 5.791,
+   "ev_ebit": 7.967,
+   "p_e": 7.819,
    "pris_bok": null,
-   "utbytte": 0.06383,
+   "utbytte": 0.06261,
    "ebitda_margin": 0.3855,
    "ebit_margin": 0.2802,
    "vekst": 0.3509,
@@ -5954,7 +5954,7 @@
    "utvalg": false,
    "verdi_per_aksje": null,
    "verdi_mot_kurs": null,
-   "kursendring_1aar": 0.5865,
+   "kursendring_1aar": 0.6133,
    "kurs_1aar": [
     93.35,
     95.25,
@@ -6007,7 +6007,7 @@
     143.0,
     146.0,
     138.4,
-    148.1
+    150.6
    ]
   },
   {
@@ -6106,8 +6106,8 @@
    "sektor_kode": "60",
    "bransje": "Olje, gass og kull",
    "bransje_kode": "601010",
-   "kurs": 2.29,
-   "markedsverdi_mrd": 0.21,
+   "kurs": 2.38,
+   "markedsverdi_mrd": 0.22,
    "ev_omsetning": null,
    "ev_ebitda": null,
    "ev_ebit": null,
@@ -6126,7 +6126,7 @@
    "utvalg": false,
    "verdi_per_aksje": null,
    "verdi_mot_kurs": null,
-   "kursendring_1aar": 0.6241,
+   "kursendring_1aar": 0.6879,
    "kurs_1aar": [
     1.41,
     1.43,
@@ -6179,7 +6179,7 @@
     2.98,
     2.71,
     2.28,
-    2.29
+    2.38
    ]
   },
   {
@@ -6192,8 +6192,8 @@
    "sektor_kode": "30",
    "bransje": "Investeringsbank og megling",
    "bransje_kode": "302020",
-   "kurs": 0.708,
-   "markedsverdi_mrd": 0.1,
+   "kurs": 0.66,
+   "markedsverdi_mrd": 0.09,
    "ev_omsetning": null,
    "ev_ebitda": null,
    "ev_ebit": null,
@@ -6212,7 +6212,7 @@
    "utvalg": false,
    "verdi_per_aksje": null,
    "verdi_mot_kurs": null,
-   "kursendring_1aar": 1.047,
+   "kursendring_1aar": 0.9086,
    "kurs_1aar": [
     0.35,
     0.34,
@@ -6265,7 +6265,7 @@
     0.61,
     0.62,
     0.62,
-    0.71
+    0.66
    ]
   },
   {
@@ -6278,14 +6278,14 @@
    "sektor_kode": "50",
    "bransje": "Transport",
    "bransje_kode": "502060",
-   "kurs": 18.4,
-   "markedsverdi_mrd": 1.34,
-   "ev_omsetning": 2.947,
-   "ev_ebitda": 7.963,
-   "ev_ebit": 22.67,
-   "p_e": 20.22,
+   "kurs": 18.55,
+   "markedsverdi_mrd": 1.35,
+   "ev_omsetning": 2.961,
+   "ev_ebitda": 8.0,
+   "ev_ebit": 22.78,
+   "p_e": 20.39,
    "pris_bok": null,
-   "utbytte": 0.0163,
+   "utbytte": 0.01617,
    "ebitda_margin": 0.3701,
    "ebit_margin": 0.13,
    "vekst": 0.0129,
@@ -6298,7 +6298,7 @@
    "utvalg": false,
    "verdi_per_aksje": null,
    "verdi_mot_kurs": null,
-   "kursendring_1aar": 0.502,
+   "kursendring_1aar": 0.5143,
    "kurs_1aar": [
     12.25,
     12.65,
@@ -6351,7 +6351,7 @@
     18.15,
     18.5,
     18.3,
-    18.4
+    18.55
    ]
   },
   {
@@ -6364,9 +6364,9 @@
    "sektor_kode": "10",
    "bransje": "Programvare og IT-tjenester",
    "bransje_kode": "101010",
-   "kurs": 1.718,
-   "markedsverdi_mrd": 0.22,
-   "ev_omsetning": 1.847,
+   "kurs": 1.946,
+   "markedsverdi_mrd": 0.25,
+   "ev_omsetning": 2.131,
    "ev_ebitda": null,
    "ev_ebit": null,
    "p_e": null,
@@ -6384,7 +6384,7 @@
    "utvalg": false,
    "verdi_per_aksje": null,
    "verdi_mot_kurs": null,
-   "kursendring_1aar": -0.7316,
+   "kursendring_1aar": -0.6959,
    "kurs_1aar": [
     6.4,
     6.79,
@@ -6437,7 +6437,7 @@
     1.55,
     1.4,
     1.53,
-    1.72
+    1.95
    ]
   },
   {
@@ -6536,14 +6536,14 @@
    "sektor_kode": "50",
    "bransje": "Generell industri",
    "bransje_kode": "502030",
-   "kurs": 38.1,
-   "markedsverdi_mrd": 10.26,
-   "ev_omsetning": 1.101,
-   "ev_ebitda": 7.519,
-   "ev_ebit": 12.24,
-   "p_e": 15.64,
+   "kurs": 38.9,
+   "markedsverdi_mrd": 10.47,
+   "ev_omsetning": 1.121,
+   "ev_ebitda": 7.656,
+   "ev_ebit": 12.47,
+   "p_e": 16.04,
    "pris_bok": null,
-   "utbytte": 0.04499,
+   "utbytte": 0.04388,
    "ebitda_margin": 0.1465,
    "ebit_margin": 0.08995,
    "vekst": 0.04244,
@@ -6558,7 +6558,7 @@
    "utvalg": false,
    "verdi_per_aksje": null,
    "verdi_mot_kurs": null,
-   "kursendring_1aar": -0.2602,
+   "kursendring_1aar": -0.2447,
    "kurs_1aar": [
     51.5,
     55.5,
@@ -6611,7 +6611,7 @@
     37.65,
     38.25,
     38.4,
-    38.1
+    38.9
    ]
   },
   {
@@ -6624,12 +6624,12 @@
    "sektor_kode": "50",
    "bransje": "Generell industri",
    "bransje_kode": "502030",
-   "kurs": 161.4,
-   "markedsverdi_mrd": 8.29,
-   "ev_omsetning": 1.335,
-   "ev_ebitda": 13.07,
-   "ev_ebit": 26.6,
-   "p_e": 61.93,
+   "kurs": 160.4,
+   "markedsverdi_mrd": 8.23,
+   "ev_omsetning": 1.327,
+   "ev_ebitda": 12.99,
+   "ev_ebit": 26.44,
+   "p_e": 61.54,
    "pris_bok": null,
    "utbytte": null,
    "ebitda_margin": 0.1021,
@@ -6644,7 +6644,7 @@
    "utvalg": false,
    "verdi_per_aksje": null,
    "verdi_mot_kurs": null,
-   "kursendring_1aar": 0.8258,
+   "kursendring_1aar": 0.8145,
    "kurs_1aar": [
     88.4,
     90.7,
@@ -6697,7 +6697,7 @@
     142.2,
     148.2,
     154.0,
-    161.4
+    160.4
    ]
   },
   {
@@ -6710,7 +6710,7 @@
    "sektor_kode": "60",
    "bransje": "Alternativ energi",
    "bransje_kode": "601020",
-   "kurs": 7.96,
+   "kurs": 7.12,
    "markedsverdi_mrd": 0.07,
    "ev_omsetning": null,
    "ev_ebitda": null,
@@ -6730,7 +6730,7 @@
    "utvalg": false,
    "verdi_per_aksje": null,
    "verdi_mot_kurs": null,
-   "kursendring_1aar": 0.06133,
+   "kursendring_1aar": -0.05067,
    "kurs_1aar": [
     7.5,
     7.7,
@@ -6783,7 +6783,7 @@
     7.84,
     7.6,
     8.0,
-    7.96
+    7.12
    ]
   },
   {
@@ -6796,12 +6796,12 @@
    "sektor_kode": "60",
    "bransje": "Olje, gass og kull",
    "bransje_kode": "601010",
-   "kurs": 6.51,
-   "markedsverdi_mrd": 4.02,
-   "ev_omsetning": 2.187,
-   "ev_ebitda": 4.577,
-   "ev_ebit": 7.592,
-   "p_e": 11.3,
+   "kurs": 6.6,
+   "markedsverdi_mrd": 4.08,
+   "ev_omsetning": 2.218,
+   "ev_ebitda": 4.643,
+   "ev_ebit": 7.701,
+   "p_e": 11.48,
    "pris_bok": null,
    "utbytte": null,
    "ebitda_margin": 0.4777,
@@ -6816,7 +6816,7 @@
    "utvalg": false,
    "verdi_per_aksje": null,
    "verdi_mot_kurs": null,
-   "kursendring_1aar": -0.1923,
+   "kursendring_1aar": -0.1811,
    "kurs_1aar": [
     8.06,
     8.18,
@@ -6869,7 +6869,7 @@
     6.56,
     6.28,
     6.22,
-    6.51
+    6.6
    ]
   },
   {
@@ -6882,9 +6882,9 @@
    "sektor_kode": "50",
    "bransje": "Elektronikk og elektrisk utstyr",
    "bransje_kode": "502020",
-   "kurs": 0.45,
-   "markedsverdi_mrd": 0.44,
-   "ev_omsetning": 1831.0,
+   "kurs": 0.4,
+   "markedsverdi_mrd": 0.39,
+   "ev_omsetning": 1640.0,
    "ev_ebitda": null,
    "ev_ebit": null,
    "p_e": null,
@@ -6902,7 +6902,7 @@
    "utvalg": false,
    "verdi_per_aksje": null,
    "verdi_mot_kurs": null,
-   "kursendring_1aar": -0.4545,
+   "kursendring_1aar": -0.5152,
    "kurs_1aar": [
     0.82,
     0.85,
@@ -6955,7 +6955,7 @@
     0.38,
     0.35,
     0.43,
-    0.45
+    0.4
    ]
   },
   {
@@ -6968,14 +6968,14 @@
    "sektor_kode": "35",
    "bransje": "Eiendomsinvestering og -tjenester",
    "bransje_kode": "351010",
-   "kurs": 104.4,
-   "markedsverdi_mrd": 18.92,
+   "kurs": 105.4,
+   "markedsverdi_mrd": 19.1,
    "ev_omsetning": null,
    "ev_ebitda": null,
-   "ev_ebit": 35.13,
-   "p_e": 16.43,
+   "ev_ebit": 35.26,
+   "p_e": 16.58,
    "pris_bok": null,
-   "utbytte": 0.01057,
+   "utbytte": 0.01047,
    "ebitda_margin": null,
    "ebit_margin": null,
    "vekst": null,
@@ -6988,7 +6988,7 @@
    "utvalg": false,
    "verdi_per_aksje": null,
    "verdi_mot_kurs": null,
-   "kursendring_1aar": -0.07774,
+   "kursendring_1aar": -0.0689,
    "kurs_1aar": [
     113.2,
     115.6,
@@ -7041,7 +7041,7 @@
     103.2,
     105.2,
     104.0,
-    104.4
+    105.4
    ]
   },
   {
@@ -7054,9 +7054,9 @@
    "sektor_kode": "50",
    "bransje": "Elektronikk og elektrisk utstyr",
    "bransje_kode": "502020",
-   "kurs": 29.35,
-   "markedsverdi_mrd": 1.94,
-   "ev_omsetning": 1.646,
+   "kurs": 29.2,
+   "markedsverdi_mrd": 1.93,
+   "ev_omsetning": 1.644,
    "ev_ebitda": null,
    "ev_ebit": null,
    "p_e": null,
@@ -7074,7 +7074,7 @@
    "utvalg": false,
    "verdi_per_aksje": null,
    "verdi_mot_kurs": null,
-   "kursendring_1aar": -0.5125,
+   "kursendring_1aar": -0.515,
    "kurs_1aar": [
     60.2,
     65.2,
@@ -7127,7 +7127,7 @@
     26.85,
     28.4,
     29.1,
-    29.35
+    29.2
    ]
   },
   {
@@ -7140,14 +7140,14 @@
    "sektor_kode": "40",
    "bransje": "Detaljhandel",
    "bransje_kode": "404010",
-   "kurs": 83.1,
-   "markedsverdi_mrd": 13.88,
-   "ev_omsetning": 1.233,
-   "ev_ebitda": 7.636,
-   "ev_ebit": 13.77,
-   "p_e": 17.19,
+   "kurs": 83.7,
+   "markedsverdi_mrd": 13.98,
+   "ev_omsetning": 1.239,
+   "ev_ebitda": 7.678,
+   "ev_ebit": 13.85,
+   "p_e": 17.32,
    "pris_bok": null,
-   "utbytte": 0.0413,
+   "utbytte": 0.041,
    "ebitda_margin": 0.1614,
    "ebit_margin": 0.08948,
    "vekst": 0.1669,
@@ -7160,7 +7160,7 @@
    "utvalg": true,
    "verdi_per_aksje": null,
    "verdi_mot_kurs": null,
-   "kursendring_1aar": -0.116,
+   "kursendring_1aar": -0.1096,
    "kurs_1aar": [
     94.0,
     95.8,
@@ -7213,7 +7213,7 @@
     83.7,
     85.6,
     84.5,
-    83.1
+    83.7
    ]
   },
   {
@@ -7226,14 +7226,14 @@
    "sektor_kode": "60",
    "bransje": "Olje, gass og kull",
    "bransje_kode": "601010",
-   "kurs": 381.2,
-   "markedsverdi_mrd": 911.35,
-   "ev_omsetning": 0.8143,
-   "ev_ebitda": 1.931,
-   "ev_ebit": 2.503,
-   "p_e": 7.76,
+   "kurs": 387.8,
+   "markedsverdi_mrd": 927.13,
+   "ev_omsetning": 0.8295,
+   "ev_ebitda": 1.967,
+   "ev_ebit": 2.55,
+   "p_e": 7.915,
    "pris_bok": null,
-   "utbytte": 0.0409,
+   "utbytte": 0.0401,
    "ebitda_margin": 0.4216,
    "ebit_margin": 0.3253,
    "vekst": 0.0259,
@@ -7244,9 +7244,9 @@
    "engangs": null,
    "status": "verdsatt",
    "utvalg": true,
-   "verdi_per_aksje": 275.387,
-   "verdi_mot_kurs": -0.2776,
-   "kursendring_1aar": 0.656,
+   "verdi_per_aksje": 274.6729,
+   "verdi_mot_kurs": -0.2917,
+   "kursendring_1aar": 0.6846,
    "kurs_1aar": [
     230.2,
     237.0,
@@ -7299,7 +7299,7 @@
     396.9,
     390.0,
     362.2,
-    381.2
+    387.8
    ]
   },
   {
@@ -7312,12 +7312,12 @@
    "sektor_kode": "50",
    "bransje": "Transport",
    "bransje_kode": "502060",
-   "kurs": 2.07,
+   "kurs": 2.0,
    "markedsverdi_mrd": 0.18,
-   "ev_omsetning": 0.2968,
-   "ev_ebitda": 4.403,
-   "ev_ebit": 7.768,
-   "p_e": 4.134,
+   "ev_omsetning": 0.2919,
+   "ev_ebitda": 4.331,
+   "ev_ebit": 7.64,
+   "p_e": 3.994,
    "pris_bok": null,
    "utbytte": 0.0,
    "ebitda_margin": 0.06741,
@@ -7334,7 +7334,7 @@
    "utvalg": false,
    "verdi_per_aksje": null,
    "verdi_mot_kurs": null,
-   "kursendring_1aar": -0.3876,
+   "kursendring_1aar": -0.4083,
    "kurs_1aar": [
     3.38,
     3.39,
@@ -7387,7 +7387,7 @@
     2.24,
     2.13,
     1.81,
-    2.07
+    2.0
    ]
   },
   {
@@ -7486,14 +7486,14 @@
    "sektor_kode": "50",
    "bransje": "Transport",
    "bransje_kode": "502060",
-   "kurs": 486.5,
-   "markedsverdi_mrd": 108.31,
-   "ev_omsetning": 4.301,
-   "ev_ebitda": 5.493,
-   "ev_ebit": 6.254,
-   "p_e": 5.214,
+   "kurs": 493.5,
+   "markedsverdi_mrd": 109.86,
+   "ev_omsetning": 4.359,
+   "ev_ebitda": 5.567,
+   "ev_ebit": 6.338,
+   "p_e": 5.303,
    "pris_bok": null,
-   "utbytte": 0.01902,
+   "utbytte": 0.0187,
    "ebitda_margin": 0.7831,
    "ebit_margin": 0.6878,
    "vekst": -0.04159,
@@ -7504,9 +7504,9 @@
    "engangs": null,
    "status": "verdsatt",
    "utvalg": true,
-   "verdi_per_aksje": 301.3678,
-   "verdi_mot_kurs": -0.3805,
-   "kursendring_1aar": 1.222,
+   "verdi_per_aksje": 300.5864,
+   "verdi_mot_kurs": -0.3909,
+   "kursendring_1aar": 1.254,
    "kurs_1aar": [
     218.94,
     218.94,
@@ -7559,7 +7559,7 @@
     487.1,
     472.1,
     425.9,
-    486.5
+    493.5
    ]
   },
   {
@@ -7572,7 +7572,7 @@
    "sektor_kode": "55",
    "bransje": "Industrimetaller og gruvedrift",
    "bransje_kode": "551020",
-   "kurs": 0.72,
+   "kurs": 0.61,
    "markedsverdi_mrd": 0.01,
    "ev_omsetning": null,
    "ev_ebitda": null,
@@ -7592,7 +7592,7 @@
    "utvalg": false,
    "verdi_per_aksje": null,
    "verdi_mot_kurs": null,
-   "kursendring_1aar": -0.5068,
+   "kursendring_1aar": -0.5822,
    "kurs_1aar": [
     1.46,
     1.32,
@@ -7645,7 +7645,7 @@
     1.0,
     0.88,
     0.77,
-    0.72
+    0.61
    ]
   },
   {
@@ -7658,8 +7658,8 @@
    "sektor_kode": "50",
    "bransje": "Elektronikk og elektrisk utstyr",
    "bransje_kode": "502020",
-   "kurs": 13.5,
-   "markedsverdi_mrd": 2.6,
+   "kurs": 14.56,
+   "markedsverdi_mrd": 2.8,
    "ev_omsetning": null,
    "ev_ebitda": null,
    "ev_ebit": null,
@@ -7718,7 +7718,8 @@
     13.64,
     13.58,
     13.3,
-    13.5
+    13.5,
+    14.56
    ]
   },
   {
@@ -7731,14 +7732,14 @@
    "sektor_kode": "20",
    "bransje": "Legemidler og bioteknologi",
    "bransje_kode": "201030",
-   "kurs": 48.5,
-   "markedsverdi_mrd": 0.75,
-   "ev_omsetning": 3.778,
+   "kurs": 46.0,
+   "markedsverdi_mrd": 0.71,
+   "ev_omsetning": 3.559,
    "ev_ebitda": null,
-   "ev_ebit": 26.2,
-   "p_e": 56.56,
+   "ev_ebit": 24.68,
+   "p_e": 53.64,
    "pris_bok": null,
-   "utbytte": 0.008228,
+   "utbytte": 0.008675,
    "ebitda_margin": null,
    "ebit_margin": 0.1442,
    "vekst": 0.1607,
@@ -7751,7 +7752,7 @@
    "utvalg": false,
    "verdi_per_aksje": null,
    "verdi_mot_kurs": null,
-   "kursendring_1aar": -0.1339,
+   "kursendring_1aar": -0.1786,
    "kurs_1aar": [
     56.0,
     56.4,
@@ -7804,7 +7805,7 @@
     38.5,
     41.3,
     44.1,
-    48.5
+    46.0
    ]
   },
   {
@@ -7817,8 +7818,8 @@
    "sektor_kode": "60",
    "bransje": "Olje, gass og kull",
    "bransje_kode": "601010",
-   "kurs": 6.55,
-   "markedsverdi_mrd": 0.46,
+   "kurs": 6.65,
+   "markedsverdi_mrd": 0.47,
    "ev_omsetning": null,
    "ev_ebitda": null,
    "ev_ebit": null,
@@ -7837,7 +7838,7 @@
    "utvalg": false,
    "verdi_per_aksje": null,
    "verdi_mot_kurs": null,
-   "kursendring_1aar": -0.1359,
+   "kursendring_1aar": -0.1227,
    "kurs_1aar": [
     7.58,
     7.48,
@@ -7890,7 +7891,7 @@
     6.2,
     6.6,
     6.45,
-    6.55
+    6.65
    ]
   },
   {
@@ -7903,7 +7904,7 @@
    "sektor_kode": "45",
    "bransje": "Matprodusenter",
    "bransje_kode": "451020",
-   "kurs": 2.27,
+   "kurs": 2.25,
    "markedsverdi_mrd": 0.51,
    "ev_omsetning": null,
    "ev_ebitda": null,
@@ -7923,7 +7924,7 @@
    "utvalg": false,
    "verdi_per_aksje": null,
    "verdi_mot_kurs": null,
-   "kursendring_1aar": -0.7013,
+   "kursendring_1aar": -0.7039,
    "kurs_1aar": [
     7.6,
     8.5,
@@ -7976,7 +7977,7 @@
     2.67,
     2.69,
     2.42,
-    2.27
+    2.25
    ]
   },
   {
@@ -7989,14 +7990,14 @@
    "sektor_kode": "30",
    "bransje": "Skadeforsikring",
    "bransje_kode": "303020",
-   "kurs": 286.2,
-   "markedsverdi_mrd": 143.1,
+   "kurs": 291.2,
+   "markedsverdi_mrd": 145.6,
    "ev_omsetning": null,
    "ev_ebitda": null,
    "ev_ebit": null,
-   "p_e": 19.76,
-   "pris_bok": 6.205,
-   "utbytte": 0.03494,
+   "p_e": 20.11,
+   "pris_bok": 6.313,
+   "utbytte": 0.03434,
    "ebitda_margin": null,
    "ebit_margin": null,
    "vekst": 0.1185,
@@ -8008,8 +8009,8 @@
    "status": "verdsatt",
    "utvalg": true,
    "verdi_per_aksje": 252.8821,
-   "verdi_mot_kurs": -0.1164,
-   "kursendring_1aar": -0.0231,
+   "verdi_mot_kurs": -0.1316,
+   "kursendring_1aar": -0.006035,
    "kurs_1aar": [
     292.97,
     296.5,
@@ -8062,7 +8063,7 @@
     286.2,
     293.6,
     284.8,
-    286.2
+    291.2
    ]
   },
   {
@@ -8075,8 +8076,8 @@
    "sektor_kode": "60",
    "bransje": "Olje, gass og kull",
    "bransje_kode": "601010",
-   "kurs": 23.75,
-   "markedsverdi_mrd": 5.17,
+   "kurs": 24.5,
+   "markedsverdi_mrd": 5.33,
    "ev_omsetning": null,
    "ev_ebitda": null,
    "ev_ebit": null,
@@ -8095,7 +8096,7 @@
    "utvalg": false,
    "verdi_per_aksje": null,
    "verdi_mot_kurs": null,
-   "kursendring_1aar": -0.101,
+   "kursendring_1aar": -0.07259,
    "kurs_1aar": [
     26.42,
     27.0,
@@ -8141,7 +8142,7 @@
     25.05,
     24.25,
     23.9,
-    23.75
+    24.5
    ]
   },
   {
@@ -8154,12 +8155,12 @@
    "sektor_kode": "50",
    "bransje": "Elektronikk og elektrisk utstyr",
    "bransje_kode": "502020",
-   "kurs": 17.4,
-   "markedsverdi_mrd": 0.53,
-   "ev_omsetning": 0.6425,
-   "ev_ebitda": 7.286,
-   "ev_ebit": 12.66,
-   "p_e": 27.9,
+   "kurs": 17.75,
+   "markedsverdi_mrd": 0.54,
+   "ev_omsetning": 0.6572,
+   "ev_ebitda": 7.452,
+   "ev_ebit": 12.95,
+   "p_e": 28.46,
    "pris_bok": null,
    "utbytte": null,
    "ebitda_margin": 0.08819,
@@ -8174,7 +8175,7 @@
    "utvalg": false,
    "verdi_per_aksje": null,
    "verdi_mot_kurs": null,
-   "kursendring_1aar": 0.6893,
+   "kursendring_1aar": 0.7233,
    "kurs_1aar": [
     10.3,
     9.78,
@@ -8227,7 +8228,7 @@
     15.3,
     16.05,
     16.25,
-    17.4
+    17.75
    ]
   },
   {
@@ -8240,8 +8241,8 @@
    "sektor_kode": "55",
    "bransje": "Edelmetaller og gruvedrift",
    "bransje_kode": "551030",
-   "kurs": 5.94,
-   "markedsverdi_mrd": 0.34,
+   "kurs": 5.78,
+   "markedsverdi_mrd": 0.33,
    "ev_omsetning": null,
    "ev_ebitda": null,
    "ev_ebit": null,
@@ -8287,7 +8288,7 @@
     6.04,
     5.9,
     5.98,
-    5.94
+    5.78
    ]
   },
   {
@@ -8300,13 +8301,13 @@
    "sektor_kode": null,
    "bransje": null,
    "bransje_kode": null,
-   "kurs": 176.98,
+   "kurs": 176.0,
    "markedsverdi_mrd": 0.7,
    "ev_omsetning": null,
    "ev_ebitda": null,
    "ev_ebit": null,
-   "p_e": 9.017,
-   "pris_bok": 1.117,
+   "p_e": 8.967,
+   "pris_bok": 1.111,
    "utbytte": null,
    "ebitda_margin": null,
    "ebit_margin": null,
@@ -8320,7 +8321,7 @@
    "utvalg": false,
    "verdi_per_aksje": null,
    "verdi_mot_kurs": null,
-   "kursendring_1aar": 0.0566,
+   "kursendring_1aar": 0.05075,
    "kurs_1aar": [
     167.5,
     167.5,
@@ -8373,7 +8374,7 @@
     174.5,
     170.26,
     171.1,
-    176.98
+    176.0
    ]
   },
   {
@@ -8386,12 +8387,12 @@
    "sektor_kode": "45",
    "bransje": "Matprodusenter",
    "bransje_kode": "451020",
-   "kurs": 20.74,
-   "markedsverdi_mrd": 2.35,
-   "ev_omsetning": 0.02317,
+   "kurs": 21.14,
+   "markedsverdi_mrd": 2.4,
+   "ev_omsetning": 0.03545,
    "ev_ebitda": null,
    "ev_ebit": null,
-   "p_e": 2.12,
+   "p_e": 2.161,
    "pris_bok": null,
    "utbytte": null,
    "ebitda_margin": null,
@@ -8408,7 +8409,7 @@
    "utvalg": false,
    "verdi_per_aksje": null,
    "verdi_mot_kurs": null,
-   "kursendring_1aar": -0.4542,
+   "kursendring_1aar": -0.4436,
    "kurs_1aar": [
     38.0,
     39.1,
@@ -8461,7 +8462,7 @@
     21.14,
     21.9,
     20.64,
-    20.74
+    21.14
    ]
   },
   {
@@ -8563,11 +8564,11 @@
    "kurs": 86.1,
    "markedsverdi_mrd": 46.09,
    "ev_omsetning": null,
-   "ev_ebitda": 9.737,
-   "ev_ebit": 15.05,
-   "p_e": 13.64,
+   "ev_ebitda": 9.758,
+   "ev_ebit": 15.08,
+   "p_e": 13.67,
    "pris_bok": null,
-   "utbytte": 0.04288,
+   "utbytte": 0.04277,
    "ebitda_margin": null,
    "ebit_margin": null,
    "vekst": null,
@@ -8646,14 +8647,14 @@
    "sektor_kode": "50",
    "bransje": "Transport",
    "bransje_kode": "502060",
-   "kurs": 165.4,
-   "markedsverdi_mrd": 32.96,
-   "ev_omsetning": 2.766,
-   "ev_ebitda": 5.789,
-   "ev_ebit": 7.164,
-   "p_e": 6.451,
+   "kurs": 166.7,
+   "markedsverdi_mrd": 33.22,
+   "ev_omsetning": 2.79,
+   "ev_ebitda": 5.84,
+   "ev_ebit": 7.227,
+   "p_e": 6.519,
    "pris_bok": null,
-   "utbytte": 0.1253,
+   "utbytte": 0.124,
    "ebitda_margin": 0.4778,
    "ebit_margin": 0.3861,
    "vekst": 0.03989,
@@ -8666,7 +8667,7 @@
    "utvalg": true,
    "verdi_per_aksje": null,
    "verdi_mot_kurs": null,
-   "kursendring_1aar": 0.7411,
+   "kursendring_1aar": 0.7547,
    "kurs_1aar": [
     95.0,
     98.05,
@@ -8719,7 +8720,7 @@
     160.2,
     168.3,
     156.8,
-    165.4
+    166.7
    ]
   },
   {
@@ -8818,12 +8819,12 @@
    "sektor_kode": "60",
    "bransje": "Olje, gass og kull",
    "bransje_kode": "601010",
-   "kurs": 0.88,
-   "markedsverdi_mrd": 0.24,
-   "ev_omsetning": 1.636,
-   "ev_ebitda": 3.212,
-   "ev_ebit": 7.954,
-   "p_e": 24.15,
+   "kurs": 1.275,
+   "markedsverdi_mrd": 0.35,
+   "ev_omsetning": 1.804,
+   "ev_ebitda": 3.541,
+   "ev_ebit": 8.769,
+   "p_e": 34.99,
    "pris_bok": null,
    "utbytte": null,
    "ebitda_margin": 0.5093,
@@ -8838,7 +8839,7 @@
    "utvalg": false,
    "verdi_per_aksje": null,
    "verdi_mot_kurs": null,
-   "kursendring_1aar": 0.1083,
+   "kursendring_1aar": 0.6058,
    "kurs_1aar": [
     0.79,
     0.8,
@@ -8891,7 +8892,7 @@
     0.71,
     0.73,
     0.86,
-    0.88
+    1.27
    ]
   },
   {
@@ -8904,9 +8905,9 @@
    "sektor_kode": "45",
    "bransje": "Matprodusenter",
    "bransje_kode": "451020",
-   "kurs": 0.872,
-   "markedsverdi_mrd": 0.44,
-   "ev_omsetning": 2.654,
+   "kurs": 0.9,
+   "markedsverdi_mrd": 0.46,
+   "ev_omsetning": 2.709,
    "ev_ebitda": null,
    "ev_ebit": null,
    "p_e": null,
@@ -8924,7 +8925,7 @@
    "utvalg": false,
    "verdi_per_aksje": null,
    "verdi_mot_kurs": null,
-   "kursendring_1aar": -0.3635,
+   "kursendring_1aar": -0.3431,
    "kurs_1aar": [
     1.37,
     1.32,
@@ -8977,7 +8978,7 @@
     1.02,
     0.94,
     0.9,
-    0.87
+    0.9
    ]
   },
   {
@@ -8990,8 +8991,8 @@
    "sektor_kode": "15",
    "bransje": "Telekomutstyr",
    "bransje_kode": "151010",
-   "kurs": 10.1,
-   "markedsverdi_mrd": 0.35,
+   "kurs": 10.5,
+   "markedsverdi_mrd": 0.37,
    "ev_omsetning": null,
    "ev_ebitda": null,
    "ev_ebit": null,
@@ -9010,7 +9011,7 @@
    "utvalg": false,
    "verdi_per_aksje": null,
    "verdi_mot_kurs": null,
-   "kursendring_1aar": -0.3034,
+   "kursendring_1aar": -0.2759,
    "kurs_1aar": [
     14.5,
     14.95,
@@ -9063,7 +9064,7 @@
     10.45,
     10.65,
     10.7,
-    10.1
+    10.5
    ]
   },
   {
@@ -9076,14 +9077,14 @@
    "sektor_kode": "30",
    "bransje": "Banker",
    "bransje_kode": "301010",
-   "kurs": 174.0,
+   "kurs": 174.02,
    "markedsverdi_mrd": 4.7,
    "ev_omsetning": null,
    "ev_ebitda": null,
    "ev_ebit": null,
    "p_e": 12.08,
    "pris_bok": 1.143,
-   "utbytte": 0.05939,
+   "utbytte": 0.05938,
    "ebitda_margin": null,
    "ebit_margin": null,
    "vekst": null,
@@ -9096,7 +9097,7 @@
    "utvalg": false,
    "verdi_per_aksje": null,
    "verdi_mot_kurs": null,
-   "kursendring_1aar": -0.03867,
+   "kursendring_1aar": -0.03856,
    "kurs_1aar": [
     181.0,
     183.0,
@@ -9149,7 +9150,7 @@
     173.94,
     173.1,
     179.0,
-    174.0
+    174.02
    ]
   },
   {
@@ -9162,9 +9163,9 @@
    "sektor_kode": "60",
    "bransje": "Olje, gass og kull",
    "bransje_kode": "601010",
-   "kurs": 15.25,
+   "kurs": 15.0,
    "markedsverdi_mrd": 0.21,
-   "ev_omsetning": 87.74,
+   "ev_omsetning": 84.87,
    "ev_ebitda": null,
    "ev_ebit": null,
    "p_e": null,
@@ -9182,7 +9183,7 @@
    "utvalg": false,
    "verdi_per_aksje": null,
    "verdi_mot_kurs": null,
-   "kursendring_1aar": -0.0528,
+   "kursendring_1aar": -0.06832,
    "kurs_1aar": [
     16.1,
     16.65,
@@ -9235,7 +9236,7 @@
     14.0,
     14.0,
     13.8,
-    15.25
+    15.0
    ]
   },
   {
@@ -9248,9 +9249,9 @@
    "sektor_kode": "50",
    "bransje": "Maskiner og industriutstyr",
    "bransje_kode": "502040",
-   "kurs": 12.77,
-   "markedsverdi_mrd": 4.26,
-   "ev_omsetning": 1.97,
+   "kurs": 12.58,
+   "markedsverdi_mrd": 4.2,
+   "ev_omsetning": 1.948,
    "ev_ebitda": null,
    "ev_ebit": null,
    "p_e": null,
@@ -9268,7 +9269,7 @@
    "utvalg": false,
    "verdi_per_aksje": null,
    "verdi_mot_kurs": null,
-   "kursendring_1aar": 0.6584,
+   "kursendring_1aar": 0.6338,
    "kurs_1aar": [
     7.7,
     7.74,
@@ -9321,7 +9322,7 @@
     11.44,
     12.97,
     12.05,
-    12.77
+    12.58
    ]
   },
   {
@@ -9420,8 +9421,8 @@
    "sektor_kode": "50",
    "bransje": "Transport",
    "bransje_kode": "502060",
-   "kurs": 42.8,
-   "markedsverdi_mrd": 0.73,
+   "kurs": 42.0,
+   "markedsverdi_mrd": 0.72,
    "ev_omsetning": null,
    "ev_ebitda": null,
    "ev_ebit": null,
@@ -9440,7 +9441,7 @@
    "utvalg": false,
    "verdi_per_aksje": null,
    "verdi_mot_kurs": null,
-   "kursendring_1aar": -0.2619,
+   "kursendring_1aar": -0.2757,
    "kurs_1aar": [
     57.99,
     53.99,
@@ -9493,7 +9494,7 @@
     47.0,
     43.6,
     42.0,
-    42.8
+    42.0
    ]
   },
   {
@@ -9506,9 +9507,9 @@
    "sektor_kode": "50",
    "bransje": "Maskiner og industriutstyr",
    "bransje_kode": "502040",
-   "kurs": 2.13,
+   "kurs": 1.99,
    "markedsverdi_mrd": 0.09,
-   "ev_omsetning": 1.857,
+   "ev_omsetning": 1.852,
    "ev_ebitda": null,
    "ev_ebit": null,
    "p_e": null,
@@ -9526,7 +9527,7 @@
    "utvalg": false,
    "verdi_per_aksje": null,
    "verdi_mot_kurs": null,
-   "kursendring_1aar": -0.8489,
+   "kursendring_1aar": -0.8589,
    "kurs_1aar": [
     14.1,
     14.3,
@@ -9579,7 +9580,7 @@
     2.65,
     2.4,
     2.13,
-    2.13
+    1.99
    ]
   },
   {
@@ -9592,8 +9593,8 @@
    "sektor_kode": "50",
    "bransje": "Transport",
    "bransje_kode": "502060",
-   "kurs": 165.0,
-   "markedsverdi_mrd": 7.78,
+   "kurs": 166.8,
+   "markedsverdi_mrd": 7.87,
    "ev_omsetning": null,
    "ev_ebitda": null,
    "ev_ebit": null,
@@ -9612,7 +9613,7 @@
    "utvalg": false,
    "verdi_per_aksje": null,
    "verdi_mot_kurs": null,
-   "kursendring_1aar": 0.8539,
+   "kursendring_1aar": 0.8742,
    "kurs_1aar": [
     89.0,
     91.9,
@@ -9665,7 +9666,7 @@
     157.4,
     165.4,
     154.2,
-    165.0
+    166.8
    ]
   },
   {
@@ -9678,13 +9679,13 @@
    "sektor_kode": "30",
    "bransje": "Banker",
    "bransje_kode": "301010",
-   "kurs": 113.0,
+   "kurs": 114.0,
    "markedsverdi_mrd": 0.08,
    "ev_omsetning": null,
    "ev_ebitda": null,
    "ev_ebit": null,
    "p_e": null,
-   "pris_bok": 0.7394,
+   "pris_bok": 0.7459,
    "utbytte": null,
    "ebitda_margin": null,
    "ebit_margin": null,
@@ -9698,7 +9699,7 @@
    "utvalg": false,
    "verdi_per_aksje": null,
    "verdi_mot_kurs": null,
-   "kursendring_1aar": -0.3089,
+   "kursendring_1aar": -0.3028,
    "kurs_1aar": [
     163.5,
     152.5,
@@ -9751,7 +9752,7 @@
     125.0,
     115.0,
     113.0,
-    113.0
+    114.0
    ]
   },
   {
@@ -9764,8 +9765,8 @@
    "sektor_kode": "10",
    "bransje": "Programvare og IT-tjenester",
    "bransje_kode": "101010",
-   "kurs": 0.62,
-   "markedsverdi_mrd": 0.18,
+   "kurs": 0.606,
+   "markedsverdi_mrd": 0.17,
    "ev_omsetning": null,
    "ev_ebitda": null,
    "ev_ebit": null,
@@ -9784,7 +9785,7 @@
    "utvalg": false,
    "verdi_per_aksje": null,
    "verdi_mot_kurs": null,
-   "kursendring_1aar": -0.1014,
+   "kursendring_1aar": -0.1217,
    "kurs_1aar": [
     0.69,
     0.73,
@@ -9837,7 +9838,7 @@
     0.66,
     0.56,
     0.62,
-    0.62
+    0.61
    ]
   },
   {
@@ -9850,14 +9851,14 @@
    "sektor_kode": "60",
    "bransje": "Olje, gass og kull",
    "bransje_kode": "601010",
-   "kurs": 27.4,
-   "markedsverdi_mrd": 3.69,
-   "ev_omsetning": 24.03,
-   "ev_ebitda": 27.16,
-   "ev_ebit": 27.3,
-   "p_e": 26.43,
+   "kurs": 29.4,
+   "markedsverdi_mrd": 3.96,
+   "ev_omsetning": 25.87,
+   "ev_ebitda": 29.25,
+   "ev_ebit": 29.4,
+   "p_e": 28.43,
    "pris_bok": null,
-   "utbytte": 0.01075,
+   "utbytte": 0.009995,
    "ebitda_margin": 0.8846,
    "ebit_margin": 0.8801,
    "vekst": null,
@@ -9870,7 +9871,7 @@
    "utvalg": false,
    "verdi_per_aksje": null,
    "verdi_mot_kurs": null,
-   "kursendring_1aar": 16.93,
+   "kursendring_1aar": 18.24,
    "kurs_1aar": [
     1.53,
     1.41,
@@ -9923,7 +9924,7 @@
     22.65,
     23.75,
     25.65,
-    27.4
+    29.4
    ]
   },
   {
@@ -9969,9 +9970,9 @@
    "sektor_kode": "50",
    "bransje": "Elektronikk og elektrisk utstyr",
    "bransje_kode": "502020",
-   "kurs": 13.7,
-   "markedsverdi_mrd": 1.06,
-   "ev_omsetning": 423.5,
+   "kurs": 12.8,
+   "markedsverdi_mrd": 0.99,
+   "ev_omsetning": 397.0,
    "ev_ebitda": null,
    "ev_ebit": null,
    "p_e": null,
@@ -9989,7 +9990,7 @@
    "utvalg": false,
    "verdi_per_aksje": null,
    "verdi_mot_kurs": null,
-   "kursendring_1aar": 1.808,
+   "kursendring_1aar": 1.623,
    "kurs_1aar": [
     4.88,
     6.3,
@@ -10042,7 +10043,7 @@
     10.6,
     12.4,
     12.85,
-    13.7
+    12.8
    ]
   },
   {
@@ -10055,7 +10056,7 @@
    "sektor_kode": "10",
    "bransje": "Programvare og IT-tjenester",
    "bransje_kode": "101010",
-   "kurs": 0.486,
+   "kurs": 0.48,
    "markedsverdi_mrd": 0.02,
    "ev_omsetning": null,
    "ev_ebitda": null,
@@ -10075,7 +10076,7 @@
    "utvalg": false,
    "verdi_per_aksje": null,
    "verdi_mot_kurs": null,
-   "kursendring_1aar": -0.8845,
+   "kursendring_1aar": -0.8859,
    "kurs_1aar": [
     4.21,
     4.21,
@@ -10128,7 +10129,7 @@
     0.42,
     0.46,
     0.58,
-    0.49
+    0.48
    ]
   },
   {
@@ -10141,8 +10142,8 @@
    "sektor_kode": "20",
    "bransje": "Legemidler og bioteknologi",
    "bransje_kode": "201030",
-   "kurs": 5.3,
-   "markedsverdi_mrd": 0.57,
+   "kurs": 5.15,
+   "markedsverdi_mrd": 0.55,
    "ev_omsetning": null,
    "ev_ebitda": null,
    "ev_ebit": null,
@@ -10161,7 +10162,7 @@
    "utvalg": false,
    "verdi_per_aksje": null,
    "verdi_mot_kurs": null,
-   "kursendring_1aar": 0.5057,
+   "kursendring_1aar": 0.4631,
    "kurs_1aar": [
     3.52,
     4.84,
@@ -10214,7 +10215,7 @@
     5.5,
     5.4,
     5.3,
-    5.3
+    5.15
    ]
   },
   {
@@ -10227,8 +10228,8 @@
    "sektor_kode": "50",
    "bransje": "Elektronikk og elektrisk utstyr",
    "bransje_kode": "502020",
-   "kurs": 3.3,
-   "markedsverdi_mrd": 0.44,
+   "kurs": 3.5,
+   "markedsverdi_mrd": 0.47,
    "ev_omsetning": null,
    "ev_ebitda": null,
    "ev_ebit": null,
@@ -10247,7 +10248,7 @@
    "utvalg": false,
    "verdi_per_aksje": null,
    "verdi_mot_kurs": null,
-   "kursendring_1aar": 0.1419,
+   "kursendring_1aar": 0.2111,
    "kurs_1aar": [
     2.89,
     3.16,
@@ -10300,7 +10301,7 @@
     3.1,
     3.36,
     3.2,
-    3.3
+    3.5
    ]
   },
   {
@@ -10313,12 +10314,12 @@
    "sektor_kode": "30",
    "bransje": "Banker",
    "bransje_kode": "301010",
-   "kurs": 4.32,
-   "markedsverdi_mrd": 2.01,
+   "kurs": 4.51,
+   "markedsverdi_mrd": 2.1,
    "ev_omsetning": null,
    "ev_ebitda": null,
    "ev_ebit": null,
-   "p_e": 13.5,
+   "p_e": 14.09,
    "pris_bok": null,
    "utbytte": null,
    "ebitda_margin": null,
@@ -10333,7 +10334,7 @@
    "utvalg": false,
    "verdi_per_aksje": null,
    "verdi_mot_kurs": null,
-   "kursendring_1aar": 0.2819,
+   "kursendring_1aar": 0.3383,
    "kurs_1aar": [
     3.37,
     3.43,
@@ -10386,7 +10387,7 @@
     4.8,
     4.8,
     4.82,
-    4.32
+    4.51
    ]
   },
   {
@@ -10399,10 +10400,10 @@
    "sektor_kode": "60",
    "bransje": "Olje, gass og kull",
    "bransje_kode": "601010",
-   "kurs": 1.385,
+   "kurs": 1.32,
    "markedsverdi_mrd": 0.03,
-   "ev_omsetning": 1.564,
-   "ev_ebitda": 48.31,
+   "ev_omsetning": 1.558,
+   "ev_ebitda": 48.11,
    "ev_ebit": null,
    "p_e": null,
    "pris_bok": null,
@@ -10419,7 +10420,7 @@
    "utvalg": false,
    "verdi_per_aksje": null,
    "verdi_mot_kurs": null,
-   "kursendring_1aar": 1.202,
+   "kursendring_1aar": 1.099,
    "kurs_1aar": [
     0.63,
     0.8,
@@ -10472,7 +10473,7 @@
     1.65,
     1.77,
     1.57,
-    1.39
+    1.32
    ]
   },
   {
@@ -10485,8 +10486,8 @@
    "sektor_kode": "45",
    "bransje": "Matprodusenter",
    "bransje_kode": "451020",
-   "kurs": 47.0,
-   "markedsverdi_mrd": 1.46,
+   "kurs": 45.0,
+   "markedsverdi_mrd": 1.39,
    "ev_omsetning": null,
    "ev_ebitda": null,
    "ev_ebit": null,
@@ -10505,7 +10506,7 @@
    "utvalg": false,
    "verdi_per_aksje": null,
    "verdi_mot_kurs": null,
-   "kursendring_1aar": -0.414,
+   "kursendring_1aar": -0.4389,
    "kurs_1aar": [
     80.2,
     80.0,
@@ -10558,7 +10559,7 @@
     50.0,
     48.0,
     47.2,
-    47.0
+    45.0
    ]
   },
   {
@@ -10571,14 +10572,14 @@
    "sektor_kode": "10",
    "bransje": "Programvare og IT-tjenester",
    "bransje_kode": "101010",
-   "kurs": 5.78,
-   "markedsverdi_mrd": 0.48,
-   "ev_omsetning": 0.5638,
-   "ev_ebitda": 6.908,
-   "ev_ebit": 12.93,
-   "p_e": 20.68,
+   "kurs": 5.92,
+   "markedsverdi_mrd": 0.49,
+   "ev_omsetning": 0.5774,
+   "ev_ebitda": 7.075,
+   "ev_ebit": 13.25,
+   "p_e": 21.18,
    "pris_bok": null,
-   "utbytte": 0.0516,
+   "utbytte": 0.05038,
    "ebitda_margin": 0.08161,
    "ebit_margin": 0.04359,
    "vekst": -0.005301,
@@ -10591,7 +10592,7 @@
    "utvalg": false,
    "verdi_per_aksje": null,
    "verdi_mot_kurs": null,
-   "kursendring_1aar": -0.2864,
+   "kursendring_1aar": -0.2691,
    "kurs_1aar": [
     8.1,
     8.58,
@@ -10644,7 +10645,7 @@
     5.7,
     5.9,
     5.8,
-    5.78
+    5.92
    ]
   },
   {
@@ -10657,12 +10658,12 @@
    "sektor_kode": "60",
    "bransje": "Alternativ energi",
    "bransje_kode": "601020",
-   "kurs": 69.6,
-   "markedsverdi_mrd": 2.78,
-   "ev_omsetning": 3.766,
-   "ev_ebitda": 11.87,
-   "ev_ebit": 16.09,
-   "p_e": 15.59,
+   "kurs": 71.0,
+   "markedsverdi_mrd": 2.84,
+   "ev_omsetning": 3.826,
+   "ev_ebitda": 12.06,
+   "ev_ebit": 16.34,
+   "p_e": 15.97,
    "pris_bok": null,
    "utbytte": null,
    "ebitda_margin": 0.3172,
@@ -10677,7 +10678,7 @@
    "utvalg": false,
    "verdi_per_aksje": null,
    "verdi_mot_kurs": null,
-   "kursendring_1aar": 0.4879,
+   "kursendring_1aar": 0.5178,
    "kurs_1aar": [
     46.78,
     50.36,
@@ -10730,7 +10731,7 @@
     59.2,
     63.6,
     67.0,
-    69.6
+    71.0
    ]
   },
   {
@@ -10776,13 +10777,13 @@
    "sektor_kode": "30",
    "bransje": "Banker",
    "bransje_kode": "301010",
-   "kurs": 317.0,
+   "kurs": 315.55,
    "markedsverdi_mrd": 1.56,
    "ev_omsetning": null,
    "ev_ebitda": null,
    "ev_ebit": null,
-   "p_e": 10.71,
-   "pris_bok": 1.089,
+   "p_e": 10.66,
+   "pris_bok": 1.084,
    "utbytte": null,
    "ebitda_margin": null,
    "ebit_margin": null,
@@ -10796,7 +10797,7 @@
    "utvalg": false,
    "verdi_per_aksje": null,
    "verdi_mot_kurs": null,
-   "kursendring_1aar": -0.1788,
+   "kursendring_1aar": -0.1825,
    "kurs_1aar": [
     386.0,
     388.95,
@@ -10849,7 +10850,7 @@
     338.0,
     334.0,
     332.75,
-    317.0
+    315.55
    ]
   },
   {
@@ -10864,12 +10865,12 @@
    "bransje_kode": "502060",
    "kurs": 6.74,
    "markedsverdi_mrd": 0.74,
-   "ev_omsetning": 1.089,
-   "ev_ebitda": 2.168,
-   "ev_ebit": 7.962,
-   "p_e": 5.9,
+   "ev_omsetning": 1.09,
+   "ev_ebitda": 2.17,
+   "ev_ebit": 7.971,
+   "p_e": 5.915,
    "pris_bok": null,
-   "utbytte": 0.04429,
+   "utbytte": 0.04418,
    "ebitda_margin": 0.5022,
    "ebit_margin": 0.1368,
    "vekst": -0.00888,
@@ -10948,14 +10949,14 @@
    "sektor_kode": "50",
    "bransje": "Transport",
    "bransje_kode": "502060",
-   "kurs": 108.6,
-   "markedsverdi_mrd": 6.46,
-   "ev_omsetning": 3.644,
-   "ev_ebitda": 10.89,
-   "ev_ebit": 19.3,
-   "p_e": 19.44,
+   "kurs": 111.4,
+   "markedsverdi_mrd": 6.63,
+   "ev_omsetning": 3.721,
+   "ev_ebitda": 11.12,
+   "ev_ebit": 19.71,
+   "p_e": 19.99,
    "pris_bok": null,
-   "utbytte": 0.02783,
+   "utbytte": 0.02706,
    "ebitda_margin": 0.3345,
    "ebit_margin": 0.1888,
    "vekst": -0.143,
@@ -10968,7 +10969,7 @@
    "utvalg": false,
    "verdi_per_aksje": null,
    "verdi_mot_kurs": null,
-   "kursendring_1aar": 0.387,
+   "kursendring_1aar": 0.4227,
    "kurs_1aar": [
     78.3,
     79.2,
@@ -11021,7 +11022,7 @@
     110.0,
     113.8,
     108.0,
-    108.6
+    111.4
    ]
   },
   {
@@ -11034,14 +11035,14 @@
    "sektor_kode": "40",
    "bransje": "Detaljhandel",
    "bransje_kode": "404010",
-   "kurs": 151.2,
-   "markedsverdi_mrd": 6.15,
-   "ev_omsetning": 2.092,
-   "ev_ebitda": 8.693,
-   "ev_ebit": 20.95,
-   "p_e": 26.81,
+   "kurs": 152.6,
+   "markedsverdi_mrd": 6.2,
+   "ev_omsetning": 2.106,
+   "ev_ebitda": 8.753,
+   "ev_ebit": 21.09,
+   "p_e": 27.06,
    "pris_bok": null,
-   "utbytte": 0.0496,
+   "utbytte": 0.04915,
    "ebitda_margin": 0.2406,
    "ebit_margin": 0.09984,
    "vekst": 0.04217,
@@ -11054,7 +11055,7 @@
    "utvalg": false,
    "verdi_per_aksje": null,
    "verdi_mot_kurs": null,
-   "kursendring_1aar": 0.142,
+   "kursendring_1aar": 0.1526,
    "kurs_1aar": [
     132.4,
     135.4,
@@ -11107,7 +11108,7 @@
     150.8,
     154.2,
     152.4,
-    151.2
+    152.6
    ]
   },
   {
@@ -11120,8 +11121,8 @@
    "sektor_kode": "45",
    "bransje": "Matprodusenter",
    "bransje_kode": "451020",
-   "kurs": 0.7,
-   "markedsverdi_mrd": 0.66,
+   "kurs": 0.71,
+   "markedsverdi_mrd": 0.67,
    "ev_omsetning": null,
    "ev_ebitda": null,
    "ev_ebit": null,
@@ -11140,7 +11141,7 @@
    "utvalg": false,
    "verdi_per_aksje": null,
    "verdi_mot_kurs": null,
-   "kursendring_1aar": -0.8409,
+   "kursendring_1aar": -0.8386,
    "kurs_1aar": [
     4.4,
     4.62,
@@ -11193,7 +11194,7 @@
     0.8,
     0.75,
     0.68,
-    0.7
+    0.71
    ]
   },
   {
@@ -11206,14 +11207,14 @@
    "sektor_kode": "50",
    "bransje": "Elektronikk og elektrisk utstyr",
    "bransje_kode": "502020",
-   "kurs": 94.0,
-   "markedsverdi_mrd": 20.56,
-   "ev_omsetning": 1.841,
-   "ev_ebitda": 15.58,
-   "ev_ebit": 19.37,
-   "p_e": 25.39,
+   "kurs": 93.25,
+   "markedsverdi_mrd": 20.39,
+   "ev_omsetning": 1.834,
+   "ev_ebitda": 15.52,
+   "ev_ebit": 19.3,
+   "p_e": 25.29,
    "pris_bok": null,
-   "utbytte": 0.003109,
+   "utbytte": 0.003121,
    "ebitda_margin": 0.1181,
    "ebit_margin": 0.09504,
    "vekst": 0.1408,
@@ -11224,9 +11225,9 @@
    "engangs": null,
    "status": "verdsatt",
    "utvalg": true,
-   "verdi_per_aksje": 61.4992,
-   "verdi_mot_kurs": -0.3458,
-   "kursendring_1aar": 0.3267,
+   "verdi_per_aksje": 61.2423,
+   "verdi_mot_kurs": -0.3432,
+   "kursendring_1aar": 0.3162,
    "kurs_1aar": [
     70.85,
     72.7,
@@ -11279,7 +11280,7 @@
     92.0,
     87.75,
     93.25,
-    94.0
+    93.25
    ]
   },
   {
@@ -11292,7 +11293,7 @@
    "sektor_kode": "45",
    "bransje": "Matprodusenter",
    "bransje_kode": "451020",
-   "kurs": 1.03,
+   "kurs": 1.04,
    "markedsverdi_mrd": 0.17,
    "ev_omsetning": null,
    "ev_ebitda": null,
@@ -11312,7 +11313,7 @@
    "utvalg": false,
    "verdi_per_aksje": null,
    "verdi_mot_kurs": null,
-   "kursendring_1aar": -0.8856,
+   "kursendring_1aar": -0.8844,
    "kurs_1aar": [
     9.0,
     8.8,
@@ -11365,7 +11366,7 @@
     1.71,
     1.7,
     1.6,
-    1.03
+    1.04
    ]
   },
   {
@@ -11378,12 +11379,12 @@
    "sektor_kode": "50",
    "bransje": "Transport",
    "bransje_kode": "502060",
-   "kurs": 62.52,
-   "markedsverdi_mrd": 54.99,
-   "ev_omsetning": 1.936,
-   "ev_ebitda": 13.98,
-   "ev_ebit": 17.01,
-   "p_e": 24.58,
+   "kurs": 63.98,
+   "markedsverdi_mrd": 56.28,
+   "ev_omsetning": 1.983,
+   "ev_ebitda": 14.32,
+   "ev_ebit": 17.42,
+   "p_e": 25.16,
    "pris_bok": null,
    "utbytte": 0.0,
    "ebitda_margin": 0.1384,
@@ -11397,7 +11398,7 @@
    "status": "verdsatt",
    "utvalg": true,
    "verdi_per_aksje": 52.3982,
-   "verdi_mot_kurs": -0.1619,
+   "verdi_mot_kurs": -0.181,
    "kursendring_1aar": null,
    "kurs_1aar": [
     67.0,
@@ -11435,7 +11436,7 @@
     61.2,
     62.72,
     60.32,
-    62.52
+    63.98
    ]
   },
   {
@@ -11448,12 +11449,12 @@
    "sektor_kode": "40",
    "bransje": "Bil og bildeler",
    "bransje_kode": "401010",
-   "kurs": 2.1,
-   "markedsverdi_mrd": 2.0,
-   "ev_omsetning": 0.4145,
-   "ev_ebitda": 6.903,
-   "ev_ebit": 21.72,
-   "p_e": 937.7,
+   "kurs": 2.13,
+   "markedsverdi_mrd": 2.03,
+   "ev_omsetning": 0.4194,
+   "ev_ebitda": 6.984,
+   "ev_ebit": 21.98,
+   "p_e": 955.1,
    "pris_bok": null,
    "utbytte": null,
    "ebitda_margin": 0.06004,
@@ -11468,7 +11469,7 @@
    "utvalg": true,
    "verdi_per_aksje": null,
    "verdi_mot_kurs": null,
-   "kursendring_1aar": 0.004785,
+   "kursendring_1aar": 0.01914,
    "kurs_1aar": [
     2.09,
     2.08,
@@ -11521,7 +11522,7 @@
     1.97,
     2.0,
     2.12,
-    2.1
+    2.13
    ]
   },
   {
@@ -11534,14 +11535,14 @@
    "sektor_kode": "50",
    "bransje": "Generell industri",
    "bransje_kode": "502030",
-   "kurs": 395.3,
-   "markedsverdi_mrd": 347.71,
-   "ev_omsetning": 8.783,
-   "ev_ebitda": 43.63,
-   "ev_ebit": 53.19,
-   "p_e": 48.82,
+   "kurs": 396.9,
+   "markedsverdi_mrd": 349.12,
+   "ev_omsetning": 8.818,
+   "ev_ebitda": 43.8,
+   "ev_ebit": 53.41,
+   "p_e": 49.01,
    "pris_bok": null,
-   "utbytte": 0.01113,
+   "utbytte": 0.01109,
    "ebitda_margin": 0.2013,
    "ebit_margin": 0.1651,
    "vekst": 0.2805,
@@ -11553,8 +11554,8 @@
    "status": "verdsatt",
    "utvalg": true,
    "verdi_per_aksje": 177.4341,
-   "verdi_mot_kurs": -0.5511,
-   "kursendring_1aar": 0.8709,
+   "verdi_mot_kurs": -0.553,
+   "kursendring_1aar": 0.8785,
    "kurs_1aar": [
     211.29,
     210.47,
@@ -11607,7 +11608,7 @@
     366.6,
     385.0,
     400.5,
-    395.3
+    396.9
    ]
   },
   {
@@ -11620,9 +11621,9 @@
    "sektor_kode": "40",
    "bransje": "Detaljhandel",
    "bransje_kode": "404010",
-   "kurs": 6.88,
+   "kurs": 6.9,
    "markedsverdi_mrd": 1.21,
-   "ev_omsetning": 0.1072,
+   "ev_omsetning": 0.1074,
    "ev_ebitda": null,
    "ev_ebit": null,
    "p_e": null,
@@ -11640,7 +11641,7 @@
    "utvalg": false,
    "verdi_per_aksje": null,
    "verdi_mot_kurs": null,
-   "kursendring_1aar": -0.4314,
+   "kursendring_1aar": -0.4298,
    "kurs_1aar": [
     12.1,
     13.5,
@@ -11693,7 +11694,7 @@
     6.84,
     7.1,
     6.72,
-    6.88
+    6.9
    ]
   },
   {
@@ -11792,9 +11793,9 @@
    "sektor_kode": "20",
    "bransje": "Legemidler og bioteknologi",
    "bransje_kode": "201030",
-   "kurs": 0.2885,
-   "markedsverdi_mrd": 0.12,
-   "ev_omsetning": 1926.0,
+   "kurs": 0.3,
+   "markedsverdi_mrd": 0.13,
+   "ev_omsetning": 1970.0,
    "ev_ebitda": null,
    "ev_ebit": null,
    "p_e": null,
@@ -11812,7 +11813,7 @@
    "utvalg": false,
    "verdi_per_aksje": null,
    "verdi_mot_kurs": null,
-   "kursendring_1aar": -0.7862,
+   "kursendring_1aar": -0.7776,
    "kurs_1aar": [
     1.35,
     1.14,
@@ -11865,7 +11866,7 @@
     0.32,
     0.35,
     0.31,
-    0.29
+    0.3
    ]
   },
   {
@@ -11878,12 +11879,12 @@
    "sektor_kode": "10",
    "bransje": "Programvare og IT-tjenester",
    "bransje_kode": "101010",
-   "kurs": 22.8,
-   "markedsverdi_mrd": 6.5,
-   "ev_omsetning": 1.149,
-   "ev_ebitda": 11.33,
-   "ev_ebit": 25.6,
-   "p_e": 76.77,
+   "kurs": 22.96,
+   "markedsverdi_mrd": 6.54,
+   "ev_omsetning": 1.155,
+   "ev_ebitda": 11.39,
+   "ev_ebit": 25.75,
+   "p_e": 77.31,
    "pris_bok": null,
    "utbytte": null,
    "ebitda_margin": 0.1014,
@@ -11898,7 +11899,7 @@
    "utvalg": false,
    "verdi_per_aksje": null,
    "verdi_mot_kurs": null,
-   "kursendring_1aar": -0.3122,
+   "kursendring_1aar": -0.3074,
    "kurs_1aar": [
     33.15,
     33.9,
@@ -11951,7 +11952,7 @@
     24.38,
     25.32,
     25.46,
-    22.8
+    22.96
    ]
   },
   {
@@ -11964,8 +11965,8 @@
    "sektor_kode": "10",
    "bransje": "Maskinvare og utstyr",
    "bransje_kode": "101020",
-   "kurs": 0.363,
-   "markedsverdi_mrd": 0.25,
+   "kurs": 0.402,
+   "markedsverdi_mrd": 0.28,
    "ev_omsetning": null,
    "ev_ebitda": null,
    "ev_ebit": null,
@@ -11984,7 +11985,7 @@
    "utvalg": false,
    "verdi_per_aksje": null,
    "verdi_mot_kurs": null,
-   "kursendring_1aar": -0.5485,
+   "kursendring_1aar": -0.5,
    "kurs_1aar": [
     0.8,
     0.83,
@@ -12037,7 +12038,7 @@
     0.48,
     0.4,
     0.36,
-    0.36
+    0.4
    ]
   },
   {
@@ -12050,14 +12051,14 @@
    "sektor_kode": "45",
    "bransje": "Matprodusenter",
    "bransje_kode": "451020",
-   "kurs": 42.94,
-   "markedsverdi_mrd": 25.58,
-   "ev_omsetning": 0.8681,
-   "ev_ebitda": 13.9,
-   "ev_ebit": 28.17,
-   "p_e": 69.91,
+   "kurs": 43.66,
+   "markedsverdi_mrd": 26.01,
+   "ev_omsetning": 0.8806,
+   "ev_ebitda": 14.1,
+   "ev_ebit": 28.57,
+   "p_e": 71.08,
    "pris_bok": null,
-   "utbytte": 0.05856,
+   "utbytte": 0.0576,
    "ebitda_margin": 0.06245,
    "ebit_margin": 0.03082,
    "vekst": 0.1041,
@@ -12070,7 +12071,7 @@
    "utvalg": true,
    "verdi_per_aksje": null,
    "verdi_mot_kurs": null,
-   "kursendring_1aar": -0.1412,
+   "kursendring_1aar": -0.1268,
    "kurs_1aar": [
     50.0,
     50.75,
@@ -12123,7 +12124,7 @@
     43.32,
     45.38,
     42.94,
-    42.94
+    43.66
    ]
   },
   {
@@ -12222,8 +12223,8 @@
    "sektor_kode": "20",
    "bransje": "Legemidler og bioteknologi",
    "bransje_kode": "201030",
-   "kurs": 9.0,
-   "markedsverdi_mrd": 0.69,
+   "kurs": 8.68,
+   "markedsverdi_mrd": 0.67,
    "ev_omsetning": null,
    "ev_ebitda": null,
    "ev_ebit": null,
@@ -12242,7 +12243,7 @@
    "utvalg": false,
    "verdi_per_aksje": null,
    "verdi_mot_kurs": null,
-   "kursendring_1aar": -0.06445,
+   "kursendring_1aar": -0.09771,
    "kurs_1aar": [
     9.62,
     9.88,
@@ -12295,7 +12296,7 @@
     7.9,
     8.1,
     8.44,
-    9.0
+    8.68
    ]
   },
   {
@@ -12394,8 +12395,8 @@
    "sektor_kode": "35",
    "bransje": "Eiendomsinvestering og -tjenester",
    "bransje_kode": "351010",
-   "kurs": 15.58,
-   "markedsverdi_mrd": 1.58,
+   "kurs": 15.54,
+   "markedsverdi_mrd": 1.57,
    "ev_omsetning": null,
    "ev_ebitda": null,
    "ev_ebit": null,
@@ -12445,7 +12446,7 @@
     14.84,
     15.24,
     15.54,
-    15.58
+    15.54
    ]
   },
   {
@@ -12458,14 +12459,14 @@
    "sektor_kode": "20",
    "bransje": "Medisinsk utstyr og tjenester",
    "bransje_kode": "201020",
-   "kurs": 343.0,
-   "markedsverdi_mrd": 6.29,
-   "ev_omsetning": 8.756,
-   "ev_ebitda": 27.72,
-   "ev_ebit": 31.23,
-   "p_e": 39.51,
+   "kurs": 345.0,
+   "markedsverdi_mrd": 6.33,
+   "ev_omsetning": 8.808,
+   "ev_ebitda": 27.89,
+   "ev_ebit": 31.42,
+   "p_e": 39.74,
    "pris_bok": null,
-   "utbytte": 0.0174,
+   "utbytte": 0.0173,
    "ebitda_margin": 0.3159,
    "ebit_margin": 0.2804,
    "vekst": 0.2438,
@@ -12478,7 +12479,7 @@
    "utvalg": false,
    "verdi_per_aksje": null,
    "verdi_mot_kurs": null,
-   "kursendring_1aar": 0.3042,
+   "kursendring_1aar": 0.3118,
    "kurs_1aar": [
     263.0,
     259.0,
@@ -12531,7 +12532,7 @@
     344.0,
     356.0,
     344.0,
-    343.0
+    345.0
    ]
   },
   {
@@ -12544,13 +12545,13 @@
    "sektor_kode": "30",
    "bransje": "Banker",
    "bransje_kode": "301010",
-   "kurs": 189.0,
-   "markedsverdi_mrd": 0.52,
+   "kurs": 191.0,
+   "markedsverdi_mrd": 0.53,
    "ev_omsetning": null,
    "ev_ebitda": null,
    "ev_ebit": null,
-   "p_e": 16.6,
-   "pris_bok": 1.091,
+   "p_e": 16.77,
+   "pris_bok": 1.103,
    "utbytte": null,
    "ebitda_margin": null,
    "ebit_margin": null,
@@ -12564,7 +12565,7 @@
    "utvalg": false,
    "verdi_per_aksje": null,
    "verdi_mot_kurs": null,
-   "kursendring_1aar": -0.05006,
+   "kursendring_1aar": -0.04001,
    "kurs_1aar": [
     198.96,
     201.0,
@@ -12617,7 +12618,7 @@
     187.0,
     186.1,
     187.0,
-    189.0
+    191.0
    ]
   },
   {
@@ -12630,14 +12631,14 @@
    "sektor_kode": "60",
    "bransje": "Alternativ energi",
    "bransje_kode": "601020",
-   "kurs": 20.75,
-   "markedsverdi_mrd": 1.5,
-   "ev_omsetning": 13.75,
+   "kurs": 21.0,
+   "markedsverdi_mrd": 1.52,
+   "ev_omsetning": 13.93,
    "ev_ebitda": null,
    "ev_ebit": null,
-   "p_e": 74.7,
+   "p_e": 75.6,
    "pris_bok": null,
-   "utbytte": 0.02391,
+   "utbytte": 0.02363,
    "ebitda_margin": -0.01535,
    "ebit_margin": -0.03071,
    "vekst": 41.48,
@@ -12652,7 +12653,7 @@
    "utvalg": false,
    "verdi_per_aksje": null,
    "verdi_mot_kurs": null,
-   "kursendring_1aar": 0.04587,
+   "kursendring_1aar": 0.05847,
    "kurs_1aar": [
     19.84,
     19.62,
@@ -12705,7 +12706,7 @@
     20.2,
     20.45,
     20.7,
-    20.75
+    21.0
    ]
   },
   {
@@ -12718,14 +12719,14 @@
    "sektor_kode": "30",
    "bransje": "Banker",
    "bransje_kode": "301010",
-   "kurs": 217.3,
-   "markedsverdi_mrd": 31.34,
+   "kurs": 219.5,
+   "markedsverdi_mrd": 31.66,
    "ev_omsetning": null,
    "ev_ebitda": null,
    "ev_ebit": null,
-   "p_e": 12.33,
-   "pris_bok": 1.607,
-   "utbytte": 0.05753,
+   "p_e": 12.46,
+   "pris_bok": 1.624,
+   "utbytte": 0.05696,
    "ebitda_margin": null,
    "ebit_margin": null,
    "vekst": null,
@@ -12737,8 +12738,8 @@
    "status": "verdsatt",
    "utvalg": true,
    "verdi_per_aksje": 201.2441,
-   "verdi_mot_kurs": -0.07389,
-   "kursendring_1aar": 0.07521,
+   "verdi_mot_kurs": -0.08317,
+   "kursendring_1aar": 0.0861,
    "kurs_1aar": [
     202.1,
     206.05,
@@ -12791,7 +12792,7 @@
     218.25,
     222.8,
     216.05,
-    217.3
+    219.5
    ]
   },
   {
@@ -12804,14 +12805,14 @@
    "sektor_kode": "30",
    "bransje": "Banker",
    "bransje_kode": "301010",
-   "kurs": 110.28,
-   "markedsverdi_mrd": 5.49,
+   "kurs": 113.1,
+   "markedsverdi_mrd": 5.63,
    "ev_omsetning": null,
    "ev_ebitda": null,
    "ev_ebit": null,
-   "p_e": 11.9,
-   "pris_bok": 1.294,
-   "utbytte": 0.05663,
+   "p_e": 12.21,
+   "pris_bok": 1.327,
+   "utbytte": 0.05522,
    "ebitda_margin": null,
    "ebit_margin": null,
    "vekst": null,
@@ -12824,7 +12825,7 @@
    "utvalg": false,
    "verdi_per_aksje": null,
    "verdi_mot_kurs": null,
-   "kursendring_1aar": -0.009164,
+   "kursendring_1aar": 0.01617,
    "kurs_1aar": [
     111.3,
     117.0,
@@ -12877,7 +12878,7 @@
     110.76,
     111.14,
     108.1,
-    110.28
+    113.1
    ]
   },
   {
@@ -12890,14 +12891,14 @@
    "sektor_kode": "50",
    "bransje": "Bygg og byggematerialer",
    "bransje_kode": "501010",
-   "kurs": 30.7,
-   "markedsverdi_mrd": 5.51,
-   "ev_omsetning": 0.737,
-   "ev_ebitda": 3.272,
-   "ev_ebit": 8.937,
-   "p_e": 19.37,
+   "kurs": 30.85,
+   "markedsverdi_mrd": 5.54,
+   "ev_omsetning": 0.7397,
+   "ev_ebitda": 3.284,
+   "ev_ebit": 8.97,
+   "p_e": 19.46,
    "pris_bok": null,
-   "utbytte": 0.04064,
+   "utbytte": 0.04044,
    "ebitda_margin": 0.2253,
    "ebit_margin": 0.08246,
    "vekst": 0.3795,
@@ -12910,7 +12911,7 @@
    "utvalg": false,
    "verdi_per_aksje": null,
    "verdi_mot_kurs": null,
-   "kursendring_1aar": 0.6868,
+   "kursendring_1aar": 0.6951,
    "kurs_1aar": [
     18.2,
     18.78,
@@ -12963,7 +12964,7 @@
     29.2,
     30.65,
     30.0,
-    30.7
+    30.85
    ]
   },
   {
@@ -12976,14 +12977,14 @@
    "sektor_kode": "45",
    "bransje": "Matprodusenter",
    "bransje_kode": "451020",
-   "kurs": 217.8,
-   "markedsverdi_mrd": 114.84,
-   "ev_omsetning": 2.241,
-   "ev_ebitda": 9.002,
-   "ev_ebit": 12.89,
-   "p_e": 15.25,
+   "kurs": 221.8,
+   "markedsverdi_mrd": 116.95,
+   "ev_omsetning": 2.278,
+   "ev_ebitda": 9.154,
+   "ev_ebit": 13.11,
+   "p_e": 15.59,
    "pris_bok": null,
-   "utbytte": 0.02757,
+   "utbytte": 0.02696,
    "ebitda_margin": 0.2489,
    "ebit_margin": 0.1738,
    "vekst": 0.02197,
@@ -12994,9 +12995,9 @@
    "engangs": null,
    "status": "verdsatt",
    "utvalg": true,
-   "verdi_per_aksje": 206.4807,
-   "verdi_mot_kurs": -0.05197,
-   "kursendring_1aar": -0.1052,
+   "verdi_per_aksje": 205.6182,
+   "verdi_mot_kurs": -0.07296,
+   "kursendring_1aar": -0.08874,
    "kurs_1aar": [
     243.4,
     243.2,
@@ -13049,7 +13050,7 @@
     223.8,
     233.8,
     222.0,
-    217.8
+    221.8
    ]
   },
   {
@@ -13062,14 +13063,14 @@
    "sektor_kode": "50",
    "bransje": "Transport",
    "bransje_kode": "502060",
-   "kurs": 22.4,
-   "markedsverdi_mrd": 10.93,
-   "ev_omsetning": 2.428,
-   "ev_ebitda": 3.649,
-   "ev_ebit": 4.802,
-   "p_e": 4.633,
+   "kurs": 22.74,
+   "markedsverdi_mrd": 11.1,
+   "ev_omsetning": 2.466,
+   "ev_ebitda": 3.706,
+   "ev_ebit": 4.877,
+   "p_e": 4.715,
    "pris_bok": null,
-   "utbytte": 0.1091,
+   "utbytte": 0.1072,
    "ebitda_margin": 0.6654,
    "ebit_margin": 0.5056,
    "vekst": -0.04263,
@@ -13082,7 +13083,7 @@
    "utvalg": true,
    "verdi_per_aksje": null,
    "verdi_mot_kurs": null,
-   "kursendring_1aar": 0.3188,
+   "kursendring_1aar": 0.3388,
    "kurs_1aar": [
     16.98,
     17.64,
@@ -13135,7 +13136,7 @@
     22.79,
     23.13,
     21.78,
-    22.4
+    22.74
    ]
   },
   {
@@ -13234,14 +13235,14 @@
    "sektor_kode": "50",
    "bransje": "Bygg og byggematerialer",
    "bransje_kode": "501010",
-   "kurs": 136.4,
-   "markedsverdi_mrd": 3.77,
-   "ev_omsetning": 0.7849,
-   "ev_ebitda": 8.04,
-   "ev_ebit": 13.34,
-   "p_e": 14.92,
+   "kurs": 135.4,
+   "markedsverdi_mrd": 3.75,
+   "ev_omsetning": 0.7807,
+   "ev_ebitda": 7.997,
+   "ev_ebit": 13.27,
+   "p_e": 14.81,
    "pris_bok": null,
-   "utbytte": 0.07339,
+   "utbytte": 0.07393,
    "ebitda_margin": 0.09763,
    "ebit_margin": 0.05884,
    "vekst": 0.0434,
@@ -13254,7 +13255,7 @@
    "utvalg": false,
    "verdi_per_aksje": null,
    "verdi_mot_kurs": null,
-   "kursendring_1aar": -0.2315,
+   "kursendring_1aar": -0.2372,
    "kurs_1aar": [
     177.5,
     177.0,
@@ -13307,7 +13308,7 @@
     133.0,
     134.4,
     134.2,
-    136.4
+    135.4
    ]
   },
   {
@@ -13320,8 +13321,8 @@
    "sektor_kode": "50",
    "bransje": "Maskiner og industriutstyr",
    "bransje_kode": "502040",
-   "kurs": 6.8,
-   "markedsverdi_mrd": 0.24,
+   "kurs": 6.6,
+   "markedsverdi_mrd": 0.23,
    "ev_omsetning": null,
    "ev_ebitda": null,
    "ev_ebit": null,
@@ -13340,7 +13341,7 @@
    "utvalg": false,
    "verdi_per_aksje": null,
    "verdi_mot_kurs": null,
-   "kursendring_1aar": -0.01449,
+   "kursendring_1aar": -0.04348,
    "kurs_1aar": [
     6.9,
     6.8,
@@ -13393,7 +13394,7 @@
     7.15,
     6.6,
     6.8,
-    6.8
+    6.6
    ]
   },
   {
@@ -13408,7 +13409,7 @@
    "bransje_kode": "151010",
    "kurs": 39.9,
    "markedsverdi_mrd": 4.45,
-   "ev_omsetning": 20.67,
+   "ev_omsetning": 20.76,
    "ev_ebitda": null,
    "ev_ebit": null,
    "p_e": null,
@@ -13492,14 +13493,14 @@
    "sektor_kode": "40",
    "bransje": "Reise og fritid",
    "bransje_kode": "405010",
-   "kurs": 14.155,
-   "markedsverdi_mrd": 14.94,
-   "ev_omsetning": 0.5444,
-   "ev_ebitda": 3.087,
-   "ev_ebit": 10.9,
-   "p_e": 16.5,
+   "kurs": 14.255,
+   "markedsverdi_mrd": 15.04,
+   "ev_omsetning": 0.5471,
+   "ev_ebitda": 3.102,
+   "ev_ebit": 10.96,
+   "p_e": 16.62,
    "pris_bok": null,
-   "utbytte": 0.0563,
+   "utbytte": 0.05591,
    "ebitda_margin": 0.1764,
    "ebit_margin": 0.04993,
    "vekst": 0.06595,
@@ -13511,8 +13512,8 @@
    "status": "verdsatt",
    "utvalg": true,
    "verdi_per_aksje": 3.6535,
-   "verdi_mot_kurs": -0.7419,
-   "kursendring_1aar": -0.1801,
+   "verdi_mot_kurs": -0.7437,
+   "kursendring_1aar": -0.1743,
    "kurs_1aar": [
     17.27,
     17.45,
@@ -13565,7 +13566,7 @@
     13.09,
     13.4,
     14.51,
-    14.15
+    14.26
    ]
   },
   {
@@ -13578,11 +13579,11 @@
    "sektor_kode": "20",
    "bransje": "Legemidler og bioteknologi",
    "bransje_kode": "201030",
-   "kurs": 10.6,
+   "kurs": 10.5,
    "markedsverdi_mrd": 0.25,
-   "ev_omsetning": 0.6868,
-   "ev_ebitda": 23.43,
-   "ev_ebit": 31.3,
+   "ev_omsetning": 0.6825,
+   "ev_ebitda": 23.28,
+   "ev_ebit": 31.11,
    "p_e": null,
    "pris_bok": null,
    "utbytte": null,
@@ -13598,7 +13599,7 @@
    "utvalg": false,
    "verdi_per_aksje": null,
    "verdi_mot_kurs": null,
-   "kursendring_1aar": -0.5691,
+   "kursendring_1aar": -0.5732,
    "kurs_1aar": [
     24.6,
     23.8,
@@ -13651,7 +13652,7 @@
     10.4,
     10.3,
     10.55,
-    10.6
+    10.5
    ]
   },
   {
@@ -13664,7 +13665,7 @@
    "sektor_kode": "30",
    "bransje": "Investeringsbank og megling",
    "bransje_kode": "302020",
-   "kurs": 0.4,
+   "kurs": 0.4025,
    "markedsverdi_mrd": 0.15,
    "ev_omsetning": null,
    "ev_ebitda": null,
@@ -13684,7 +13685,7 @@
    "utvalg": false,
    "verdi_per_aksje": null,
    "verdi_mot_kurs": null,
-   "kursendring_1aar": 0.0,
+   "kursendring_1aar": 0.00625,
    "kurs_1aar": [
     0.4,
     0.41,
@@ -13750,8 +13751,8 @@
    "sektor_kode": "45",
    "bransje": "Matprodusenter",
    "bransje_kode": "451020",
-   "kurs": 19.5,
-   "markedsverdi_mrd": 1.55,
+   "kurs": 20.1,
+   "markedsverdi_mrd": 1.59,
    "ev_omsetning": null,
    "ev_ebitda": null,
    "ev_ebit": null,
@@ -13770,7 +13771,7 @@
    "utvalg": false,
    "verdi_per_aksje": null,
    "verdi_mot_kurs": null,
-   "kursendring_1aar": 0.5,
+   "kursendring_1aar": 0.5462,
    "kurs_1aar": [
     13.0,
     13.9,
@@ -13823,7 +13824,7 @@
     18.9,
     21.6,
     21.0,
-    19.5
+    20.1
    ]
   },
   {
@@ -13836,9 +13837,9 @@
    "sektor_kode": "60",
    "bransje": "Alternativ energi",
    "bransje_kode": "601020",
-   "kurs": 1.77,
-   "markedsverdi_mrd": 3.25,
-   "ev_omsetning": 3.207,
+   "kurs": 1.736,
+   "markedsverdi_mrd": 3.19,
+   "ev_omsetning": 3.123,
    "ev_ebitda": null,
    "ev_ebit": null,
    "p_e": null,
@@ -13855,8 +13856,8 @@
    "status": "verdsatt",
    "utvalg": true,
    "verdi_per_aksje": 0.3513,
-   "verdi_mot_kurs": -0.8016,
-   "kursendring_1aar": -0.2196,
+   "verdi_mot_kurs": -0.7977,
+   "kursendring_1aar": -0.2346,
    "kurs_1aar": [
     2.27,
     2.23,
@@ -13909,7 +13910,7 @@
     1.75,
     2.0,
     1.85,
-    1.77
+    1.74
    ]
   },
   {
@@ -13922,14 +13923,14 @@
    "sektor_kode": "55",
    "bransje": "Industrimetaller og gruvedrift",
    "bransje_kode": "551020",
-   "kurs": 66.2,
-   "markedsverdi_mrd": 130.98,
-   "ev_omsetning": 0.7107,
-   "ev_ebitda": 5.189,
-   "ev_ebit": 8.404,
-   "p_e": 10.12,
+   "kurs": 66.56,
+   "markedsverdi_mrd": 131.69,
+   "ev_omsetning": 0.7142,
+   "ev_ebitda": 5.215,
+   "ev_ebit": 8.445,
+   "p_e": 10.17,
    "pris_bok": null,
-   "utbytte": 0.03498,
+   "utbytte": 0.03479,
    "ebitda_margin": 0.137,
    "ebit_margin": 0.08457,
    "vekst": 0.02129,
@@ -13941,8 +13942,8 @@
    "status": "verdsatt",
    "utvalg": true,
    "verdi_per_aksje": 61.4522,
-   "verdi_mot_kurs": -0.07172,
-   "kursendring_1aar": -0.146,
+   "verdi_mot_kurs": -0.07674,
+   "kursendring_1aar": -0.1414,
    "kurs_1aar": [
     77.52,
     78.2,
@@ -13995,7 +13996,7 @@
     66.98,
     65.42,
     63.26,
-    66.2
+    66.56
    ]
   },
   {
@@ -14008,7 +14009,7 @@
    "sektor_kode": "30",
    "bransje": "Banker",
    "bransje_kode": "301010",
-   "kurs": 100.0,
+   "kurs": 97.93,
    "markedsverdi_mrd": 0.11,
    "ev_omsetning": null,
    "ev_ebitda": null,
@@ -14028,7 +14029,7 @@
    "utvalg": false,
    "verdi_per_aksje": null,
    "verdi_mot_kurs": null,
-   "kursendring_1aar": -0.0478,
+   "kursendring_1aar": -0.06751,
    "kurs_1aar": [
     105.02,
     105.0,
@@ -14081,7 +14082,7 @@
     104.96,
     104.0,
     104.8,
-    100.0
+    97.93
    ]
   },
   {
@@ -14094,14 +14095,14 @@
    "sektor_kode": "50",
    "bransje": "Maskiner og industriutstyr",
    "bransje_kode": "502040",
-   "kurs": 22.6,
-   "markedsverdi_mrd": 2.43,
-   "ev_omsetning": 4.031,
+   "kurs": 23.2,
+   "markedsverdi_mrd": 2.49,
+   "ev_omsetning": 4.144,
    "ev_ebitda": null,
    "ev_ebit": null,
    "p_e": null,
    "pris_bok": null,
-   "utbytte": 0.002629,
+   "utbytte": 0.002561,
    "ebitda_margin": -0.02141,
    "ebit_margin": -0.05378,
    "vekst": -0.08407,
@@ -14114,7 +14115,7 @@
    "utvalg": false,
    "verdi_per_aksje": null,
    "verdi_mot_kurs": null,
-   "kursendring_1aar": 0.808,
+   "kursendring_1aar": 0.856,
    "kurs_1aar": [
     12.5,
     12.8,
@@ -14167,7 +14168,7 @@
     21.7,
     21.9,
     22.5,
-    22.6
+    23.2
    ]
   },
   {
@@ -14180,8 +14181,8 @@
    "sektor_kode": "45",
    "bransje": "Matprodusenter",
    "bransje_kode": "451020",
-   "kurs": 93.0,
-   "markedsverdi_mrd": 1.97,
+   "kurs": 94.4,
+   "markedsverdi_mrd": 2.0,
    "ev_omsetning": null,
    "ev_ebitda": null,
    "ev_ebit": null,
@@ -14200,7 +14201,7 @@
    "utvalg": false,
    "verdi_per_aksje": null,
    "verdi_mot_kurs": null,
-   "kursendring_1aar": 0.05442,
+   "kursendring_1aar": 0.07029,
    "kurs_1aar": [
     88.2,
     88.8,
@@ -14253,7 +14254,7 @@
     93.2,
     94.0,
     95.6,
-    93.0
+    94.4
    ]
   },
   {
@@ -14266,12 +14267,12 @@
    "sektor_kode": "10",
    "bransje": "Maskinvare og utstyr",
    "bransje_kode": "101020",
-   "kurs": 192.9,
-   "markedsverdi_mrd": 38.54,
-   "ev_omsetning": 5.583,
-   "ev_ebitda": 56.26,
-   "ev_ebit": 160.7,
-   "p_e": 236.4,
+   "kurs": 190.5,
+   "markedsverdi_mrd": 38.06,
+   "ev_omsetning": 5.526,
+   "ev_ebitda": 55.68,
+   "ev_ebit": 159.1,
+   "p_e": 234.0,
    "pris_bok": null,
    "utbytte": null,
    "ebitda_margin": 0.09923,
@@ -14286,7 +14287,7 @@
    "utvalg": true,
    "verdi_per_aksje": null,
    "verdi_mot_kurs": null,
-   "kursendring_1aar": 0.5012,
+   "kursendring_1aar": 0.4825,
    "kurs_1aar": [
     128.5,
     133.3,
@@ -14339,7 +14340,7 @@
     175.0,
     181.5,
     186.8,
-    192.9
+    190.5
    ]
   },
   {
@@ -14438,8 +14439,8 @@
    "sektor_kode": "45",
    "bransje": "Matprodusenter",
    "bransje_kode": "451020",
-   "kurs": 24.6,
-   "markedsverdi_mrd": 1.34,
+   "kurs": 25.0,
+   "markedsverdi_mrd": 1.36,
    "ev_omsetning": null,
    "ev_ebitda": null,
    "ev_ebit": null,
@@ -14458,7 +14459,7 @@
    "utvalg": false,
    "verdi_per_aksje": null,
    "verdi_mot_kurs": null,
-   "kursendring_1aar": 0.23,
+   "kursendring_1aar": 0.25,
    "kurs_1aar": [
     20.0,
     20.0,
@@ -14511,7 +14512,7 @@
     26.8,
     25.2,
     24.4,
-    24.6
+    25.0
    ]
   },
   {
@@ -14524,8 +14525,8 @@
    "sektor_kode": "60",
    "bransje": "Olje, gass og kull",
    "bransje_kode": "601010",
-   "kurs": 6.66,
-   "markedsverdi_mrd": 2.72,
+   "kurs": 6.6,
+   "markedsverdi_mrd": 2.7,
    "ev_omsetning": null,
    "ev_ebitda": null,
    "ev_ebit": null,
@@ -14544,7 +14545,7 @@
    "utvalg": false,
    "verdi_per_aksje": null,
    "verdi_mot_kurs": null,
-   "kursendring_1aar": -0.2309,
+   "kursendring_1aar": -0.2379,
    "kurs_1aar": [
     8.66,
     8.63,
@@ -14597,7 +14598,7 @@
     6.82,
     6.92,
     6.58,
-    6.66
+    6.6
    ]
   },
   {
@@ -14610,7 +14611,7 @@
    "sektor_kode": "55",
    "bransje": "Industrimetaller og gruvedrift",
    "bransje_kode": "551020",
-   "kurs": 0.24,
+   "kurs": 0.228,
    "markedsverdi_mrd": 0.03,
    "ev_omsetning": null,
    "ev_ebitda": null,
@@ -14630,7 +14631,7 @@
    "utvalg": false,
    "verdi_per_aksje": null,
    "verdi_mot_kurs": null,
-   "kursendring_1aar": -0.9864,
+   "kursendring_1aar": -0.9871,
    "kurs_1aar": [
     17.62,
     18.24,
@@ -14683,7 +14684,7 @@
     0.3,
     0.22,
     0.28,
-    0.24
+    0.23
    ]
   },
   {
@@ -14696,14 +14697,14 @@
    "sektor_kode": "30",
    "bransje": "Banker",
    "bransje_kode": "301010",
-   "kurs": 183.8,
-   "markedsverdi_mrd": 18.45,
+   "kurs": 184.96,
+   "markedsverdi_mrd": 18.57,
    "ev_omsetning": null,
    "ev_ebitda": null,
    "ev_ebit": null,
-   "p_e": 13.2,
-   "pris_bok": 2.04,
-   "utbytte": 0.1034,
+   "p_e": 13.29,
+   "pris_bok": 2.053,
+   "utbytte": 0.1027,
    "ebitda_margin": null,
    "ebit_margin": null,
    "vekst": null,
@@ -14716,7 +14717,7 @@
    "utvalg": false,
    "verdi_per_aksje": null,
    "verdi_mot_kurs": null,
-   "kursendring_1aar": 0.2266,
+   "kursendring_1aar": 0.2344,
    "kurs_1aar": [
     149.84,
     151.9,
@@ -14769,7 +14770,7 @@
     179.72,
     184.42,
     178.48,
-    183.8
+    184.96
    ]
   },
   {
@@ -14782,8 +14783,8 @@
    "sektor_kode": "60",
    "bransje": "Olje, gass og kull",
    "bransje_kode": "601010",
-   "kurs": 43.55,
-   "markedsverdi_mrd": 1.89,
+   "kurs": 44.3,
+   "markedsverdi_mrd": 1.92,
    "ev_omsetning": null,
    "ev_ebitda": null,
    "ev_ebit": null,
@@ -14802,7 +14803,7 @@
    "utvalg": false,
    "verdi_per_aksje": null,
    "verdi_mot_kurs": null,
-   "kursendring_1aar": 0.376,
+   "kursendring_1aar": 0.3997,
    "kurs_1aar": [
     31.65,
     33.0,
@@ -14855,7 +14856,7 @@
     42.6,
     44.25,
     43.8,
-    43.55
+    44.3
    ]
   },
   {
@@ -14868,14 +14869,14 @@
    "sektor_kode": "50",
    "bransje": "Elektronikk og elektrisk utstyr",
    "bransje_kode": "502020",
-   "kurs": 186.9,
-   "markedsverdi_mrd": 11.98,
-   "ev_omsetning": 5.01,
-   "ev_ebitda": 17.6,
-   "ev_ebit": 22.58,
-   "p_e": 29.63,
+   "kurs": 187.0,
+   "markedsverdi_mrd": 11.99,
+   "ev_omsetning": 5.013,
+   "ev_ebitda": 17.61,
+   "ev_ebit": 22.59,
+   "p_e": 29.65,
    "pris_bok": null,
-   "utbytte": 0.03191,
+   "utbytte": 0.03189,
    "ebitda_margin": 0.2846,
    "ebit_margin": 0.2219,
    "vekst": 0.4289,
@@ -14890,7 +14891,7 @@
    "utvalg": false,
    "verdi_per_aksje": null,
    "verdi_mot_kurs": null,
-   "kursendring_1aar": 0.03032,
+   "kursendring_1aar": 0.03087,
    "kurs_1aar": [
     181.4,
     187.2,
@@ -14943,7 +14944,7 @@
     170.7,
     181.5,
     186.0,
-    186.9
+    187.0
    ]
   },
   {
@@ -14956,14 +14957,14 @@
    "sektor_kode": "50",
    "bransje": "Bygg og byggematerialer",
    "bransje_kode": "501010",
-   "kurs": 38.05,
-   "markedsverdi_mrd": 12.08,
-   "ev_omsetning": 1.214,
+   "kurs": 38.3,
+   "markedsverdi_mrd": 12.16,
+   "ev_omsetning": 1.22,
    "ev_ebitda": null,
-   "ev_ebit": 16.16,
-   "p_e": 18.56,
+   "ev_ebit": 16.25,
+   "p_e": 18.68,
    "pris_bok": null,
-   "utbytte": 0.04237,
+   "utbytte": 0.0421,
    "ebitda_margin": null,
    "ebit_margin": 0.07509,
    "vekst": 0.09458,
@@ -14976,7 +14977,7 @@
    "utvalg": false,
    "verdi_per_aksje": null,
    "verdi_mot_kurs": null,
-   "kursendring_1aar": -0.1554,
+   "kursendring_1aar": -0.1498,
    "kurs_1aar": [
     45.05,
     45.9,
@@ -15029,7 +15030,7 @@
     36.1,
     36.85,
     37.3,
-    38.05
+    38.3
    ]
   },
   {
@@ -15042,8 +15043,8 @@
    "sektor_kode": "20",
    "bransje": "Helsetjenester",
    "bransje_kode": "201010",
-   "kurs": 24.8,
-   "markedsverdi_mrd": 1.12,
+   "kurs": 24.0,
+   "markedsverdi_mrd": 1.08,
    "ev_omsetning": null,
    "ev_ebitda": null,
    "ev_ebit": null,
@@ -15062,7 +15063,7 @@
    "utvalg": false,
    "verdi_per_aksje": null,
    "verdi_mot_kurs": null,
-   "kursendring_1aar": -0.3333,
+   "kursendring_1aar": -0.3548,
    "kurs_1aar": [
     37.2,
     37.0,
@@ -15115,7 +15116,7 @@
     24.8,
     24.6,
     25.2,
-    24.8
+    24.0
    ]
   },
   {
@@ -15161,14 +15162,14 @@
    "sektor_kode": "60",
    "bransje": "Olje, gass og kull",
    "bransje_kode": "601010",
-   "kurs": 2.29,
-   "markedsverdi_mrd": 0.27,
-   "ev_omsetning": 2798.0,
+   "kurs": 2.25,
+   "markedsverdi_mrd": 0.26,
+   "ev_omsetning": 2746.0,
    "ev_ebitda": null,
    "ev_ebit": null,
    "p_e": null,
    "pris_bok": null,
-   "utbytte": 0.0655,
+   "utbytte": 0.06667,
    "ebitda_margin": null,
    "ebit_margin": null,
    "vekst": 0.0,
@@ -15181,7 +15182,7 @@
    "utvalg": false,
    "verdi_per_aksje": null,
    "verdi_mot_kurs": null,
-   "kursendring_1aar": -0.06911,
+   "kursendring_1aar": -0.08537,
    "kurs_1aar": [
     2.46,
     2.5,
@@ -15234,7 +15235,7 @@
     2.3,
     2.3,
     2.28,
-    2.29
+    2.25
    ]
   },
   {
@@ -15247,7 +15248,7 @@
    "sektor_kode": "60",
    "bransje": "Alternativ energi",
    "bransje_kode": "601020",
-   "kurs": 0.95,
+   "kurs": 1.06,
    "markedsverdi_mrd": 0.04,
    "ev_omsetning": null,
    "ev_ebitda": null,
@@ -15267,7 +15268,7 @@
    "utvalg": false,
    "verdi_per_aksje": null,
    "verdi_mot_kurs": null,
-   "kursendring_1aar": -0.2692,
+   "kursendring_1aar": -0.1846,
    "kurs_1aar": [
     1.3,
     1.32,
@@ -15320,7 +15321,7 @@
     1.12,
     1.0,
     1.02,
-    0.95
+    1.06
    ]
   },
   {
@@ -15333,12 +15334,12 @@
    "sektor_kode": "50",
    "bransje": "Bygg og byggematerialer",
    "bransje_kode": "501010",
-   "kurs": 9.82,
-   "markedsverdi_mrd": 1.7,
-   "ev_omsetning": 0.3739,
-   "ev_ebitda": 6.864,
-   "ev_ebit": 17.38,
-   "p_e": 67.94,
+   "kurs": 9.88,
+   "markedsverdi_mrd": 1.71,
+   "ev_omsetning": 0.3755,
+   "ev_ebitda": 6.893,
+   "ev_ebit": 17.45,
+   "p_e": 68.35,
    "pris_bok": null,
    "utbytte": null,
    "ebitda_margin": 0.05448,
@@ -15353,7 +15354,7 @@
    "utvalg": false,
    "verdi_per_aksje": null,
    "verdi_mot_kurs": null,
-   "kursendring_1aar": 0.07794,
+   "kursendring_1aar": 0.08452,
    "kurs_1aar": [
     9.11,
     9.46,
@@ -15406,7 +15407,7 @@
     8.82,
     9.21,
     9.65,
-    9.82
+    9.88
    ]
   },
   {
@@ -15419,12 +15420,12 @@
    "sektor_kode": "55",
    "bransje": "Industrimaterialer",
    "bransje_kode": "551010",
-   "kurs": 41.9,
-   "markedsverdi_mrd": 3.55,
+   "kurs": 41.7,
+   "markedsverdi_mrd": 3.54,
    "ev_omsetning": null,
    "ev_ebitda": null,
    "ev_ebit": null,
-   "p_e": 8.799,
+   "p_e": 8.757,
    "pris_bok": null,
    "utbytte": null,
    "ebitda_margin": 0.1186,
@@ -15439,7 +15440,7 @@
    "utvalg": false,
    "verdi_per_aksje": null,
    "verdi_mot_kurs": null,
-   "kursendring_1aar": 1.394,
+   "kursendring_1aar": 1.383,
    "kurs_1aar": [
     17.5,
     16.96,
@@ -15492,7 +15493,7 @@
     37.75,
     39.25,
     42.35,
-    41.9
+    41.7
    ]
   },
   {
@@ -15591,8 +15592,8 @@
    "sektor_kode": "55",
    "bransje": "Industrimetaller og gruvedrift",
    "bransje_kode": "551020",
-   "kurs": 1.174,
-   "markedsverdi_mrd": 1.53,
+   "kurs": 1.17,
+   "markedsverdi_mrd": 1.52,
    "ev_omsetning": null,
    "ev_ebitda": null,
    "ev_ebit": null,
@@ -15611,7 +15612,7 @@
    "utvalg": false,
    "verdi_per_aksje": null,
    "verdi_mot_kurs": null,
-   "kursendring_1aar": 0.02265,
+   "kursendring_1aar": 0.01916,
    "kurs_1aar": [
     1.15,
     1.2,
@@ -15677,14 +15678,14 @@
    "sektor_kode": "20",
    "bransje": "Legemidler og bioteknologi",
    "bransje_kode": "201030",
-   "kurs": 2.97,
-   "markedsverdi_mrd": 1.16,
+   "kurs": 3.015,
+   "markedsverdi_mrd": 1.18,
    "ev_omsetning": null,
    "ev_ebitda": null,
    "ev_ebit": null,
    "p_e": null,
    "pris_bok": null,
-   "utbytte": 0.2762,
+   "utbytte": 0.2714,
    "ebitda_margin": null,
    "ebit_margin": null,
    "vekst": -1.0,
@@ -15697,7 +15698,7 @@
    "utvalg": false,
    "verdi_per_aksje": null,
    "verdi_mot_kurs": null,
-   "kursendring_1aar": 0.2913,
+   "kursendring_1aar": 0.3109,
    "kurs_1aar": [
     2.3,
     2.41,
@@ -15750,7 +15751,7 @@
     2.87,
     2.7,
     2.61,
-    2.97
+    3.02
    ]
   },
   {
@@ -15763,9 +15764,9 @@
    "sektor_kode": "20",
    "bransje": "Medisinsk utstyr og tjenester",
    "bransje_kode": "201020",
-   "kurs": 0.864,
-   "markedsverdi_mrd": 0.12,
-   "ev_omsetning": 7.276,
+   "kurs": 0.84,
+   "markedsverdi_mrd": 0.11,
+   "ev_omsetning": 7.103,
    "ev_ebitda": null,
    "ev_ebit": null,
    "p_e": null,
@@ -15783,7 +15784,7 @@
    "utvalg": false,
    "verdi_per_aksje": null,
    "verdi_mot_kurs": null,
-   "kursendring_1aar": 0.1597,
+   "kursendring_1aar": 0.1275,
    "kurs_1aar": [
     0.74,
     0.74,
@@ -15836,7 +15837,7 @@
     0.82,
     0.89,
     0.81,
-    0.86
+    0.84
    ]
   },
   {
@@ -15849,7 +15850,7 @@
    "sektor_kode": "50",
    "bransje": "Elektronikk og elektrisk utstyr",
    "bransje_kode": "502020",
-   "kurs": 0.426,
+   "kurs": 0.404,
    "markedsverdi_mrd": 0.06,
    "ev_omsetning": null,
    "ev_ebitda": null,
@@ -15869,7 +15870,7 @@
    "utvalg": false,
    "verdi_per_aksje": null,
    "verdi_mot_kurs": null,
-   "kursendring_1aar": -0.8445,
+   "kursendring_1aar": -0.8526,
    "kurs_1aar": [
     2.74,
     2.2,
@@ -15922,7 +15923,7 @@
     0.45,
     0.42,
     0.45,
-    0.43
+    0.4
    ]
   },
   {
@@ -15935,14 +15936,14 @@
    "sektor_kode": "50",
    "bransje": "Transport",
    "bransje_kode": "502060",
-   "kurs": 131.2,
-   "markedsverdi_mrd": 10.45,
-   "ev_omsetning": 1.654,
+   "kurs": 131.0,
+   "markedsverdi_mrd": 10.4,
+   "ev_omsetning": 1.652,
    "ev_ebitda": null,
    "ev_ebit": null,
-   "p_e": 6.76,
+   "p_e": 6.75,
    "pris_bok": null,
-   "utbytte": 0.09493,
+   "utbytte": 0.09507,
    "ebitda_margin": null,
    "ebit_margin": null,
    "vekst": -0.1067,
@@ -15955,7 +15956,7 @@
    "utvalg": false,
    "verdi_per_aksje": null,
    "verdi_mot_kurs": null,
-   "kursendring_1aar": 0.0719,
+   "kursendring_1aar": 0.07026,
    "kurs_1aar": [
     122.4,
     127.0,
@@ -16008,7 +16009,7 @@
     123.8,
     129.8,
     123.2,
-    131.2
+    131.0
    ]
   },
   {
@@ -16023,12 +16024,12 @@
    "bransje_kode": "601010",
    "kurs": 110.8,
    "markedsverdi_mrd": 26.57,
-   "ev_omsetning": 3.481,
-   "ev_ebitda": 6.379,
-   "ev_ebit": 10.85,
-   "p_e": 11.55,
+   "ev_omsetning": 3.487,
+   "ev_ebitda": 6.391,
+   "ev_ebit": 10.87,
+   "p_e": 11.58,
    "pris_bok": null,
-   "utbytte": 0.05973,
+   "utbytte": 0.05957,
    "ebitda_margin": 0.5456,
    "ebit_margin": 0.3208,
    "vekst": 0.1627,
@@ -16109,14 +16110,14 @@
    "sektor_kode": "50",
    "bransje": "Transport",
    "bransje_kode": "502060",
-   "kurs": 836.0,
-   "markedsverdi_mrd": 33.22,
-   "ev_omsetning": 9.775,
-   "ev_ebitda": 18.76,
-   "ev_ebit": 23.55,
-   "p_e": 27.16,
+   "kurs": 856.0,
+   "markedsverdi_mrd": 34.02,
+   "ev_omsetning": 10.0,
+   "ev_ebitda": 19.2,
+   "ev_ebit": 24.1,
+   "p_e": 27.88,
    "pris_bok": null,
-   "utbytte": 0.02117,
+   "utbytte": 0.02062,
    "ebitda_margin": 0.5209,
    "ebit_margin": 0.4151,
    "vekst": -0.004275,
@@ -16129,7 +16130,7 @@
    "utvalg": false,
    "verdi_per_aksje": null,
    "verdi_mot_kurs": null,
-   "kursendring_1aar": 1.437,
+   "kursendring_1aar": 1.496,
    "kurs_1aar": [
     343.0,
     338.5,
@@ -16182,7 +16183,7 @@
     835.0,
     834.0,
     758.0,
-    836.0
+    856.0
    ]
   },
   {
@@ -16195,8 +16196,8 @@
    "sektor_kode": "60",
    "bransje": "Olje, gass og kull",
    "bransje_kode": "601010",
-   "kurs": 48.35,
-   "markedsverdi_mrd": 5.02,
+   "kurs": 49.2,
+   "markedsverdi_mrd": 5.11,
    "ev_omsetning": null,
    "ev_ebitda": null,
    "ev_ebit": null,
@@ -16215,7 +16216,7 @@
    "utvalg": false,
    "verdi_per_aksje": null,
    "verdi_mot_kurs": null,
-   "kursendring_1aar": 1.291,
+   "kursendring_1aar": 1.332,
    "kurs_1aar": [
     21.1,
     22.35,
@@ -16268,7 +16269,7 @@
     49.3,
     47.0,
     45.75,
-    48.35
+    49.2
    ]
   },
   {
@@ -16281,8 +16282,8 @@
    "sektor_kode": "50",
    "bransje": "Transport",
    "bransje_kode": "502060",
-   "kurs": 30.1,
-   "markedsverdi_mrd": 1.86,
+   "kurs": 30.25,
+   "markedsverdi_mrd": 1.87,
    "ev_omsetning": null,
    "ev_ebitda": null,
    "ev_ebit": null,
@@ -16320,7 +16321,7 @@
     31.2,
     32.0,
     30.25,
-    30.1
+    30.25
    ]
   },
   {
@@ -16333,8 +16334,8 @@
    "sektor_kode": "20",
    "bransje": "Helsetjenester",
    "bransje_kode": "201010",
-   "kurs": 46.4,
-   "markedsverdi_mrd": 0.99,
+   "kurs": 45.7,
+   "markedsverdi_mrd": 0.97,
    "ev_omsetning": null,
    "ev_ebitda": null,
    "ev_ebit": null,
@@ -16353,7 +16354,7 @@
    "utvalg": false,
    "verdi_per_aksje": null,
    "verdi_mot_kurs": null,
-   "kursendring_1aar": -0.02929,
+   "kursendring_1aar": -0.04393,
    "kurs_1aar": [
     47.8,
     46.1,
@@ -16406,7 +16407,7 @@
     44.3,
     45.2,
     45.5,
-    46.4
+    45.7
    ]
   },
   {
@@ -16419,9 +16420,9 @@
    "sektor_kode": "20",
    "bransje": "Legemidler og bioteknologi",
    "bransje_kode": "201030",
-   "kurs": 99.4,
+   "kurs": 99.6,
    "markedsverdi_mrd": 0.61,
-   "ev_omsetning": 18.89,
+   "ev_omsetning": 18.94,
    "ev_ebitda": null,
    "ev_ebit": null,
    "p_e": null,
@@ -16439,7 +16440,7 @@
    "utvalg": false,
    "verdi_per_aksje": null,
    "verdi_mot_kurs": null,
-   "kursendring_1aar": 1.084,
+   "kursendring_1aar": 1.088,
    "kurs_1aar": [
     47.7,
     49.1,
@@ -16492,7 +16493,7 @@
     66.4,
     69.4,
     94.6,
-    99.4
+    99.6
    ]
   },
   {
@@ -16505,14 +16506,14 @@
    "sektor_kode": "45",
    "bransje": "Matprodusenter",
    "bransje_kode": "451020",
-   "kurs": 108.9,
-   "markedsverdi_mrd": 107.31,
-   "ev_omsetning": 1.844,
-   "ev_ebitda": 13.44,
-   "ev_ebit": 18.61,
+   "kurs": 109.8,
+   "markedsverdi_mrd": 108.2,
+   "ev_omsetning": 1.856,
+   "ev_ebitda": 13.53,
+   "ev_ebit": 18.74,
    "p_e": null,
    "pris_bok": null,
-   "utbytte": 0.09461,
+   "utbytte": 0.09384,
    "ebitda_margin": 0.1372,
    "ebit_margin": 0.09907,
    "vekst": 0.03566,
@@ -16526,8 +16527,8 @@
    "status": "verdsatt",
    "utvalg": true,
    "verdi_per_aksje": 125.3383,
-   "verdi_mot_kurs": 0.1509,
-   "kursendring_1aar": -0.006984,
+   "verdi_mot_kurs": 0.1415,
+   "kursendring_1aar": 0.001223,
    "kurs_1aar": [
     109.67,
     110.55,
@@ -16580,7 +16581,7 @@
     105.0,
     110.0,
     109.6,
-    108.9
+    109.8
    ]
   },
   {
@@ -16593,8 +16594,8 @@
    "sektor_kode": "60",
    "bransje": "Alternativ energi",
    "bransje_kode": "601020",
-   "kurs": 0.568,
-   "markedsverdi_mrd": 0.05,
+   "kurs": 0.5,
+   "markedsverdi_mrd": 0.04,
    "ev_omsetning": null,
    "ev_ebitda": null,
    "ev_ebit": null,
@@ -16613,7 +16614,7 @@
    "utvalg": false,
    "verdi_per_aksje": null,
    "verdi_mot_kurs": null,
-   "kursendring_1aar": -0.5548,
+   "kursendring_1aar": -0.6081,
    "kurs_1aar": [
     1.28,
     1.21,
@@ -16666,7 +16667,7 @@
     0.53,
     0.52,
     0.54,
-    0.57
+    0.5
    ]
   },
   {
@@ -16679,12 +16680,12 @@
    "sektor_kode": "10",
    "bransje": "Programvare og IT-tjenester",
    "bransje_kode": "101010",
-   "kurs": 17.72,
-   "markedsverdi_mrd": 1.31,
-   "ev_omsetning": 45.58,
+   "kurs": 17.92,
+   "markedsverdi_mrd": 1.32,
+   "ev_omsetning": 46.3,
    "ev_ebitda": null,
    "ev_ebit": null,
-   "p_e": 2.041,
+   "p_e": 2.07,
    "pris_bok": null,
    "utbytte": null,
    "ebitda_margin": -0.04181,
@@ -16699,7 +16700,7 @@
    "utvalg": false,
    "verdi_per_aksje": null,
    "verdi_mot_kurs": null,
-   "kursendring_1aar": -0.01828,
+   "kursendring_1aar": -0.007202,
    "kurs_1aar": [
     18.05,
     18.15,
@@ -16752,7 +16753,7 @@
     18.1,
     18.6,
     17.58,
-    17.72
+    17.92
    ]
   },
   {
@@ -16765,14 +16766,14 @@
    "sektor_kode": "60",
    "bransje": "Olje, gass og kull",
    "bransje_kode": "601010",
-   "kurs": 61.6,
-   "markedsverdi_mrd": 2.43,
-   "ev_omsetning": 0.6004,
-   "ev_ebitda": 4.15,
-   "ev_ebit": 6.503,
-   "p_e": 7.412,
+   "kurs": 63.0,
+   "markedsverdi_mrd": 2.49,
+   "ev_omsetning": 0.6104,
+   "ev_ebitda": 4.219,
+   "ev_ebit": 6.611,
+   "p_e": 7.58,
    "pris_bok": null,
-   "utbytte": 0.09868,
+   "utbytte": 0.09649,
    "ebitda_margin": 0.1447,
    "ebit_margin": 0.09233,
    "vekst": 0.01962,
@@ -16787,7 +16788,7 @@
    "utvalg": false,
    "verdi_per_aksje": null,
    "verdi_mot_kurs": null,
-   "kursendring_1aar": 0.145,
+   "kursendring_1aar": 0.171,
    "kurs_1aar": [
     53.8,
     56.5,
@@ -16840,7 +16841,7 @@
     60.4,
     63.8,
     58.8,
-    61.6
+    63.0
    ]
   },
   {
@@ -16853,9 +16854,9 @@
    "sektor_kode": "65",
    "bransje": "Kraft",
    "bransje_kode": "651010",
-   "kurs": 6.2,
-   "markedsverdi_mrd": 0.52,
-   "ev_omsetning": 0.8696,
+   "kurs": 5.9,
+   "markedsverdi_mrd": 0.49,
+   "ev_omsetning": 0.8255,
    "ev_ebitda": null,
    "ev_ebit": null,
    "p_e": null,
@@ -16873,7 +16874,7 @@
    "utvalg": false,
    "verdi_per_aksje": null,
    "verdi_mot_kurs": null,
-   "kursendring_1aar": -0.3474,
+   "kursendring_1aar": -0.3789,
    "kurs_1aar": [
     9.5,
     10.5,
@@ -16926,7 +16927,7 @@
     7.08,
     7.2,
     6.74,
-    6.2
+    5.9
    ]
   },
   {
@@ -16939,8 +16940,8 @@
    "sektor_kode": "40",
    "bransje": "Detaljhandel",
    "bransje_kode": "404010",
-   "kurs": 42.0,
-   "markedsverdi_mrd": 4.69,
+   "kurs": 43.3,
+   "markedsverdi_mrd": 4.83,
    "ev_omsetning": null,
    "ev_ebitda": null,
    "ev_ebit": null,
@@ -16974,7 +16975,7 @@
     43.6,
     42.75,
     41.35,
-    42.0
+    43.3
    ]
   },
   {
@@ -16987,13 +16988,13 @@
    "sektor_kode": "30",
    "bransje": "Banker",
    "bransje_kode": "301010",
-   "kurs": 48.6,
-   "markedsverdi_mrd": 3.73,
+   "kurs": 49.7,
+   "markedsverdi_mrd": 3.82,
    "ev_omsetning": null,
    "ev_ebitda": null,
    "ev_ebit": null,
-   "p_e": 27.2,
-   "pris_bok": 0.7963,
+   "p_e": 27.82,
+   "pris_bok": 0.8144,
    "utbytte": null,
    "ebitda_margin": null,
    "ebit_margin": null,
@@ -17007,7 +17008,7 @@
    "utvalg": false,
    "verdi_per_aksje": null,
    "verdi_mot_kurs": null,
-   "kursendring_1aar": -0.4552,
+   "kursendring_1aar": -0.4428,
    "kurs_1aar": [
     89.2,
     91.1,
@@ -17060,7 +17061,7 @@
     47.05,
     48.9,
     47.3,
-    48.6
+    49.7
    ]
   },
   {
@@ -17073,11 +17074,11 @@
    "sektor_kode": "60",
    "bransje": "Olje, gass og kull",
    "bransje_kode": "601010",
-   "kurs": 29.15,
-   "markedsverdi_mrd": 4.09,
-   "ev_omsetning": 2.222,
-   "ev_ebitda": 6.172,
-   "ev_ebit": 16.21,
+   "kurs": 29.55,
+   "markedsverdi_mrd": 4.15,
+   "ev_omsetning": 2.253,
+   "ev_ebitda": 6.258,
+   "ev_ebit": 16.43,
    "p_e": null,
    "pris_bok": null,
    "utbytte": null,
@@ -17093,7 +17094,7 @@
    "utvalg": false,
    "verdi_per_aksje": null,
    "verdi_mot_kurs": null,
-   "kursendring_1aar": 0.4842,
+   "kursendring_1aar": 0.5046,
    "kurs_1aar": [
     19.64,
     20.2,
@@ -17146,7 +17147,7 @@
     28.7,
     28.25,
     26.4,
-    29.15
+    29.55
    ]
   },
   {
@@ -17159,14 +17160,14 @@
    "sektor_kode": "10",
    "bransje": "Programvare og IT-tjenester",
    "bransje_kode": "101010",
-   "kurs": 81.3,
-   "markedsverdi_mrd": 8.5,
-   "ev_omsetning": 6.65,
-   "ev_ebitda": 26.26,
-   "ev_ebit": 31.6,
-   "p_e": 40.93,
+   "kurs": 82.4,
+   "markedsverdi_mrd": 8.62,
+   "ev_omsetning": 6.744,
+   "ev_ebitda": 26.63,
+   "ev_ebit": 32.04,
+   "p_e": 41.48,
    "pris_bok": null,
-   "utbytte": 0.03055,
+   "utbytte": 0.03015,
    "ebitda_margin": 0.2533,
    "ebit_margin": 0.2105,
    "vekst": 0.09809,
@@ -17179,7 +17180,7 @@
    "utvalg": false,
    "verdi_per_aksje": null,
    "verdi_mot_kurs": null,
-   "kursendring_1aar": 0.09742,
+   "kursendring_1aar": 0.1123,
    "kurs_1aar": [
     74.08,
     76.74,
@@ -17232,7 +17233,7 @@
     75.0,
     79.5,
     79.7,
-    81.3
+    82.4
    ]
   },
   {
@@ -17245,9 +17246,9 @@
    "sektor_kode": "20",
    "bransje": "Legemidler og bioteknologi",
    "bransje_kode": "201030",
-   "kurs": 45.0,
-   "markedsverdi_mrd": 1.22,
-   "ev_omsetning": 1.872,
+   "kurs": 45.9,
+   "markedsverdi_mrd": 1.24,
+   "ev_omsetning": 1.918,
    "ev_ebitda": null,
    "ev_ebit": null,
    "p_e": null,
@@ -17265,7 +17266,7 @@
    "utvalg": false,
    "verdi_per_aksje": null,
    "verdi_mot_kurs": null,
-   "kursendring_1aar": -0.3478,
+   "kursendring_1aar": -0.3348,
    "kurs_1aar": [
     69.0,
     71.4,
@@ -17318,7 +17319,7 @@
     40.7,
     44.1,
     45.35,
-    45.0
+    45.9
    ]
   },
   {
@@ -17331,7 +17332,7 @@
    "sektor_kode": "50",
    "bransje": "Transport",
    "bransje_kode": "502060",
-   "kurs": 13.65,
+   "kurs": 13.6,
    "markedsverdi_mrd": 0.57,
    "ev_omsetning": null,
    "ev_ebitda": null,
@@ -17378,7 +17379,7 @@
     13.7,
     13.7,
     13.7,
-    13.65
+    13.6
    ]
   },
   {
@@ -17467,8 +17468,8 @@
    "sektor_kode": "60",
    "bransje": "Olje, gass og kull",
    "bransje_kode": "601010",
-   "kurs": 51.8,
-   "markedsverdi_mrd": 8.78,
+   "kurs": 52.4,
+   "markedsverdi_mrd": 8.88,
    "ev_omsetning": null,
    "ev_ebitda": null,
    "ev_ebit": null,
@@ -17487,7 +17488,7 @@
    "utvalg": false,
    "verdi_per_aksje": null,
    "verdi_mot_kurs": null,
-   "kursendring_1aar": 0.2069,
+   "kursendring_1aar": 0.2209,
    "kurs_1aar": [
     42.92,
     44.14,
@@ -17540,7 +17541,7 @@
     53.8,
     51.5,
     49.5,
-    51.8
+    52.4
    ]
   },
   {
@@ -17553,9 +17554,9 @@
    "sektor_kode": "10",
    "bransje": "Maskinvare og utstyr",
    "bransje_kode": "101020",
-   "kurs": 14.28,
-   "markedsverdi_mrd": 3.07,
-   "ev_omsetning": 136.5,
+   "kurs": 13.88,
+   "markedsverdi_mrd": 2.98,
+   "ev_omsetning": 132.3,
    "ev_ebitda": null,
    "ev_ebit": null,
    "p_e": null,
@@ -17573,7 +17574,7 @@
    "utvalg": false,
    "verdi_per_aksje": null,
    "verdi_mot_kurs": null,
-   "kursendring_1aar": 1.116,
+   "kursendring_1aar": 1.056,
    "kurs_1aar": [
     6.75,
     6.59,
@@ -17626,7 +17627,7 @@
     14.14,
     14.3,
     14.96,
-    14.28
+    13.88
    ]
   },
   {
@@ -17639,12 +17640,12 @@
    "sektor_kode": "60",
    "bransje": "Olje, gass og kull",
    "bransje_kode": "601010",
-   "kurs": 11.28,
-   "markedsverdi_mrd": 1.61,
-   "ev_omsetning": 1.233,
+   "kurs": 11.7,
+   "markedsverdi_mrd": 1.67,
+   "ev_omsetning": 1.311,
    "ev_ebitda": null,
-   "ev_ebit": 2.442,
-   "p_e": 22.13,
+   "ev_ebit": 2.595,
+   "p_e": 23.01,
    "pris_bok": null,
    "utbytte": null,
    "ebitda_margin": null,
@@ -17659,7 +17660,7 @@
    "utvalg": false,
    "verdi_per_aksje": null,
    "verdi_mot_kurs": null,
-   "kursendring_1aar": 0.06215,
+   "kursendring_1aar": 0.1017,
    "kurs_1aar": [
     10.62,
     10.6,
@@ -17712,7 +17713,7 @@
     11.86,
     11.86,
     11.24,
-    11.28
+    11.7
    ]
   },
   {
@@ -17725,14 +17726,14 @@
    "sektor_kode": "40",
    "bransje": "Media",
    "bransje_kode": "403010",
-   "kurs": 61.8,
-   "markedsverdi_mrd": 3.03,
-   "ev_omsetning": 0.938,
-   "ev_ebitda": 25.2,
-   "ev_ebit": 154.7,
-   "p_e": 403.8,
+   "kurs": 62.4,
+   "markedsverdi_mrd": 3.06,
+   "ev_omsetning": 0.9466,
+   "ev_ebitda": 25.43,
+   "ev_ebit": 156.1,
+   "p_e": 407.8,
    "pris_bok": null,
-   "utbytte": 0.3626,
+   "utbytte": 0.3591,
    "ebitda_margin": 0.03723,
    "ebit_margin": 0.006064,
    "vekst": 0.01413,
@@ -17747,7 +17748,7 @@
    "utvalg": false,
    "verdi_per_aksje": null,
    "verdi_mot_kurs": null,
-   "kursendring_1aar": 0.08421,
+   "kursendring_1aar": 0.09474,
    "kurs_1aar": [
     57.0,
     54.5,
@@ -17800,7 +17801,7 @@
     61.0,
     60.0,
     60.2,
-    61.8
+    62.4
    ]
   },
   {
@@ -17813,7 +17814,7 @@
    "sektor_kode": "55",
    "bransje": "Industrimetaller og gruvedrift",
    "bransje_kode": "551020",
-   "kurs": 3.75,
+   "kurs": 3.81,
    "markedsverdi_mrd": 0.05,
    "ev_omsetning": null,
    "ev_ebitda": null,
@@ -17859,7 +17860,7 @@
     4.12,
     3.94,
     3.66,
-    3.75
+    3.81
    ]
   },
   {
@@ -17872,12 +17873,12 @@
    "sektor_kode": "35",
    "bransje": "Eiendomsinvestering og -tjenester",
    "bransje_kode": "351010",
-   "kurs": 106.5,
+   "kurs": 107.0,
    "markedsverdi_mrd": 0.47,
    "ev_omsetning": null,
    "ev_ebitda": null,
    "ev_ebit": null,
-   "p_e": 7.219,
+   "p_e": 7.253,
    "pris_bok": null,
    "utbytte": 0.0,
    "ebitda_margin": null,
@@ -17892,7 +17893,7 @@
    "utvalg": false,
    "verdi_per_aksje": null,
    "verdi_mot_kurs": null,
-   "kursendring_1aar": 0.04412,
+   "kursendring_1aar": 0.04902,
    "kurs_1aar": [
     102.0,
     101.0,
@@ -17945,7 +17946,7 @@
     106.5,
     107.5,
     108.0,
-    106.5
+    107.0
    ]
   },
   {
@@ -17958,13 +17959,13 @@
    "sektor_kode": "30",
    "bransje": "Skadeforsikring",
    "bransje_kode": "303020",
-   "kurs": 515.0,
-   "markedsverdi_mrd": 42.49,
+   "kurs": 522.0,
+   "markedsverdi_mrd": 43.06,
    "ev_omsetning": null,
    "ev_ebitda": null,
    "ev_ebit": null,
-   "p_e": 18.39,
-   "pris_bok": 5.124,
+   "p_e": 18.64,
+   "pris_bok": 5.194,
    "utbytte": null,
    "ebitda_margin": null,
    "ebit_margin": null,
@@ -17978,7 +17979,7 @@
    "utvalg": false,
    "verdi_per_aksje": null,
    "verdi_mot_kurs": null,
-   "kursendring_1aar": -0.01718,
+   "kursendring_1aar": -0.003817,
    "kurs_1aar": [
     524.0,
     524.0,
@@ -18031,7 +18032,7 @@
     498.6,
     528.0,
     523.0,
-    515.0
+    522.0
    ]
   },
   {
@@ -18044,7 +18045,7 @@
    "sektor_kode": "45",
    "bransje": "Matprodusenter",
    "bransje_kode": "451020",
-   "kurs": 0.0206,
+   "kurs": 0.021,
    "markedsverdi_mrd": 0.01,
    "ev_omsetning": null,
    "ev_ebitda": null,
@@ -18064,7 +18065,7 @@
    "utvalg": false,
    "verdi_per_aksje": null,
    "verdi_mot_kurs": null,
-   "kursendring_1aar": -0.9701,
+   "kursendring_1aar": -0.9696,
    "kurs_1aar": [
     0.69,
     0.65,
@@ -18130,12 +18131,12 @@
    "sektor_kode": "60",
    "bransje": "Olje, gass og kull",
    "bransje_kode": "601010",
-   "kurs": 4.37,
-   "markedsverdi_mrd": 1.54,
-   "ev_omsetning": 2.048,
-   "ev_ebitda": 9.644,
-   "ev_ebit": 52.13,
-   "p_e": 1.087,
+   "kurs": 4.71,
+   "markedsverdi_mrd": 1.66,
+   "ev_omsetning": 2.114,
+   "ev_ebitda": 9.956,
+   "ev_ebit": 53.82,
+   "p_e": 1.175,
    "pris_bok": null,
    "utbytte": null,
    "ebitda_margin": 0.2123,
@@ -18150,7 +18151,7 @@
    "utvalg": false,
    "verdi_per_aksje": null,
    "verdi_mot_kurs": null,
-   "kursendring_1aar": 0.2122,
+   "kursendring_1aar": 0.3065,
    "kurs_1aar": [
     3.6,
     3.75,
@@ -18203,7 +18204,7 @@
     4.12,
     3.9,
     4.09,
-    4.37
+    4.71
    ]
   },
   {
@@ -18216,12 +18217,12 @@
    "sektor_kode": "60",
    "bransje": "Olje, gass og kull",
    "bransje_kode": "601010",
-   "kurs": 6.25,
+   "kurs": 6.2,
    "markedsverdi_mrd": 0.37,
-   "ev_omsetning": 0.5856,
-   "ev_ebitda": 2.904,
-   "ev_ebit": 7.864,
-   "p_e": 6.817,
+   "ev_omsetning": 0.5823,
+   "ev_ebitda": 2.887,
+   "ev_ebit": 7.819,
+   "p_e": 6.78,
    "pris_bok": null,
    "utbytte": null,
    "ebitda_margin": 0.2017,
@@ -18236,7 +18237,7 @@
    "utvalg": false,
    "verdi_per_aksje": null,
    "verdi_mot_kurs": null,
-   "kursendring_1aar": 0.3767,
+   "kursendring_1aar": 0.3656,
    "kurs_1aar": [
     4.54,
     4.85,
@@ -18289,7 +18290,7 @@
     6.05,
     6.4,
     6.0,
-    6.25
+    6.2
    ]
   },
   {
@@ -18302,8 +18303,8 @@
    "sektor_kode": "35",
    "bransje": "Eiendomsinvestering og -tjenester",
    "bransje_kode": "351010",
-   "kurs": 18.31,
-   "markedsverdi_mrd": 17.32,
+   "kurs": 18.4,
+   "markedsverdi_mrd": 17.4,
    "ev_omsetning": null,
    "ev_ebitda": null,
    "ev_ebit": null,
@@ -18355,7 +18356,7 @@
     19.3,
     19.23,
     18.18,
-    18.31
+    18.4
    ]
   },
   {
@@ -18454,8 +18455,8 @@
    "sektor_kode": "60",
    "bransje": "Olje, gass og kull",
    "bransje_kode": "601010",
-   "kurs": 1.6,
-   "markedsverdi_mrd": 0.69,
+   "kurs": 1.572,
+   "markedsverdi_mrd": 0.67,
    "ev_omsetning": null,
    "ev_ebitda": null,
    "ev_ebit": null,
@@ -18474,7 +18475,7 @@
    "utvalg": false,
    "verdi_per_aksje": null,
    "verdi_mot_kurs": null,
-   "kursendring_1aar": -0.2786,
+   "kursendring_1aar": -0.2912,
    "kurs_1aar": [
     2.22,
     2.21,
@@ -18527,7 +18528,7 @@
     1.66,
     1.72,
     1.65,
-    1.6
+    1.57
    ]
   },
   {
@@ -18540,8 +18541,8 @@
    "sektor_kode": "60",
    "bransje": "Olje, gass og kull",
    "bransje_kode": "601010",
-   "kurs": 11.6,
-   "markedsverdi_mrd": 0.52,
+   "kurs": 11.2,
+   "markedsverdi_mrd": 0.51,
    "ev_omsetning": null,
    "ev_ebitda": null,
    "ev_ebit": null,
@@ -18587,7 +18588,8 @@
     12.9,
     13.5,
     12.52,
-    11.6
+    11.6,
+    11.2
    ]
   },
   {
@@ -18600,14 +18602,14 @@
    "sektor_kode": "60",
    "bransje": "Olje, gass og kull",
    "bransje_kode": "601010",
-   "kurs": 5.11,
-   "markedsverdi_mrd": 1.67,
-   "ev_omsetning": 1.088,
-   "ev_ebitda": 2.599,
-   "ev_ebit": 19.48,
-   "p_e": 15.48,
+   "kurs": 5.0,
+   "markedsverdi_mrd": 1.64,
+   "ev_omsetning": 1.075,
+   "ev_ebitda": 2.567,
+   "ev_ebit": 19.24,
+   "p_e": 15.14,
    "pris_bok": null,
-   "utbytte": 0.08219,
+   "utbytte": 0.084,
    "ebitda_margin": 0.4187,
    "ebit_margin": 0.05587,
    "vekst": -0.0156,
@@ -18622,7 +18624,7 @@
    "utvalg": false,
    "verdi_per_aksje": null,
    "verdi_mot_kurs": null,
-   "kursendring_1aar": -0.1824,
+   "kursendring_1aar": -0.2,
    "kurs_1aar": [
     6.25,
     6.83,
@@ -18675,7 +18677,7 @@
     4.87,
     5.4,
     5.45,
-    5.11
+    5.0
    ]
   },
   {
@@ -18688,8 +18690,8 @@
    "sektor_kode": "65",
    "bransje": "Gass, vann og flerforsyning",
    "bransje_kode": "651020",
-   "kurs": 12.4,
-   "markedsverdi_mrd": 0.75,
+   "kurs": 12.5,
+   "markedsverdi_mrd": 0.76,
    "ev_omsetning": null,
    "ev_ebitda": null,
    "ev_ebit": null,
@@ -18708,7 +18710,7 @@
    "utvalg": false,
    "verdi_per_aksje": null,
    "verdi_mot_kurs": null,
-   "kursendring_1aar": -0.08824,
+   "kursendring_1aar": -0.08088,
    "kurs_1aar": [
     13.6,
     13.7,
@@ -18761,7 +18763,7 @@
     12.8,
     12.2,
     12.3,
-    12.4
+    12.5
    ]
   },
   {
@@ -18774,14 +18776,14 @@
    "sektor_kode": "30",
    "bransje": "Banker",
    "bransje_kode": "301010",
-   "kurs": 452.05,
-   "markedsverdi_mrd": 7.07,
+   "kurs": 459.0,
+   "markedsverdi_mrd": 7.18,
    "ev_omsetning": null,
    "ev_ebitda": null,
    "ev_ebit": null,
-   "p_e": 10.82,
-   "pris_bok": 1.454,
-   "utbytte": 0.06813,
+   "p_e": 10.99,
+   "pris_bok": 1.476,
+   "utbytte": 0.0671,
    "ebitda_margin": null,
    "ebit_margin": null,
    "vekst": null,
@@ -18794,7 +18796,7 @@
    "utvalg": false,
    "verdi_per_aksje": null,
    "verdi_mot_kurs": null,
-   "kursendring_1aar": 0.161,
+   "kursendring_1aar": 0.1788,
    "kurs_1aar": [
     389.37,
     399.94,
@@ -18847,7 +18849,7 @@
     450.0,
     453.0,
     455.0,
-    452.05
+    459.0
    ]
   },
   {
@@ -18893,14 +18895,14 @@
    "sektor_kode": "30",
    "bransje": "Banker",
    "bransje_kode": "301010",
-   "kurs": 150.5,
-   "markedsverdi_mrd": 3.77,
+   "kurs": 151.0,
+   "markedsverdi_mrd": 3.78,
    "ev_omsetning": null,
    "ev_ebitda": null,
    "ev_ebit": null,
-   "p_e": 10.85,
-   "pris_bok": 1.252,
-   "utbytte": 0.05787,
+   "p_e": 10.89,
+   "pris_bok": 1.256,
+   "utbytte": 0.05768,
    "ebitda_margin": null,
    "ebit_margin": null,
    "vekst": null,
@@ -18913,7 +18915,7 @@
    "utvalg": false,
    "verdi_per_aksje": null,
    "verdi_mot_kurs": null,
-   "kursendring_1aar": 0.075,
+   "kursendring_1aar": 0.07857,
    "kurs_1aar": [
     140.0,
     144.0,
@@ -18966,7 +18968,7 @@
     148.04,
     151.0,
     150.8,
-    150.5
+    151.0
    ]
   },
   {
@@ -18981,10 +18983,10 @@
    "bransje_kode": "351010",
    "kurs": 2.58,
    "markedsverdi_mrd": 0.11,
-   "ev_omsetning": 3.038,
-   "ev_ebitda": 2.641,
-   "ev_ebit": 2.677,
-   "p_e": 6.31,
+   "ev_omsetning": 3.07,
+   "ev_ebitda": 2.668,
+   "ev_ebit": 2.705,
+   "p_e": 6.337,
    "pris_bok": null,
    "utbytte": null,
    "ebitda_margin": 1.151,
@@ -19065,12 +19067,12 @@
    "sektor_kode": null,
    "bransje": null,
    "bransje_kode": null,
-   "kurs": 154.96,
+   "kurs": 155.0,
    "markedsverdi_mrd": 1.23,
    "ev_omsetning": null,
    "ev_ebitda": null,
    "ev_ebit": null,
-   "p_e": 15.03,
+   "p_e": 15.04,
    "pris_bok": 1.132,
    "utbytte": null,
    "ebitda_margin": null,
@@ -19085,7 +19087,7 @@
    "utvalg": false,
    "verdi_per_aksje": null,
    "verdi_mot_kurs": null,
-   "kursendring_1aar": 0.1034,
+   "kursendring_1aar": 0.1037,
    "kurs_1aar": [
     140.44,
     143.92,
@@ -19138,7 +19140,7 @@
     156.0,
     155.96,
     155.0,
-    154.96
+    155.0
    ]
   },
   {
@@ -19151,12 +19153,12 @@
    "sektor_kode": "30",
    "bransje": "Investeringsbank og megling",
    "bransje_kode": "302020",
-   "kurs": 1.57,
+   "kurs": 1.575,
    "markedsverdi_mrd": 1.06,
    "ev_omsetning": null,
-   "ev_ebitda": 99.32,
-   "ev_ebit": 114.1,
-   "p_e": 128.2,
+   "ev_ebitda": 99.75,
+   "ev_ebit": 114.6,
+   "p_e": 128.6,
    "pris_bok": null,
    "utbytte": null,
    "ebitda_margin": null,
@@ -19171,7 +19173,7 @@
    "utvalg": false,
    "verdi_per_aksje": null,
    "verdi_mot_kurs": null,
-   "kursendring_1aar": -0.03086,
+   "kursendring_1aar": -0.02778,
    "kurs_1aar": [
     1.62,
     1.51,
@@ -19237,14 +19239,14 @@
    "sektor_kode": "45",
    "bransje": "Matprodusenter",
    "bransje_kode": "451020",
-   "kurs": 547.5,
-   "markedsverdi_mrd": 74.24,
-   "ev_omsetning": 3.533,
-   "ev_ebitda": 19.91,
-   "ev_ebit": 33.19,
-   "p_e": 67.18,
+   "kurs": 555.5,
+   "markedsverdi_mrd": 75.32,
+   "ev_omsetning": 3.573,
+   "ev_ebitda": 20.13,
+   "ev_ebit": 33.56,
+   "p_e": 68.17,
    "pris_bok": null,
-   "utbytte": 0.04073,
+   "utbytte": 0.04015,
    "ebitda_margin": 0.1774,
    "ebit_margin": 0.1064,
    "vekst": 0.03663,
@@ -19257,7 +19259,7 @@
    "utvalg": true,
    "verdi_per_aksje": null,
    "verdi_mot_kurs": null,
-   "kursendring_1aar": -0.1141,
+   "kursendring_1aar": -0.1011,
    "kurs_1aar": [
     618.0,
     617.5,
@@ -19310,7 +19312,7 @@
     562.0,
     593.0,
     550.0,
-    547.5
+    555.5
    ]
   },
   {
@@ -19323,9 +19325,9 @@
    "sektor_kode": "45",
    "bransje": "Matprodusenter",
    "bransje_kode": "451020",
-   "kurs": 2.255,
-   "markedsverdi_mrd": 1.25,
-   "ev_omsetning": 9.222,
+   "kurs": 2.3,
+   "markedsverdi_mrd": 1.27,
+   "ev_omsetning": 9.299,
    "ev_ebitda": null,
    "ev_ebit": null,
    "p_e": null,
@@ -19343,7 +19345,7 @@
    "utvalg": true,
    "verdi_per_aksje": null,
    "verdi_mot_kurs": null,
-   "kursendring_1aar": -0.5596,
+   "kursendring_1aar": -0.5508,
    "kurs_1aar": [
     5.12,
     5.19,
@@ -19396,7 +19398,7 @@
     2.35,
     2.17,
     2.27,
-    2.25
+    2.3
    ]
   },
   {
@@ -19409,14 +19411,14 @@
    "sektor_kode": "40",
    "bransje": "Reise og fritid",
    "bransje_kode": "405010",
-   "kurs": 47.75,
-   "markedsverdi_mrd": 9.42,
-   "ev_omsetning": 2.826,
+   "kurs": 48.25,
+   "markedsverdi_mrd": 9.51,
+   "ev_omsetning": 2.844,
    "ev_ebitda": null,
    "ev_ebit": null,
-   "p_e": 19.87,
+   "p_e": 20.07,
    "pris_bok": null,
-   "utbytte": 0.01349,
+   "utbytte": 0.01335,
    "ebitda_margin": null,
    "ebit_margin": null,
    "vekst": 0.08788,
@@ -19429,7 +19431,7 @@
    "utvalg": false,
    "verdi_per_aksje": null,
    "verdi_mot_kurs": null,
-   "kursendring_1aar": 0.1834,
+   "kursendring_1aar": 0.1958,
    "kurs_1aar": [
     40.35,
     40.6,
@@ -19482,7 +19484,7 @@
     45.75,
     49.3,
     48.25,
-    47.75
+    48.25
    ]
   },
   {
@@ -19495,14 +19497,14 @@
    "sektor_kode": "30",
    "bransje": "Banker",
    "bransje_kode": "301010",
-   "kurs": 223.0,
-   "markedsverdi_mrd": 82.89,
+   "kurs": 224.5,
+   "markedsverdi_mrd": 83.45,
    "ev_omsetning": null,
    "ev_ebitda": null,
    "ev_ebit": null,
-   "p_e": 12.92,
-   "pris_bok": 1.622,
-   "utbytte": 0.0385,
+   "p_e": 13.0,
+   "pris_bok": 1.633,
+   "utbytte": 0.03824,
    "ebitda_margin": null,
    "ebit_margin": null,
    "vekst": null,
@@ -19515,7 +19517,7 @@
    "utvalg": true,
    "verdi_per_aksje": null,
    "verdi_mot_kurs": null,
-   "kursendring_1aar": 0.1401,
+   "kursendring_1aar": 0.1478,
    "kurs_1aar": [
     195.6,
     198.4,
@@ -19568,7 +19570,7 @@
     232.0,
     235.5,
     222.0,
-    223.0
+    224.5
    ]
   },
   {
@@ -19581,7 +19583,7 @@
    "sektor_kode": "30",
    "bransje": "Banker",
    "bransje_kode": "301010",
-   "kurs": 209.0,
+   "kurs": 209.1,
    "markedsverdi_mrd": 0.63,
    "ev_omsetning": null,
    "ev_ebitda": null,
@@ -19601,7 +19603,7 @@
    "utvalg": false,
    "verdi_per_aksje": null,
    "verdi_mot_kurs": null,
-   "kursendring_1aar": 0.05556,
+   "kursendring_1aar": 0.05606,
    "kurs_1aar": [
     198.0,
     198.1,
@@ -19654,7 +19656,7 @@
     208.0,
     215.9,
     215.85,
-    209.0
+    209.1
    ]
   },
   {
@@ -19667,13 +19669,13 @@
    "sektor_kode": "30",
    "bransje": "Banker",
    "bransje_kode": "301010",
-   "kurs": 202.55,
-   "markedsverdi_mrd": 35.1,
+   "kurs": 203.55,
+   "markedsverdi_mrd": 35.27,
    "ev_omsetning": null,
    "ev_ebitda": null,
    "ev_ebit": null,
-   "p_e": 12.66,
-   "pris_bok": 1.742,
+   "p_e": 12.72,
+   "pris_bok": 1.751,
    "utbytte": null,
    "ebitda_margin": null,
    "ebit_margin": null,
@@ -19687,7 +19689,7 @@
    "utvalg": true,
    "verdi_per_aksje": null,
    "verdi_mot_kurs": null,
-   "kursendring_1aar": 0.04235,
+   "kursendring_1aar": 0.0475,
    "kurs_1aar": [
     194.32,
     198.06,
@@ -19740,7 +19742,7 @@
     203.8,
     206.0,
     198.32,
-    202.55
+    203.55
    ]
   },
   {
@@ -19839,10 +19841,10 @@
    "sektor_kode": "60",
    "bransje": "Olje, gass og kull",
    "bransje_kode": "601010",
-   "kurs": 1.41,
+   "kurs": 1.405,
    "markedsverdi_mrd": 0.65,
-   "ev_omsetning": 0.6694,
-   "ev_ebitda": 9.743,
+   "ev_omsetning": 0.668,
+   "ev_ebitda": 9.722,
    "ev_ebit": null,
    "p_e": null,
    "pris_bok": null,
@@ -19859,7 +19861,7 @@
    "utvalg": false,
    "verdi_per_aksje": null,
    "verdi_mot_kurs": null,
-   "kursendring_1aar": 0.03676,
+   "kursendring_1aar": 0.03309,
    "kurs_1aar": [
     1.36,
     1.42,
@@ -19925,14 +19927,14 @@
    "sektor_kode": "65",
    "bransje": "Kraft",
    "bransje_kode": "651010",
-   "kurs": 91.5,
-   "markedsverdi_mrd": 14.63,
+   "kurs": 92.1,
+   "markedsverdi_mrd": 14.73,
    "ev_omsetning": null,
    "ev_ebitda": null,
    "ev_ebit": null,
-   "p_e": 14.96,
+   "p_e": 15.06,
    "pris_bok": null,
-   "utbytte": 0.01134,
+   "utbytte": 0.01127,
    "ebitda_margin": 0.7533,
    "ebit_margin": 0.5304,
    "vekst": -0.2032,
@@ -19945,7 +19947,7 @@
    "utvalg": false,
    "verdi_per_aksje": null,
    "verdi_mot_kurs": null,
-   "kursendring_1aar": -0.1193,
+   "kursendring_1aar": -0.1136,
    "kurs_1aar": [
     103.9,
     106.2,
@@ -19998,7 +20000,7 @@
     85.2,
     91.4,
     93.2,
-    91.5
+    92.1
    ]
   },
   {
@@ -20011,8 +20013,8 @@
    "sektor_kode": "60",
    "bransje": "Olje, gass og kull",
    "bransje_kode": "601010",
-   "kurs": 1.75,
-   "markedsverdi_mrd": 0.92,
+   "kurs": 1.73,
+   "markedsverdi_mrd": 0.91,
    "ev_omsetning": null,
    "ev_ebitda": null,
    "ev_ebit": null,
@@ -20031,7 +20033,7 @@
    "utvalg": false,
    "verdi_per_aksje": null,
    "verdi_mot_kurs": null,
-   "kursendring_1aar": -0.05914,
+   "kursendring_1aar": -0.06989,
    "kurs_1aar": [
     1.86,
     1.86,
@@ -20084,7 +20086,7 @@
     1.82,
     1.75,
     1.74,
-    1.75
+    1.73
    ]
   },
   {
@@ -20097,8 +20099,8 @@
    "sektor_kode": "60",
    "bransje": "Olje, gass og kull",
    "bransje_kode": "601010",
-   "kurs": 27.55,
-   "markedsverdi_mrd": 4.23,
+   "kurs": 27.9,
+   "markedsverdi_mrd": 4.28,
    "ev_omsetning": null,
    "ev_ebitda": null,
    "ev_ebit": null,
@@ -20117,7 +20119,7 @@
    "utvalg": false,
    "verdi_per_aksje": null,
    "verdi_mot_kurs": null,
-   "kursendring_1aar": 0.3603,
+   "kursendring_1aar": 0.3775,
    "kurs_1aar": [
     20.25,
     20.21,
@@ -20170,7 +20172,7 @@
     26.15,
     27.6,
     25.85,
-    27.55
+    27.9
    ]
   },
   {
@@ -20183,8 +20185,8 @@
    "sektor_kode": "65",
    "bransje": "Kraft",
    "bransje_kode": "651010",
-   "kurs": 2.28,
-   "markedsverdi_mrd": 0.27,
+   "kurs": 2.31,
+   "markedsverdi_mrd": 0.28,
    "ev_omsetning": null,
    "ev_ebitda": null,
    "ev_ebit": null,
@@ -20203,7 +20205,7 @@
    "utvalg": false,
    "verdi_per_aksje": null,
    "verdi_mot_kurs": null,
-   "kursendring_1aar": 0.2737,
+   "kursendring_1aar": 0.2905,
    "kurs_1aar": [
     1.79,
     1.8,
@@ -20256,7 +20258,7 @@
     1.9,
     1.91,
     2.19,
-    2.28
+    2.31
    ]
   },
   {
@@ -20269,13 +20271,13 @@
    "sektor_kode": "30",
    "bransje": "Banker",
    "bransje_kode": "301010",
-   "kurs": 350.05,
-   "markedsverdi_mrd": 2.02,
+   "kurs": 356.55,
+   "markedsverdi_mrd": 2.06,
    "ev_omsetning": null,
    "ev_ebitda": null,
    "ev_ebit": null,
-   "p_e": 13.55,
-   "pris_bok": 1.15,
+   "p_e": 13.81,
+   "pris_bok": 1.171,
    "utbytte": null,
    "ebitda_margin": null,
    "ebit_margin": null,
@@ -20289,7 +20291,7 @@
    "utvalg": false,
    "verdi_per_aksje": null,
    "verdi_mot_kurs": null,
-   "kursendring_1aar": 0.03903,
+   "kursendring_1aar": 0.05833,
    "kurs_1aar": [
     336.9,
     349.9,
@@ -20342,7 +20344,7 @@
     345.0,
     349.95,
     356.75,
-    350.05
+    356.55
    ]
   },
   {
@@ -20355,14 +20357,14 @@
    "sektor_kode": "15",
    "bransje": "Telekomoperatører",
    "bransje_kode": "151020",
-   "kurs": 67.2,
-   "markedsverdi_mrd": 6.59,
-   "ev_omsetning": 8.709,
-   "ev_ebitda": 67.44,
-   "ev_ebit": 96.61,
-   "p_e": 141.4,
+   "kurs": 67.4,
+   "markedsverdi_mrd": 6.61,
+   "ev_omsetning": 8.758,
+   "ev_ebitda": 67.82,
+   "ev_ebit": 97.16,
+   "p_e": 142.2,
    "pris_bok": null,
-   "utbytte": 0.008548,
+   "utbytte": 0.0085,
    "ebitda_margin": 0.1291,
    "ebit_margin": 0.09014,
    "vekst": 0.3588,
@@ -20375,7 +20377,7 @@
    "utvalg": false,
    "verdi_per_aksje": null,
    "verdi_mot_kurs": null,
-   "kursendring_1aar": 1.294,
+   "kursendring_1aar": 1.3,
    "kurs_1aar": [
     29.3,
     29.5,
@@ -20428,7 +20430,7 @@
     57.2,
     60.0,
     61.4,
-    67.2
+    67.4
    ]
   },
   {
@@ -20441,14 +20443,14 @@
    "sektor_kode": "50",
    "bransje": "Transport",
    "bransje_kode": "502060",
-   "kurs": 340.0,
-   "markedsverdi_mrd": 19.9,
-   "ev_omsetning": 1.61,
-   "ev_ebitda": 5.811,
-   "ev_ebit": 10.45,
-   "p_e": 5.711,
+   "kurs": 343.5,
+   "markedsverdi_mrd": 20.1,
+   "ev_omsetning": 1.619,
+   "ev_ebitda": 5.845,
+   "ev_ebit": 10.51,
+   "p_e": 5.785,
    "pris_bok": null,
-   "utbytte": 0.06702,
+   "utbytte": 0.06617,
    "ebitda_margin": 0.277,
    "ebit_margin": 0.154,
    "vekst": -0.04208,
@@ -20463,7 +20465,7 @@
    "utvalg": false,
    "verdi_per_aksje": null,
    "verdi_mot_kurs": null,
-   "kursendring_1aar": 0.07765,
+   "kursendring_1aar": 0.08875,
    "kurs_1aar": [
     315.5,
     326.0,
@@ -20516,7 +20518,7 @@
     325.5,
     336.0,
     327.0,
-    340.0
+    343.5
    ]
   },
   {
@@ -20529,7 +20531,7 @@
    "sektor_kode": "60",
    "bransje": "Olje, gass og kull",
    "bransje_kode": "601010",
-   "kurs": 1.5216,
+   "kurs": 1.52,
    "markedsverdi_mrd": 4.39,
    "ev_omsetning": null,
    "ev_ebitda": null,
@@ -20593,14 +20595,14 @@
    "sektor_kode": "30",
    "bransje": "Banker",
    "bransje_kode": "301010",
-   "kurs": 186.0,
-   "markedsverdi_mrd": 1.69,
+   "kurs": 185.2,
+   "markedsverdi_mrd": 1.68,
    "ev_omsetning": null,
    "ev_ebitda": null,
    "ev_ebit": null,
-   "p_e": 11.87,
-   "pris_bok": 1.12,
-   "utbytte": -0.04568,
+   "p_e": 11.82,
+   "pris_bok": 1.115,
+   "utbytte": -0.04588,
    "ebitda_margin": null,
    "ebit_margin": null,
    "vekst": null,
@@ -20613,7 +20615,7 @@
    "utvalg": false,
    "verdi_per_aksje": null,
    "verdi_mot_kurs": null,
-   "kursendring_1aar": 0.03345,
+   "kursendring_1aar": 0.029,
    "kurs_1aar": [
     179.98,
     175.02,
@@ -20666,7 +20668,7 @@
     186.5,
     186.0,
     186.0,
-    186.0
+    185.2
    ]
   },
   {
@@ -20679,14 +20681,14 @@
    "sektor_kode": "50",
    "bransje": "Bygg og byggematerialer",
    "bransje_kode": "501010",
-   "kurs": 104.6,
-   "markedsverdi_mrd": 10.55,
-   "ev_omsetning": 0.546,
-   "ev_ebitda": 9.41,
-   "ev_ebit": 11.16,
-   "p_e": 18.78,
+   "kurs": 104.8,
+   "markedsverdi_mrd": 10.57,
+   "ev_omsetning": 0.5477,
+   "ev_ebitda": 9.44,
+   "ev_ebit": 11.19,
+   "p_e": 18.81,
    "pris_bok": null,
-   "utbytte": 0.07107,
+   "utbytte": 0.07093,
    "ebitda_margin": 0.05802,
    "ebit_margin": 0.04893,
    "vekst": 0.1178,
@@ -20699,7 +20701,7 @@
    "utvalg": false,
    "verdi_per_aksje": null,
    "verdi_mot_kurs": null,
-   "kursendring_1aar": 0.7324,
+   "kursendring_1aar": 0.7357,
    "kurs_1aar": [
     60.38,
     62.99,
@@ -20752,7 +20754,7 @@
     97.2,
     103.0,
     100.4,
-    104.6
+    104.8
    ]
   },
   {
@@ -20765,13 +20767,13 @@
    "sektor_kode": "30",
    "bransje": "Banker",
    "bransje_kode": "301010",
-   "kurs": 474.0,
-   "markedsverdi_mrd": 5.87,
+   "kurs": 465.0,
+   "markedsverdi_mrd": 5.76,
    "ev_omsetning": null,
    "ev_ebitda": null,
    "ev_ebit": null,
-   "p_e": 10.57,
-   "pris_bok": 1.239,
+   "p_e": 10.37,
+   "pris_bok": 1.215,
    "utbytte": 0.0,
    "ebitda_margin": null,
    "ebit_margin": null,
@@ -20785,7 +20787,7 @@
    "utvalg": false,
    "verdi_per_aksje": null,
    "verdi_mot_kurs": null,
-   "kursendring_1aar": 0.0372,
+   "kursendring_1aar": 0.01751,
    "kurs_1aar": [
     457.0,
     453.3,
@@ -20838,7 +20840,7 @@
     462.95,
     463.0,
     474.0,
-    474.0
+    465.0
    ]
   },
   {
@@ -20851,14 +20853,14 @@
    "sektor_kode": "60",
    "bransje": "Olje, gass og kull",
    "bransje_kode": "601010",
-   "kurs": 75.0,
-   "markedsverdi_mrd": 6.18,
-   "ev_omsetning": 3.178,
-   "ev_ebitda": 6.32,
-   "ev_ebit": 9.781,
-   "p_e": 4.395,
+   "kurs": 77.0,
+   "markedsverdi_mrd": 6.34,
+   "ev_omsetning": 3.24,
+   "ev_ebitda": 6.444,
+   "ev_ebit": 9.974,
+   "p_e": 4.523,
    "pris_bok": null,
-   "utbytte": 0.006663,
+   "utbytte": 0.006473,
    "ebitda_margin": 0.5028,
    "ebit_margin": 0.3249,
    "vekst": 0.1083,
@@ -20871,7 +20873,7 @@
    "utvalg": false,
    "verdi_per_aksje": null,
    "verdi_mot_kurs": null,
-   "kursendring_1aar": 0.7786,
+   "kursendring_1aar": 0.826,
    "kurs_1aar": [
     42.17,
     42.27,
@@ -20924,7 +20926,7 @@
     71.4,
     74.5,
     70.4,
-    75.0
+    77.0
    ]
   },
   {
@@ -20937,8 +20939,8 @@
    "sektor_kode": "20",
    "bransje": "Legemidler og bioteknologi",
    "bransje_kode": "201030",
-   "kurs": 0.096,
-   "markedsverdi_mrd": 0.26,
+   "kurs": 0.099,
+   "markedsverdi_mrd": 0.27,
    "ev_omsetning": null,
    "ev_ebitda": null,
    "ev_ebit": null,
@@ -20957,7 +20959,7 @@
    "utvalg": false,
    "verdi_per_aksje": null,
    "verdi_mot_kurs": null,
-   "kursendring_1aar": 0.6,
+   "kursendring_1aar": 0.65,
    "kurs_1aar": [
     0.06,
     0.09,
@@ -21023,13 +21025,13 @@
    "sektor_kode": "30",
    "bransje": "Banker",
    "bransje_kode": "301010",
-   "kurs": 290.0,
+   "kurs": 289.0,
    "markedsverdi_mrd": 0.18,
    "ev_omsetning": null,
    "ev_ebitda": null,
    "ev_ebit": null,
-   "p_e": 13.95,
-   "pris_bok": 1.111,
+   "p_e": 13.9,
+   "pris_bok": 1.107,
    "utbytte": null,
    "ebitda_margin": null,
    "ebit_margin": null,
@@ -21043,7 +21045,7 @@
    "utvalg": false,
    "verdi_per_aksje": null,
    "verdi_mot_kurs": null,
-   "kursendring_1aar": 0.02492,
+   "kursendring_1aar": 0.02138,
    "kurs_1aar": [
     282.95,
     277.0,
@@ -21096,7 +21098,7 @@
     293.1,
     289.4,
     294.75,
-    290.0
+    289.0
    ]
   },
   {
@@ -21109,14 +21111,14 @@
    "sektor_kode": "60",
    "bransje": "Olje, gass og kull",
    "bransje_kode": "601010",
-   "kurs": 31.15,
-   "markedsverdi_mrd": 14.5,
-   "ev_omsetning": 3.366,
-   "ev_ebitda": 7.233,
-   "ev_ebit": 10.16,
-   "p_e": 6.844,
+   "kurs": 31.7,
+   "markedsverdi_mrd": 14.75,
+   "ev_omsetning": 3.416,
+   "ev_ebitda": 7.341,
+   "ev_ebit": 10.31,
+   "p_e": 6.983,
    "pris_bok": null,
-   "utbytte": 0.07372,
+   "utbytte": 0.07225,
    "ebitda_margin": 0.4653,
    "ebit_margin": 0.3314,
    "vekst": 0.04816,
@@ -21129,7 +21131,7 @@
    "utvalg": false,
    "verdi_per_aksje": null,
    "verdi_mot_kurs": null,
-   "kursendring_1aar": 0.7422,
+   "kursendring_1aar": 0.7729,
    "kurs_1aar": [
     17.88,
     18.24,
@@ -21182,7 +21184,7 @@
     28.05,
     29.7,
     28.25,
-    31.15
+    31.7
    ]
   },
   {
@@ -21195,13 +21197,13 @@
    "sektor_kode": "30",
    "bransje": "Banker",
    "bransje_kode": "301010",
-   "kurs": 71.15,
-   "markedsverdi_mrd": 1.48,
+   "kurs": 70.51,
+   "markedsverdi_mrd": 1.46,
    "ev_omsetning": null,
    "ev_ebitda": null,
    "ev_ebit": null,
-   "p_e": 14.38,
-   "pris_bok": 1.152,
+   "p_e": 14.25,
+   "pris_bok": 1.141,
    "utbytte": null,
    "ebitda_margin": null,
    "ebit_margin": null,
@@ -21215,7 +21217,7 @@
    "utvalg": false,
    "verdi_per_aksje": null,
    "verdi_mot_kurs": null,
-   "kursendring_1aar": -0.08182,
+   "kursendring_1aar": -0.09008,
    "kurs_1aar": [
     77.49,
     80.19,
@@ -21268,7 +21270,7 @@
     70.81,
     70.34,
     69.9,
-    71.15
+    70.51
    ]
   },
   {
@@ -21281,13 +21283,13 @@
    "sektor_kode": "30",
    "bransje": "Banker",
    "bransje_kode": "301010",
-   "kurs": 201.7,
-   "markedsverdi_mrd": 27.4,
+   "kurs": 203.95,
+   "markedsverdi_mrd": 27.71,
    "ev_omsetning": null,
    "ev_ebitda": null,
    "ev_ebit": null,
-   "p_e": 12.3,
-   "pris_bok": 1.46,
+   "p_e": 12.44,
+   "pris_bok": 1.476,
    "utbytte": null,
    "ebitda_margin": null,
    "ebit_margin": null,
@@ -21301,7 +21303,7 @@
    "utvalg": false,
    "verdi_per_aksje": null,
    "verdi_mot_kurs": null,
-   "kursendring_1aar": 0.003483,
+   "kursendring_1aar": 0.01468,
    "kurs_1aar": [
     201.0,
     205.85,
@@ -21354,7 +21356,7 @@
     207.9,
     209.2,
     199.6,
-    201.7
+    203.95
    ]
   },
   {
@@ -21367,14 +21369,14 @@
    "sektor_kode": "30",
    "bransje": "Livsforsikring",
    "bransje_kode": "303010",
-   "kurs": 203.0,
-   "markedsverdi_mrd": 86.78,
+   "kurs": 204.4,
+   "markedsverdi_mrd": 87.38,
    "ev_omsetning": null,
    "ev_ebitda": null,
    "ev_ebit": null,
-   "p_e": 21.69,
-   "pris_bok": 2.599,
-   "utbytte": 0.02337,
+   "p_e": 21.84,
+   "pris_bok": 2.617,
+   "utbytte": 0.02321,
    "ebitda_margin": null,
    "ebit_margin": null,
    "vekst": 0.1426,
@@ -21386,8 +21388,8 @@
    "status": "verdsatt",
    "utvalg": true,
    "verdi_per_aksje": 203.321,
-   "verdi_mot_kurs": 0.001581,
-   "kursendring_1aar": 0.1871,
+   "verdi_mot_kurs": -0.005279,
+   "kursendring_1aar": 0.1953,
    "kurs_1aar": [
     171.0,
     172.7,
@@ -21440,7 +21442,7 @@
     202.6,
     207.6,
     195.9,
-    203.0
+    204.4
    ]
   },
   {
@@ -21453,12 +21455,12 @@
    "sektor_kode": "65",
    "bransje": "Gass, vann og flerforsyning",
    "bransje_kode": "651020",
-   "kurs": 98.0,
-   "markedsverdi_mrd": 0.87,
-   "ev_omsetning": 2.72,
-   "ev_ebitda": 11.88,
-   "ev_ebit": 18.27,
-   "p_e": 27.24,
+   "kurs": 99.0,
+   "markedsverdi_mrd": 0.88,
+   "ev_omsetning": 2.742,
+   "ev_ebitda": 11.98,
+   "ev_ebit": 18.41,
+   "p_e": 27.52,
    "pris_bok": null,
    "utbytte": null,
    "ebitda_margin": 0.229,
@@ -21473,7 +21475,7 @@
    "utvalg": false,
    "verdi_per_aksje": null,
    "verdi_mot_kurs": null,
-   "kursendring_1aar": 0.4412,
+   "kursendring_1aar": 0.4559,
    "kurs_1aar": [
     68.0,
     77.0,
@@ -21526,7 +21528,7 @@
     97.0,
     96.8,
     98.8,
-    98.0
+    99.0
    ]
   },
   {
@@ -21625,7 +21627,7 @@
    "sektor_kode": "50",
    "bransje": "Transport",
    "bransje_kode": "502060",
-   "kurs": 44.9,
+   "kurs": 45.4,
    "markedsverdi_mrd": 0.61,
    "ev_omsetning": null,
    "ev_ebitda": null,
@@ -21645,7 +21647,7 @@
    "utvalg": false,
    "verdi_per_aksje": null,
    "verdi_mot_kurs": null,
-   "kursendring_1aar": 0.1367,
+   "kursendring_1aar": 0.1494,
    "kurs_1aar": [
     39.5,
     38.6,
@@ -21698,7 +21700,7 @@
     41.3,
     42.0,
     43.6,
-    44.9
+    45.4
    ]
   },
   {
@@ -21711,14 +21713,14 @@
    "sektor_kode": "60",
    "bransje": "Olje, gass og kull",
    "bransje_kode": "601010",
-   "kurs": 392.2,
-   "markedsverdi_mrd": 117.5,
-   "ev_omsetning": 1.661,
+   "kurs": 400.8,
+   "markedsverdi_mrd": 120.08,
+   "ev_omsetning": 1.702,
    "ev_ebitda": null,
-   "ev_ebit": 15.28,
-   "p_e": 28.71,
+   "ev_ebit": 15.65,
+   "p_e": 29.41,
    "pris_bok": null,
-   "utbytte": 0.03186,
+   "utbytte": 0.03109,
    "ebitda_margin": null,
    "ebit_margin": 0.1088,
    "vekst": 0.03646,
@@ -21733,7 +21735,7 @@
    "utvalg": true,
    "verdi_per_aksje": null,
    "verdi_mot_kurs": null,
-   "kursendring_1aar": 0.9076,
+   "kursendring_1aar": 0.9494,
    "kurs_1aar": [
     205.6,
     203.2,
@@ -21786,7 +21788,7 @@
     378.0,
     383.0,
     371.6,
-    392.2
+    400.8
    ]
   },
   {
@@ -21799,14 +21801,14 @@
    "sektor_kode": "10",
    "bransje": "Programvare og IT-tjenester",
    "bransje_kode": "101010",
-   "kurs": 97.3,
-   "markedsverdi_mrd": 21.51,
-   "ev_omsetning": 1.17,
+   "kurs": 98.0,
+   "markedsverdi_mrd": 21.67,
+   "ev_omsetning": 1.182,
    "ev_ebitda": null,
    "ev_ebit": null,
-   "p_e": 2082.0,
+   "p_e": 2098.0,
    "pris_bok": null,
-   "utbytte": 0.02434,
+   "utbytte": 0.02414,
    "ebitda_margin": null,
    "ebit_margin": null,
    "vekst": 0.2245,
@@ -21819,7 +21821,7 @@
    "utvalg": false,
    "verdi_per_aksje": null,
    "verdi_mot_kurs": null,
-   "kursendring_1aar": -0.1441,
+   "kursendring_1aar": -0.1379,
    "kurs_1aar": [
     113.68,
     115.92,
@@ -21872,7 +21874,7 @@
     93.8,
     96.1,
     93.1,
-    97.3
+    98.0
    ]
   },
   {
@@ -21885,10 +21887,10 @@
    "sektor_kode": "10",
    "bransje": "Programvare og IT-tjenester",
    "bransje_kode": "101010",
-   "kurs": 1.875,
-   "markedsverdi_mrd": 0.27,
-   "ev_omsetning": 0.4238,
-   "ev_ebitda": 43.57,
+   "kurs": 1.81,
+   "markedsverdi_mrd": 0.26,
+   "ev_omsetning": 0.4145,
+   "ev_ebitda": 42.61,
    "ev_ebit": null,
    "p_e": null,
    "pris_bok": null,
@@ -21905,7 +21907,7 @@
    "utvalg": false,
    "verdi_per_aksje": null,
    "verdi_mot_kurs": null,
-   "kursendring_1aar": -0.7006,
+   "kursendring_1aar": -0.711,
    "kurs_1aar": [
     6.26,
     5.89,
@@ -21958,7 +21960,7 @@
     1.38,
     1.37,
     1.29,
-    1.88
+    1.81
    ]
   },
   {
@@ -21971,9 +21973,9 @@
    "sektor_kode": "55",
    "bransje": "Industrimaterialer",
    "bransje_kode": "551010",
-   "kurs": 8.2,
-   "markedsverdi_mrd": 1.87,
-   "ev_omsetning": 7.316,
+   "kurs": 8.3,
+   "markedsverdi_mrd": 1.89,
+   "ev_omsetning": 7.398,
    "ev_ebitda": null,
    "ev_ebit": null,
    "p_e": null,
@@ -21991,7 +21993,7 @@
    "utvalg": false,
    "verdi_per_aksje": null,
    "verdi_mot_kurs": null,
-   "kursendring_1aar": 1.662,
+   "kursendring_1aar": 1.695,
    "kurs_1aar": [
     3.08,
     3.15,
@@ -22044,7 +22046,7 @@
     7.4,
     9.68,
     7.74,
-    8.2
+    8.3
    ]
   },
   {
@@ -22057,14 +22059,14 @@
    "sektor_kode": "15",
    "bransje": "Telekomoperatører",
    "bransje_kode": "151020",
-   "kurs": 136.7,
-   "markedsverdi_mrd": 187.05,
-   "ev_omsetning": 3.208,
-   "ev_ebitda": 6.153,
-   "ev_ebit": 10.29,
-   "p_e": 9.44,
+   "kurs": 138.1,
+   "markedsverdi_mrd": 188.97,
+   "ev_omsetning": 3.234,
+   "ev_ebitda": 6.202,
+   "ev_ebit": 10.38,
+   "p_e": 9.537,
    "pris_bok": null,
-   "utbytte": 0.07022,
+   "utbytte": 0.06951,
    "ebitda_margin": 0.5214,
    "ebit_margin": 0.3117,
    "vekst": 0.01406,
@@ -22076,8 +22078,8 @@
    "status": "verdsatt",
    "utvalg": true,
    "verdi_per_aksje": 138.4078,
-   "verdi_mot_kurs": 0.01249,
-   "kursendring_1aar": -0.04539,
+   "verdi_mot_kurs": 0.002229,
+   "kursendring_1aar": -0.03561,
    "kurs_1aar": [
     143.2,
     146.7,
@@ -22130,7 +22132,7 @@
     132.1,
     133.7,
     136.1,
-    136.7
+    138.1
    ]
   },
   {
@@ -22143,14 +22145,14 @@
    "sektor_kode": "60",
    "bransje": "Olje, gass og kull",
    "bransje_kode": "601010",
-   "kurs": 146.5,
-   "markedsverdi_mrd": 28.8,
-   "ev_omsetning": 2.317,
+   "kurs": 149.3,
+   "markedsverdi_mrd": 29.35,
+   "ev_omsetning": 2.359,
    "ev_ebitda": null,
-   "ev_ebit": 19.4,
-   "p_e": 158.2,
+   "ev_ebit": 19.74,
+   "p_e": 161.6,
    "pris_bok": null,
-   "utbytte": 0.04204,
+   "utbytte": 0.04115,
    "ebitda_margin": null,
    "ebit_margin": 0.1195,
    "vekst": 0.1583,
@@ -22163,7 +22165,7 @@
    "utvalg": true,
    "verdi_per_aksje": null,
    "verdi_mot_kurs": null,
-   "kursendring_1aar": 0.6648,
+   "kursendring_1aar": 0.6966,
    "kurs_1aar": [
     88.0,
     91.65,
@@ -22216,7 +22218,7 @@
     137.6,
     143.6,
     132.9,
-    146.5
+    149.3
    ]
   },
   {
@@ -22229,12 +22231,12 @@
    "sektor_kode": "30",
    "bransje": "Banker",
    "bransje_kode": "301010",
-   "kurs": 109.02,
-   "markedsverdi_mrd": 0.59,
+   "kurs": 110.0,
+   "markedsverdi_mrd": 0.6,
    "ev_omsetning": null,
    "ev_ebitda": null,
    "ev_ebit": null,
-   "p_e": 21.92,
+   "p_e": 22.12,
    "pris_bok": null,
    "utbytte": null,
    "ebitda_margin": null,
@@ -22249,7 +22251,7 @@
    "utvalg": false,
    "verdi_per_aksje": null,
    "verdi_mot_kurs": null,
-   "kursendring_1aar": -0.07233,
+   "kursendring_1aar": -0.06399,
    "kurs_1aar": [
     117.52,
     122.0,
@@ -22302,7 +22304,7 @@
     113.96,
     111.0,
     113.0,
-    109.02
+    110.0
    ]
   },
   {
@@ -22315,14 +22317,14 @@
    "sektor_kode": "50",
    "bransje": "Maskiner og industriutstyr",
    "bransje_kode": "502040",
-   "kurs": 81.6,
-   "markedsverdi_mrd": 24.16,
-   "ev_omsetning": 2.165,
-   "ev_ebitda": 10.88,
-   "ev_ebit": 19.28,
-   "p_e": 24.38,
+   "kurs": 82.85,
+   "markedsverdi_mrd": 24.53,
+   "ev_omsetning": 2.198,
+   "ev_ebitda": 11.04,
+   "ev_ebit": 19.58,
+   "p_e": 24.86,
    "pris_bok": null,
-   "utbytte": 0.02417,
+   "utbytte": 0.0237,
    "ebitda_margin": 0.199,
    "ebit_margin": 0.1123,
    "vekst": -0.02174,
@@ -22335,7 +22337,7 @@
    "utvalg": true,
    "verdi_per_aksje": null,
    "verdi_mot_kurs": null,
-   "kursendring_1aar": -0.3795,
+   "kursendring_1aar": -0.37,
    "kurs_1aar": [
     131.5,
     136.0,
@@ -22388,7 +22390,7 @@
     82.35,
     79.15,
     81.2,
-    81.6
+    82.85
    ]
   },
   {
@@ -22401,9 +22403,9 @@
    "sektor_kode": "20",
    "bransje": "Legemidler og bioteknologi",
    "bransje_kode": "201030",
-   "kurs": 3.195,
-   "markedsverdi_mrd": 1.35,
-   "ev_omsetning": 1598.0,
+   "kurs": 3.245,
+   "markedsverdi_mrd": 1.37,
+   "ev_omsetning": 1623.0,
    "ev_ebitda": null,
    "ev_ebit": null,
    "p_e": null,
@@ -22421,7 +22423,7 @@
    "utvalg": true,
    "verdi_per_aksje": null,
    "verdi_mot_kurs": null,
-   "kursendring_1aar": -0.3371,
+   "kursendring_1aar": -0.3268,
    "kurs_1aar": [
     4.82,
     5.25,
@@ -22474,7 +22476,7 @@
     2.99,
     2.99,
     3.2,
-    3.19
+    3.25
    ]
   },
   {
@@ -22573,14 +22575,14 @@
    "sektor_kode": "60",
    "bransje": "Olje, gass og kull",
    "bransje_kode": "601010",
-   "kurs": 44.05,
-   "markedsverdi_mrd": 109.97,
-   "ev_omsetning": 1.216,
-   "ev_ebitda": 1.472,
-   "ev_ebit": 2.196,
-   "p_e": 7.171,
+   "kurs": 44.8,
+   "markedsverdi_mrd": 111.84,
+   "ev_omsetning": 1.234,
+   "ev_ebitda": 1.494,
+   "ev_ebit": 2.229,
+   "p_e": 7.312,
    "pris_bok": null,
-   "utbytte": 0.1059,
+   "utbytte": 0.1038,
    "ebitda_margin": 0.8261,
    "ebit_margin": 0.5538,
    "vekst": 0.08664,
@@ -22591,9 +22593,9 @@
    "engangs": null,
    "status": "verdsatt",
    "utvalg": true,
-   "verdi_per_aksje": 12.6117,
-   "verdi_mot_kurs": -0.7137,
-   "kursendring_1aar": 0.394,
+   "verdi_per_aksje": 12.579,
+   "verdi_mot_kurs": -0.7192,
+   "kursendring_1aar": 0.4177,
    "kurs_1aar": [
     31.6,
     33.0,
@@ -22646,7 +22648,7 @@
     44.89,
     45.04,
     42.19,
-    44.05
+    44.8
    ]
   },
   {
@@ -22659,14 +22661,14 @@
    "sektor_kode": "50",
    "bransje": "Bygg og byggematerialer",
    "bransje_kode": "501010",
-   "kurs": 243.0,
-   "markedsverdi_mrd": 32.79,
-   "ev_omsetning": 0.7064,
-   "ev_ebitda": 9.956,
-   "ev_ebit": 15.58,
-   "p_e": 21.12,
+   "kurs": 245.0,
+   "markedsverdi_mrd": 33.06,
+   "ev_omsetning": 0.7126,
+   "ev_ebitda": 10.04,
+   "ev_ebit": 15.72,
+   "p_e": 21.29,
    "pris_bok": null,
-   "utbytte": 0.03705,
+   "utbytte": 0.03675,
    "ebitda_margin": 0.07095,
    "ebit_margin": 0.04534,
    "vekst": 0.04203,
@@ -22679,7 +22681,7 @@
    "utvalg": true,
    "verdi_per_aksje": null,
    "verdi_mot_kurs": null,
-   "kursendring_1aar": 0.3998,
+   "kursendring_1aar": 0.4113,
    "kurs_1aar": [
     173.6,
     178.6,
@@ -22732,7 +22734,7 @@
     235.0,
     242.5,
     239.5,
-    243.0
+    245.0
    ]
   },
   {
@@ -22745,14 +22747,14 @@
    "sektor_kode": "10",
    "bransje": "Programvare og IT-tjenester",
    "bransje_kode": "101010",
-   "kurs": 234.0,
-   "markedsverdi_mrd": 49.35,
-   "ev_omsetning": 7.875,
-   "ev_ebitda": 28.01,
-   "ev_ebit": 40.54,
+   "kurs": 235.4,
+   "markedsverdi_mrd": 49.65,
+   "ev_omsetning": 7.922,
+   "ev_ebitda": 28.18,
+   "ev_ebit": 40.78,
    "p_e": null,
    "pris_bok": null,
-   "utbytte": 0.02042,
+   "utbytte": 0.0203,
    "ebitda_margin": 0.2811,
    "ebit_margin": 0.1942,
    "vekst": -0.01065,
@@ -22767,7 +22769,7 @@
    "utvalg": true,
    "verdi_per_aksje": null,
    "verdi_mot_kurs": null,
-   "kursendring_1aar": -0.1216,
+   "kursendring_1aar": -0.1164,
    "kurs_1aar": [
     266.4,
     280.0,
@@ -22820,7 +22822,7 @@
     221.2,
     235.2,
     233.4,
-    234.0
+    235.4
    ]
   },
   {
@@ -22833,14 +22835,14 @@
    "sektor_kode": "20",
    "bransje": "Legemidler og bioteknologi",
    "bransje_kode": "201030",
-   "kurs": 18.5,
+   "kurs": 18.4,
    "markedsverdi_mrd": 0.82,
-   "ev_omsetning": 1.778,
-   "ev_ebitda": 6.998,
-   "ev_ebit": 8.705,
-   "p_e": 10.97,
+   "ev_omsetning": 1.768,
+   "ev_ebitda": 6.959,
+   "ev_ebit": 8.657,
+   "p_e": 10.92,
    "pris_bok": null,
-   "utbytte": 0.06757,
+   "utbytte": 0.06794,
    "ebitda_margin": 0.254,
    "ebit_margin": 0.2042,
    "vekst": 0.05407,
@@ -22855,7 +22857,7 @@
    "utvalg": false,
    "verdi_per_aksje": null,
    "verdi_mot_kurs": null,
-   "kursendring_1aar": -0.09314,
+   "kursendring_1aar": -0.09804,
    "kurs_1aar": [
     20.4,
     20.8,
@@ -22908,7 +22910,7 @@
     19.25,
     18.7,
     18.6,
-    18.5
+    18.4
    ]
   },
   {
@@ -22921,8 +22923,8 @@
    "sektor_kode": "50",
    "bransje": "Transport",
    "bransje_kode": "502060",
-   "kurs": 157.0,
-   "markedsverdi_mrd": 11.58,
+   "kurs": 160.58,
+   "markedsverdi_mrd": 11.84,
    "ev_omsetning": null,
    "ev_ebitda": null,
    "ev_ebit": null,
@@ -22955,7 +22957,7 @@
     152.26,
     149.5,
     153.28,
-    157.0
+    160.58
    ]
   },
   {
@@ -22968,9 +22970,9 @@
    "sektor_kode": "60",
    "bransje": "Olje, gass og kull",
    "bransje_kode": "601010",
-   "kurs": 0.077,
+   "kurs": 0.07,
    "markedsverdi_mrd": 0.01,
-   "ev_omsetning": 0.9095,
+   "ev_omsetning": 0.9049,
    "ev_ebitda": null,
    "ev_ebit": null,
    "p_e": null,
@@ -22988,7 +22990,7 @@
    "utvalg": false,
    "verdi_per_aksje": null,
    "verdi_mot_kurs": null,
-   "kursendring_1aar": -0.7138,
+   "kursendring_1aar": -0.7398,
    "kurs_1aar": [
     0.27,
     0.25,
@@ -23041,7 +23043,7 @@
     0.07,
     0.09,
     0.12,
-    0.08
+    0.07
    ]
   },
   {
@@ -23054,9 +23056,9 @@
    "sektor_kode": "50",
    "bransje": "Maskiner og industriutstyr",
    "bransje_kode": "502040",
-   "kurs": 1.864,
-   "markedsverdi_mrd": 0.54,
-   "ev_omsetning": 0.7844,
+   "kurs": 2.145,
+   "markedsverdi_mrd": 0.63,
+   "ev_omsetning": 0.8636,
    "ev_ebitda": null,
    "ev_ebit": null,
    "p_e": null,
@@ -23074,7 +23076,7 @@
    "utvalg": false,
    "verdi_per_aksje": null,
    "verdi_mot_kurs": null,
-   "kursendring_1aar": -0.2775,
+   "kursendring_1aar": -0.1686,
    "kurs_1aar": [
     2.58,
     2.79,
@@ -23127,7 +23129,7 @@
     2.03,
     1.86,
     1.86,
-    1.86
+    2.15
    ]
   },
   {
@@ -23140,8 +23142,8 @@
    "sektor_kode": "60",
    "bransje": "Olje, gass og kull",
    "bransje_kode": "601010",
-   "kurs": 32.2,
-   "markedsverdi_mrd": 3.41,
+   "kurs": 32.8,
+   "markedsverdi_mrd": 3.47,
    "ev_omsetning": null,
    "ev_ebitda": null,
    "ev_ebit": null,
@@ -23160,7 +23162,7 @@
    "utvalg": false,
    "verdi_per_aksje": null,
    "verdi_mot_kurs": null,
-   "kursendring_1aar": 0.7596,
+   "kursendring_1aar": 0.7923,
    "kurs_1aar": [
     18.3,
     18.9,
@@ -23213,7 +23215,7 @@
     30.8,
     32.0,
     30.6,
-    32.2
+    32.8
    ]
   },
   {
@@ -23226,14 +23228,14 @@
    "sektor_kode": "30",
    "bransje": "Banker",
    "bransje_kode": "301010",
-   "kurs": 476.0,
-   "markedsverdi_mrd": 1.06,
+   "kurs": 468.0,
+   "markedsverdi_mrd": 1.04,
    "ev_omsetning": null,
    "ev_ebitda": null,
    "ev_ebit": null,
-   "p_e": 14.04,
-   "pris_bok": 1.294,
-   "utbytte": 0.0344,
+   "p_e": 13.81,
+   "pris_bok": 1.272,
+   "utbytte": 0.03499,
    "ebitda_margin": null,
    "ebit_margin": null,
    "vekst": null,
@@ -23246,7 +23248,7 @@
    "utvalg": false,
    "verdi_per_aksje": null,
    "verdi_mot_kurs": null,
-   "kursendring_1aar": 0.2268,
+   "kursendring_1aar": 0.2062,
    "kurs_1aar": [
     388.0,
     404.0,
@@ -23299,7 +23301,7 @@
     434.0,
     434.0,
     446.0,
-    476.0
+    468.0
    ]
   },
   {
@@ -23312,14 +23314,14 @@
    "sektor_kode": "50",
    "bransje": "Transport",
    "bransje_kode": "502060",
-   "kurs": 168.5,
-   "markedsverdi_mrd": 74.18,
-   "ev_omsetning": 1.753,
-   "ev_ebitda": 4.745,
-   "ev_ebit": 7.148,
-   "p_e": 7.331,
+   "kurs": 170.9,
+   "markedsverdi_mrd": 75.24,
+   "ev_omsetning": 1.777,
+   "ev_ebitda": 4.81,
+   "ev_ebit": 7.246,
+   "p_e": 7.455,
    "pris_bok": null,
-   "utbytte": 0.1327,
+   "utbytte": 0.1305,
    "ebitda_margin": 0.3695,
    "ebit_margin": 0.2452,
    "vekst": -0.01281,
@@ -23334,7 +23336,7 @@
    "utvalg": false,
    "verdi_per_aksje": null,
    "verdi_mot_kurs": null,
-   "kursendring_1aar": 0.8056,
+   "kursendring_1aar": 0.8313,
    "kurs_1aar": [
     93.32,
     96.13,
@@ -23387,7 +23389,7 @@
     163.6,
     176.2,
     164.0,
-    168.5
+    170.9
    ]
   },
   {
@@ -23400,7 +23402,7 @@
    "sektor_kode": "50",
    "bransje": "Transport",
    "bransje_kode": "502060",
-   "kurs": 24.8,
+   "kurs": 24.6,
    "markedsverdi_mrd": 0.83,
    "ev_omsetning": null,
    "ev_ebitda": null,
@@ -23420,7 +23422,7 @@
    "utvalg": false,
    "verdi_per_aksje": null,
    "verdi_mot_kurs": null,
-   "kursendring_1aar": 0.4675,
+   "kursendring_1aar": 0.4556,
    "kurs_1aar": [
     16.9,
     17.1,
@@ -23473,7 +23475,7 @@
     24.5,
     24.2,
     26.8,
-    24.8
+    24.6
    ]
   },
   {
@@ -23486,14 +23488,14 @@
    "sektor_kode": "10",
    "bransje": "Programvare og IT-tjenester",
    "bransje_kode": "101010",
-   "kurs": 11.75,
+   "kurs": 11.6,
    "markedsverdi_mrd": 0.33,
-   "ev_omsetning": 0.3385,
-   "ev_ebitda": 3.87,
-   "ev_ebit": 5.053,
-   "p_e": 8.206,
+   "ev_omsetning": 0.3334,
+   "ev_ebitda": 3.812,
+   "ev_ebit": 4.978,
+   "p_e": 8.102,
    "pris_bok": null,
-   "utbytte": 0.1882,
+   "utbytte": 0.1906,
    "ebitda_margin": 0.08746,
    "ebit_margin": 0.06699,
    "vekst": -0.04454,
@@ -23506,7 +23508,7 @@
    "utvalg": false,
    "verdi_per_aksje": null,
    "verdi_mot_kurs": null,
-   "kursendring_1aar": -0.3717,
+   "kursendring_1aar": -0.3797,
    "kurs_1aar": [
     18.7,
     18.5,
@@ -23559,7 +23561,7 @@
     11.5,
     11.9,
     11.35,
-    11.75
+    11.6
    ]
   },
   {
@@ -23572,12 +23574,12 @@
    "sektor_kode": "50",
    "bransje": "Transport",
    "bransje_kode": "502060",
-   "kurs": 965.0,
-   "markedsverdi_mrd": 40.63,
-   "ev_omsetning": 3.481,
-   "ev_ebitda": 23.73,
-   "ev_ebit": 40.52,
-   "p_e": 6.262,
+   "kurs": 967.0,
+   "markedsverdi_mrd": 40.78,
+   "ev_omsetning": 3.502,
+   "ev_ebitda": 23.87,
+   "ev_ebit": 40.76,
+   "p_e": 6.302,
    "pris_bok": null,
    "utbytte": null,
    "ebitda_margin": 0.1467,
@@ -23592,7 +23594,7 @@
    "utvalg": false,
    "verdi_per_aksje": null,
    "verdi_mot_kurs": null,
-   "kursendring_1aar": 0.693,
+   "kursendring_1aar": 0.6965,
    "kurs_1aar": [
     570.0,
     590.0,
@@ -23645,7 +23647,7 @@
     916.0,
     954.0,
     910.0,
-    965.0
+    967.0
    ]
   },
   {
@@ -23658,8 +23660,8 @@
    "sektor_kode": "40",
    "bransje": "Fritidsvarer",
    "bransje_kode": "402030",
-   "kurs": 26.35,
-   "markedsverdi_mrd": 1.26,
+   "kurs": 27.05,
+   "markedsverdi_mrd": 1.29,
    "ev_omsetning": null,
    "ev_ebitda": null,
    "ev_ebit": null,
@@ -23678,7 +23680,7 @@
    "utvalg": false,
    "verdi_per_aksje": null,
    "verdi_mot_kurs": null,
-   "kursendring_1aar": -0.5009,
+   "kursendring_1aar": -0.4877,
    "kurs_1aar": [
     52.8,
     52.0,
@@ -23731,7 +23733,7 @@
     24.45,
     26.55,
     27.5,
-    26.35
+    27.05
    ]
   },
   {
@@ -23744,14 +23746,14 @@
    "sektor_kode": "55",
    "bransje": "Kjemikalier",
    "bransje_kode": "552010",
-   "kurs": 396.0,
-   "markedsverdi_mrd": 100.87,
-   "ev_omsetning": 0.7755,
-   "ev_ebitda": 3.954,
-   "ev_ebit": 6.043,
-   "p_e": 7.195,
+   "kurs": 403.6,
+   "markedsverdi_mrd": 102.81,
+   "ev_omsetning": 0.7886,
+   "ev_ebitda": 4.021,
+   "ev_ebit": 6.145,
+   "p_e": 7.352,
    "pris_bok": null,
-   "utbytte": 0.05968,
+   "utbytte": 0.0584,
    "ebitda_margin": 0.1961,
    "ebit_margin": 0.1283,
    "vekst": 0.1266,
@@ -23762,9 +23764,9 @@
    "engangs": null,
    "status": "verdsatt",
    "utvalg": true,
-   "verdi_per_aksje": 592.3046,
-   "verdi_mot_kurs": 0.4957,
-   "kursendring_1aar": -0.04116,
+   "verdi_per_aksje": 590.7687,
+   "verdi_mot_kurs": 0.4637,
+   "kursendring_1aar": -0.02276,
    "kurs_1aar": [
     413.0,
     414.0,
@@ -23817,7 +23819,7 @@
     379.4,
     386.3,
     383.7,
-    396.0
+    403.6
    ]
   },
   {
@@ -23830,12 +23832,12 @@
    "sektor_kode": "50",
    "bransje": "Elektronikk og elektrisk utstyr",
    "bransje_kode": "502020",
-   "kurs": 74.7,
-   "markedsverdi_mrd": 6.54,
-   "ev_omsetning": 4.016,
-   "ev_ebitda": 49.82,
-   "ev_ebit": 71.68,
-   "p_e": 121.3,
+   "kurs": 74.8,
+   "markedsverdi_mrd": 6.55,
+   "ev_omsetning": 4.021,
+   "ev_ebitda": 49.89,
+   "ev_ebit": 71.78,
+   "p_e": 121.5,
    "pris_bok": null,
    "utbytte": null,
    "ebitda_margin": 0.0806,
@@ -23850,7 +23852,7 @@
    "utvalg": false,
    "verdi_per_aksje": null,
    "verdi_mot_kurs": null,
-   "kursendring_1aar": 2.372,
+   "kursendring_1aar": 2.377,
    "kurs_1aar": [
     22.15,
     24.08,
@@ -23903,7 +23905,7 @@
     60.1,
     64.4,
     67.5,
-    74.7
+    74.8
    ]
   },
   {
@@ -23916,7 +23918,7 @@
    "sektor_kode": "60",
    "bransje": "Olje, gass og kull",
    "bransje_kode": "601010",
-   "kurs": 0.526,
+   "kurs": 0.529,
    "markedsverdi_mrd": 0.4,
    "ev_omsetning": null,
    "ev_ebitda": null,
@@ -23936,7 +23938,7 @@
    "utvalg": false,
    "verdi_per_aksje": null,
    "verdi_mot_kurs": null,
-   "kursendring_1aar": 0.1485,
+   "kursendring_1aar": 0.155,
    "kurs_1aar": [
     0.46,
     0.43,
@@ -24086,11 +24088,11 @@
    "analysetype": "olje_gass",
    "analysetype_navn": "Olje og gass",
    "grunnlag_tekst": "analysert fra bunnen",
-   "verdi_per_aksje": 275.387,
-   "kurs": 381.2,
-   "verdi_mot_kurs": -0.2776,
-   "spenn_lav": 177.4466,
-   "spenn_hoy": 441.5953,
+   "verdi_per_aksje": 274.6729,
+   "kurs": 387.8,
+   "verdi_mot_kurs": -0.2917,
+   "spenn_lav": 176.9864,
+   "spenn_hoy": 440.4503,
    "spenn_navn": "scenarioene",
    "usikkerhet": "høy",
    "kurs_mot_spenn": "innenfor"
@@ -24102,8 +24104,8 @@
    "analysetype_navn": "Bank",
    "grunnlag_tekst": "analysert fra bunnen",
    "verdi_per_aksje": 319.4542,
-   "kurs": 312.6,
-   "verdi_mot_kurs": 0.02193,
+   "kurs": 316.2,
+   "verdi_mot_kurs": 0.01029,
    "spenn_lav": 281.6081,
    "spenn_hoy": 359.7077,
    "spenn_navn": "scenarioene",
@@ -24117,8 +24119,8 @@
    "analysetype_navn": "Industri",
    "grunnlag_tekst": "analysert fra bunnen",
    "verdi_per_aksje": 177.4341,
-   "kurs": 395.3,
-   "verdi_mot_kurs": -0.5511,
+   "kurs": 396.9,
+   "verdi_mot_kurs": -0.553,
    "spenn_lav": 108.2014,
    "spenn_hoy": 275.5052,
    "spenn_navn": "scenarioene",
@@ -24131,11 +24133,11 @@
    "analysetype": "olje_gass",
    "analysetype_navn": "Olje og gass",
    "grunnlag_tekst": "analysert fra bunnen",
-   "verdi_per_aksje": 132.768,
-   "kurs": 309.0,
-   "verdi_mot_kurs": -0.5703,
-   "spenn_lav": 47.1039,
-   "spenn_hoy": 292.394,
+   "verdi_per_aksje": 132.4237,
+   "kurs": 313.7,
+   "verdi_mot_kurs": -0.5779,
+   "spenn_lav": 46.9818,
+   "spenn_hoy": 291.6359,
    "spenn_navn": "scenarioene",
    "usikkerhet": "svært høy",
    "kurs_mot_spenn": "over"
@@ -24147,8 +24149,8 @@
    "analysetype_navn": "Telekom",
    "grunnlag_tekst": "analysert fra bunnen",
    "verdi_per_aksje": 138.4078,
-   "kurs": 136.7,
-   "verdi_mot_kurs": 0.01249,
+   "kurs": 138.1,
+   "verdi_mot_kurs": 0.002229,
    "spenn_lav": 124.4923,
    "spenn_hoy": 164.235,
    "spenn_navn": "scenarioene",
@@ -24162,8 +24164,8 @@
    "analysetype_navn": "Forsikring",
    "grunnlag_tekst": "analysert fra bunnen",
    "verdi_per_aksje": 252.8821,
-   "kurs": 286.2,
-   "verdi_mot_kurs": -0.1164,
+   "kurs": 291.2,
+   "verdi_mot_kurs": -0.1316,
    "spenn_lav": 213.3025,
    "spenn_hoy": 325.2333,
    "spenn_navn": "scenarioene",
@@ -24177,8 +24179,8 @@
    "analysetype_navn": "Råvarer",
    "grunnlag_tekst": "analysert fra bunnen",
    "verdi_per_aksje": 61.4522,
-   "kurs": 66.2,
-   "verdi_mot_kurs": -0.07172,
+   "kurs": 66.56,
+   "verdi_mot_kurs": -0.07674,
    "spenn_lav": 37.6678,
    "spenn_hoy": 122.382,
    "spenn_navn": "scenarioene",
@@ -24191,11 +24193,11 @@
    "analysetype": "sjomat",
    "analysetype_navn": "Sjømat",
    "grunnlag_tekst": "analysert fra bunnen",
-   "verdi_per_aksje": 206.4807,
-   "kurs": 217.8,
-   "verdi_mot_kurs": -0.05197,
-   "spenn_lav": 130.5082,
-   "spenn_hoy": 283.5622,
+   "verdi_per_aksje": 205.6182,
+   "kurs": 221.8,
+   "verdi_mot_kurs": -0.07296,
+   "spenn_lav": 129.963,
+   "spenn_hoy": 282.3777,
    "spenn_navn": "scenarioene",
    "usikkerhet": "høy",
    "kurs_mot_spenn": "innenfor"
@@ -24206,11 +24208,11 @@
    "analysetype": "olje_gass",
    "analysetype_navn": "Olje og gass",
    "grunnlag_tekst": "analysert fra bunnen",
-   "verdi_per_aksje": 12.6117,
-   "kurs": 44.05,
-   "verdi_mot_kurs": -0.7137,
+   "verdi_per_aksje": 12.579,
+   "kurs": 44.8,
+   "verdi_mot_kurs": -0.7192,
    "spenn_lav": 0.0,
-   "spenn_hoy": 56.2748,
+   "spenn_hoy": 56.1289,
    "spenn_navn": "scenarioene",
    "usikkerhet": "svært høy",
    "kurs_mot_spenn": "innenfor"
@@ -24221,11 +24223,11 @@
    "analysetype": "rederi",
    "analysetype_navn": "Rederi",
    "grunnlag_tekst": "analysert fra bunnen",
-   "verdi_per_aksje": 301.3678,
-   "kurs": 486.5,
-   "verdi_mot_kurs": -0.3805,
-   "spenn_lav": 186.5359,
-   "spenn_hoy": 367.3822,
+   "verdi_per_aksje": 300.5864,
+   "kurs": 493.5,
+   "verdi_mot_kurs": -0.3909,
+   "spenn_lav": 186.0523,
+   "spenn_hoy": 366.4296,
    "spenn_navn": "scenarioene",
    "usikkerhet": "middels",
    "kurs_mot_spenn": "over"
@@ -24237,8 +24239,8 @@
    "analysetype_navn": "Mat og merkevarer",
    "grunnlag_tekst": "analysert fra bunnen",
    "verdi_per_aksje": 125.3383,
-   "kurs": 108.9,
-   "verdi_mot_kurs": 0.1509,
+   "kurs": 109.8,
+   "verdi_mot_kurs": 0.1415,
    "spenn_lav": 115.1199,
    "spenn_hoy": 129.9129,
    "spenn_navn": "scenarioene",
@@ -24251,11 +24253,11 @@
    "analysetype": "ravarer",
    "analysetype_navn": "Råvarer",
    "grunnlag_tekst": "analysert fra bunnen",
-   "verdi_per_aksje": 592.3046,
-   "kurs": 396.0,
-   "verdi_mot_kurs": 0.4957,
-   "spenn_lav": 419.7118,
-   "spenn_hoy": 797.2106,
+   "verdi_per_aksje": 590.7687,
+   "kurs": 403.6,
+   "verdi_mot_kurs": 0.4637,
+   "spenn_lav": 418.6235,
+   "spenn_hoy": 795.1435,
    "spenn_navn": "scenarioene",
    "usikkerhet": "høy",
    "kurs_mot_spenn": "under"
@@ -24267,8 +24269,8 @@
    "analysetype_navn": "Forsikring",
    "grunnlag_tekst": "analysert fra bunnen",
    "verdi_per_aksje": 203.321,
-   "kurs": 203.0,
-   "verdi_mot_kurs": 0.001581,
+   "kurs": 204.4,
+   "verdi_mot_kurs": -0.005279,
    "spenn_lav": 140.5785,
    "spenn_hoy": 222.9846,
    "spenn_navn": "scenarioene",
@@ -24282,9 +24284,9 @@
    "analysetype_navn": "Investeringsselskap",
    "grunnlag_tekst": "analysert fra bunnen",
    "verdi_per_aksje": 1240.8868,
-   "kurs": 1012.0,
-   "verdi_mot_kurs": 0.2262,
-   "spenn_lav": 905.9624,
+   "kurs": 1014.0,
+   "verdi_mot_kurs": 0.2238,
+   "spenn_lav": 905.3426,
    "spenn_hoy": 1569.5265,
    "spenn_navn": "scenarioene",
    "usikkerhet": "middels",
@@ -24297,8 +24299,8 @@
    "analysetype_navn": "Industri",
    "grunnlag_tekst": "analysert fra bunnen",
    "verdi_per_aksje": 52.3982,
-   "kurs": 62.52,
-   "verdi_mot_kurs": -0.1619,
+   "kurs": 63.98,
+   "verdi_mot_kurs": -0.181,
    "spenn_lav": 38.4829,
    "spenn_hoy": 63.5641,
    "spenn_navn": "scenarioene",
@@ -24312,8 +24314,8 @@
    "analysetype_navn": "Bank",
    "grunnlag_tekst": "analysert fra bunnen",
    "verdi_per_aksje": 201.2441,
-   "kurs": 217.3,
-   "verdi_mot_kurs": -0.07389,
+   "kurs": 219.5,
+   "verdi_mot_kurs": -0.08317,
    "spenn_lav": 178.7542,
    "spenn_hoy": 235.6278,
    "spenn_navn": "scenarioene",
@@ -24326,11 +24328,11 @@
    "analysetype": "industri",
    "analysetype_navn": "Industri",
    "grunnlag_tekst": "analysert fra bunnen",
-   "verdi_per_aksje": 61.4992,
-   "kurs": 94.0,
-   "verdi_mot_kurs": -0.3458,
-   "spenn_lav": 51.6579,
-   "spenn_hoy": 73.107,
+   "verdi_per_aksje": 61.2423,
+   "kurs": 93.25,
+   "verdi_mot_kurs": -0.3432,
+   "spenn_lav": 51.4421,
+   "spenn_hoy": 72.8016,
    "spenn_navn": "scenarioene",
    "usikkerhet": "middels",
    "kurs_mot_spenn": "over"
@@ -24342,8 +24344,8 @@
    "analysetype_navn": "Oljeservice",
    "grunnlag_tekst": "analysert fra bunnen",
    "verdi_per_aksje": 38.0803,
-   "kurs": 37.26,
-   "verdi_mot_kurs": 0.02202,
+   "kurs": 37.56,
+   "verdi_mot_kurs": 0.01385,
    "spenn_lav": 31.7935,
    "spenn_hoy": 43.4467,
    "spenn_navn": "scenarioene",
@@ -24357,8 +24359,8 @@
    "analysetype_navn": "Forbruk",
    "grunnlag_tekst": "analysert fra bunnen",
    "verdi_per_aksje": 3.6535,
-   "kurs": 14.155,
-   "verdi_mot_kurs": -0.7419,
+   "kurs": 14.255,
+   "verdi_mot_kurs": -0.7437,
    "spenn_lav": 0.0,
    "spenn_hoy": 5.73,
    "spenn_navn": "scenarioene",
@@ -24372,8 +24374,8 @@
    "analysetype_navn": "Klimateknologi",
    "grunnlag_tekst": "analysert fra bunnen",
    "verdi_per_aksje": 0.3513,
-   "kurs": 1.77,
-   "verdi_mot_kurs": -0.8016,
+   "kurs": 1.736,
+   "verdi_mot_kurs": -0.7977,
    "spenn_lav": 0.0,
    "spenn_hoy": 1.2928,
    "spenn_navn": "scenarioene",
