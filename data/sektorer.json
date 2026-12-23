@@ -1,10 +1,10 @@
 {
- "laget": "2026-12-22",
+ "laget": "2026-12-23",
  "kilde": "Euronext, ICB, hentet 20.11.2026",
  "borsen": {
   "antall": 288,
   "med_tall": 179,
-  "verdsatt": 20,
+  "verdsatt": 21,
   "markedsverdi_mrd": 5132.5,
   "andel_av_borsen": 1.0,
   "median": {
@@ -1054,7 +1054,7 @@
    ],
    "antall": 68,
    "med_tall": 46,
-   "verdsatt": 4,
+   "verdsatt": 5,
    "markedsverdi_mrd": 1229.0,
    "andel_av_borsen": 0.2395,
    "median": {
@@ -1118,7 +1118,7 @@
      "navn_icb": "Industrial Transportation",
      "antall": 29,
      "med_tall": 15,
-     "verdsatt": 2,
+     "verdsatt": 3,
      "markedsverdi_mrd": 565.5,
      "andel_av_borsen": 0.1102,
      "median": {
@@ -1147,7 +1147,7 @@
        "antall": 8
       },
       "ev_omsetning": {
-       "verdi": 2.466,
+       "verdi": 2.297,
        "antall": 13
       },
       "ev_ebitda": {

@@ -5746,32 +5746,32 @@
    {
     "id": "obx",
     "navn": "OBX",
-    "pe": 17.51,
-    "pb": 2.307,
-    "utbytte": 0.05155,
+    "pe": 18.3,
+    "pb": 2.411,
+    "utbytte": 0.04932,
     "antall": 25,
-    "mrd": 3467.8
+    "mrd": 3599.9
    },
    {
     "id": "borsen",
     "navn": "Oslo Børs samlet",
-    "pe": 16.67,
-    "pb": 2.055,
-    "utbytte": 0.05213,
+    "pe": 17.36,
+    "pb": 2.14,
+    "utbytte": 0.04999,
     "antall": 171,
-    "mrd": 4627.8
+    "mrd": 4790.6
    },
    {
     "id": "uten_storst",
     "navn": "OBX uten Equinor ASA",
-    "pe": 17.57,
-    "pb": 2.361,
-    "utbytte": 0.05044,
+    "pe": 18.22,
+    "pb": 2.449,
+    "utbytte": 0.04862,
     "antall": 24,
-    "mrd": 2588.0
+    "mrd": 2672.8
    }
   ],
-  "note": "Kursene per 17.12.2026, den samme måneden som markedssiden. Utbyttet er det som ble betalt i 2025, delt på markedsverdien. Tap trekker fra i summen.",
+  "note": "Kursene per 22.12.2026, den samme måneden som markedssiden. Utbyttet er det som ble betalt i 2025, delt på markedsverdien. Tap trekker fra i summen.",
   "mangler": null
  },
  "bygd": {

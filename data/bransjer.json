@@ -1,5 +1,5 @@
 {
- "laget": "2026-12-22",
+ "laget": "2026-12-23",
  "typer": [
   {
    "id": "olje_gass",
@@ -813,7 +813,7 @@
    "navn": "Rederi",
    "antall": 27,
    "med_tall": 14,
-   "verdsatt": 1,
+   "verdsatt": 2,
    "markedsverdi_mrd": 507.8,
    "sektor": "Industri, Energi, Finans",
    "regel": "Marine Transportation; skipseiere etter egen beskrivelse",
