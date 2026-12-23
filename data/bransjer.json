@@ -1359,7 +1359,7 @@
    "navn": "Sjømat",
    "antall": 19,
    "med_tall": 7,
-   "verdsatt": 1,
+   "verdsatt": 3,
    "markedsverdi_mrd": 283.0,
    "sektor": "Konsumvarer",
    "regel": "Farming, Fishing",
@@ -1368,10 +1368,10 @@
    "metode": "DCF del for del, bygd på slaktevolum og EBIT per kg",
    "hviler_paa": "laksepris, kostnad per kg, volum",
    "median": {
-    "ev_ebitda": 13.61,
-    "p_e": 36.36,
+    "ev_ebitda": 11.03,
+    "p_e": 27.54,
     "pris_bok": null,
-    "ebitda_margin": 0.1774,
+    "ebitda_margin": 0.2387,
     "ek_avkastning": 0.05142,
     "kursendring_1aar": -0.198
    },

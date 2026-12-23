@@ -4,7 +4,7 @@
  "borsen": {
   "antall": 288,
   "med_tall": 179,
-  "verdsatt": 22,
+  "verdsatt": 24,
   "markedsverdi_mrd": 5149.1,
   "andel_av_borsen": 1.0,
   "median": {
@@ -2433,7 +2433,7 @@
    ],
    "antall": 24,
    "med_tall": 11,
-   "verdsatt": 2,
+   "verdsatt": 4,
    "markedsverdi_mrd": 393.8,
    "andel_av_borsen": 0.07648,
    "median": {
@@ -2454,7 +2454,7 @@
      "antall": 8
     },
     "nettogjeld_ebitda": {
-     "verdi": 2.276,
+     "verdi": 2.438,
      "antall": 6
     },
     "investeringsgrad": {
@@ -2466,15 +2466,15 @@
      "antall": 11
     },
     "ev_ebitda": {
-     "verdi": 13.38,
+     "verdi": 11.03,
      "antall": 6
     },
     "ev_ebit": {
-     "verdi": 21.81,
+     "verdi": 17.69,
      "antall": 6
     },
     "p_e": {
-     "verdi": 24.05,
+     "verdi": 19.23,
      "antall": 8
     },
     "pris_bok": {
@@ -2482,7 +2482,7 @@
      "antall": 0
     },
     "utbytte": {
-     "verdi": 0.04,
+     "verdi": 0.02917,
      "antall": 7
     },
     "kursendring_1aar": {
@@ -2497,7 +2497,7 @@
      "navn_icb": "Food Producers",
      "antall": 23,
      "med_tall": 10,
-     "verdsatt": 2,
+     "verdsatt": 4,
      "markedsverdi_mrd": 393.7,
      "andel_av_borsen": 0.07646,
      "median": {
@@ -2510,7 +2510,7 @@
        "antall": 8
       },
       "ebit_margin": {
-       "verdi": 0.1027,
+       "verdi": 0.1079,
        "antall": 8
       },
       "ek_avkastning": {
@@ -2518,7 +2518,7 @@
        "antall": 8
       },
       "nettogjeld_ebitda": {
-       "verdi": 2.276,
+       "verdi": 2.438,
        "antall": 6
       },
       "investeringsgrad": {
@@ -2530,15 +2530,15 @@
        "antall": 10
       },
       "ev_ebitda": {
-       "verdi": 13.38,
+       "verdi": 11.03,
        "antall": 6
       },
       "ev_ebit": {
-       "verdi": 21.81,
+       "verdi": 17.69,
        "antall": 6
       },
       "p_e": {
-       "verdi": 32.36,
+       "verdi": 22.72,
        "antall": 7
       },
       "pris_bok": {
@@ -2546,7 +2546,7 @@
        "antall": 0
       },
       "utbytte": {
-       "verdi": 0.04,
+       "verdi": 0.02917,
        "antall": 7
       },
       "kursendring_1aar": {
