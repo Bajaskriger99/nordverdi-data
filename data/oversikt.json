@@ -2601,7 +2601,7 @@
    "ebit_margin": 0.2601,
    "vekst": -0.1044,
    "nettogjeld_ebitda": 1.295,
-   "investeringsgrad": 0.04382,
+   "investeringsgrad": 0.1034,
    "ek_avkastning": 0.05339,
    "grunnlag": "2025",
    "engangs": null,
@@ -3957,7 +3957,7 @@
    "ebit_margin": 0.121,
    "vekst": -0.002309,
    "nettogjeld_ebitda": -0.5859,
-   "investeringsgrad": 0.006711,
+   "investeringsgrad": 0.006727,
    "ek_avkastning": 0.8459,
    "grunnlag": "2025",
    "engangs": null,
@@ -7067,7 +7067,7 @@
    "ebit_margin": -0.08424,
    "vekst": -0.2076,
    "nettogjeld_ebitda": null,
-   "investeringsgrad": 0.0525,
+   "investeringsgrad": 0.07758,
    "ek_avkastning": -0.1037,
    "grunnlag": "2025",
    "engangs": null,
@@ -12058,7 +12058,7 @@
    "ev_omsetning": 1.074,
    "ev_ebitda": 10.06,
    "ev_ebit": 22.82,
-   "p_e": 33.69,
+   "p_e": 34.66,
    "pris_bok": null,
    "utbytte": 0.05778,
    "ebitda_margin": 0.1068,
@@ -12071,8 +12071,8 @@
    "engangs": null,
    "status": "verdsatt",
    "utvalg": true,
-   "verdi_per_aksje": 53.0138,
-   "verdi_mot_kurs": 0.2115,
+   "verdi_per_aksje": 50.4552,
+   "verdi_mot_kurs": 0.153,
    "kursendring_1aar": -0.1192,
    "kurs_1aar": [
     49.68,
@@ -12473,7 +12473,7 @@
    "ebit_margin": 0.2804,
    "vekst": 0.2438,
    "nettogjeld_ebitda": -0.7366,
-   "investeringsgrad": 0.02219,
+   "investeringsgrad": 0.04717,
    "ek_avkastning": null,
    "grunnlag": "2025",
    "engangs": null,
@@ -12984,7 +12984,7 @@
    "ev_omsetning": 2.294,
    "ev_ebitda": 9.218,
    "ev_ebit": 13.2,
-   "p_e": 15.74,
+   "p_e": 15.53,
    "pris_bok": null,
    "utbytte": 0.02671,
    "ebitda_margin": 0.2489,
@@ -14287,8 +14287,8 @@
    "engangs": null,
    "status": "verdsatt",
    "utvalg": true,
-   "verdi_per_aksje": 86.9569,
-   "verdi_mot_kurs": -0.5499,
+   "verdi_per_aksje": 73.9304,
+   "verdi_mot_kurs": -0.6173,
    "kursendring_1aar": 0.4873,
    "kurs_1aar": [
     129.9,
@@ -17174,7 +17174,7 @@
    "ebit_margin": 0.2105,
    "vekst": 0.09809,
    "nettogjeld_ebitda": -1.075,
-   "investeringsgrad": 0.00326,
+   "investeringsgrad": 0.03194,
    "ek_avkastning": 0.1375,
    "grunnlag": "2025",
    "engangs": null,
@@ -19246,21 +19246,21 @@
    "ev_omsetning": 3.1,
    "ev_ebitda": 12.0,
    "ev_ebit": 16.43,
-   "p_e": 22.72,
+   "p_e": 23.05,
    "pris_bok": null,
    "utbytte": 0.01882,
    "ebitda_margin": 0.2583,
    "ebit_margin": 0.1887,
    "vekst": 0.03663,
    "nettogjeld_ebitda": 2.545,
-   "investeringsgrad": 0.07118,
+   "investeringsgrad": 0.04094,
    "ek_avkastning": 0.05484,
    "grunnlag": "12 mnd",
    "engangs": null,
    "status": "verdsatt",
    "utvalg": true,
-   "verdi_per_aksje": 411.0751,
-   "verdi_mot_kurs": -0.2626,
+   "verdi_per_aksje": 405.9766,
+   "verdi_mot_kurs": -0.2718,
    "kursendring_1aar": -0.0823,
    "kurs_1aar": [
     607.5,
@@ -20371,7 +20371,7 @@
    "ebit_margin": 0.09014,
    "vekst": 0.3588,
    "nettogjeld_ebitda": -0.6867,
-   "investeringsgrad": 0.01929,
+   "investeringsgrad": 0.03612,
    "ek_avkastning": null,
    "grunnlag": "2025",
    "engangs": null,
@@ -24097,7 +24097,11 @@
    "spenn_hoy": 441.6131,
    "spenn_navn": "scenarioene",
    "usikkerhet": "høy",
-   "kurs_mot_spenn": "innenfor"
+   "kurs_mot_spenn": "innenfor",
+   "gjelder_dato": "2026-12-04",
+   "godkjent_dato": "2026-12-07",
+   "balansedag": "2026-09-30",
+   "kurs_dato": "2026-12-23"
   },
   {
    "ticker": "DNB",
@@ -24112,7 +24116,11 @@
    "spenn_hoy": 359.7077,
    "spenn_navn": "scenarioene",
    "usikkerhet": "lav",
-   "kurs_mot_spenn": "innenfor"
+   "kurs_mot_spenn": "innenfor",
+   "gjelder_dato": "2026-11-19",
+   "godkjent_dato": "2026-12-01",
+   "balansedag": "2026-09-30",
+   "kurs_dato": "2026-12-23"
   },
   {
    "ticker": "KOG",
@@ -24127,7 +24135,11 @@
    "spenn_hoy": 275.5052,
    "spenn_navn": "scenarioene",
    "usikkerhet": "høy",
-   "kurs_mot_spenn": "over"
+   "kurs_mot_spenn": "over",
+   "gjelder_dato": "2026-12-07",
+   "godkjent_dato": "2026-12-09",
+   "balansedag": "2026-09-30",
+   "kurs_dato": "2026-12-23"
   },
   {
    "ticker": "AKRBP",
@@ -24142,7 +24154,11 @@
    "spenn_hoy": 292.4058,
    "spenn_navn": "scenarioene",
    "usikkerhet": "svært høy",
-   "kurs_mot_spenn": "over"
+   "kurs_mot_spenn": "over",
+   "gjelder_dato": "2026-11-19",
+   "godkjent_dato": "2026-11-29",
+   "balansedag": "2026-09-30",
+   "kurs_dato": "2026-12-23"
   },
   {
    "ticker": "TEL",
@@ -24157,7 +24173,11 @@
    "spenn_hoy": 164.235,
    "spenn_navn": "scenarioene",
    "usikkerhet": "lav",
-   "kurs_mot_spenn": "innenfor"
+   "kurs_mot_spenn": "innenfor",
+   "gjelder_dato": "2026-12-11",
+   "godkjent_dato": "2026-12-13",
+   "balansedag": "2026-09-30",
+   "kurs_dato": "2026-12-23"
   },
   {
    "ticker": "GJF",
@@ -24172,7 +24192,11 @@
    "spenn_hoy": 325.2333,
    "spenn_navn": "scenarioene",
    "usikkerhet": "middels",
-   "kurs_mot_spenn": "innenfor"
+   "kurs_mot_spenn": "innenfor",
+   "gjelder_dato": "2026-12-01",
+   "godkjent_dato": "2026-12-02",
+   "balansedag": "2026-09-30",
+   "kurs_dato": "2026-12-23"
   },
   {
    "ticker": "NHY",
@@ -24187,7 +24211,11 @@
    "spenn_hoy": 122.382,
    "spenn_navn": "scenarioene",
    "usikkerhet": "svært høy",
-   "kurs_mot_spenn": "innenfor"
+   "kurs_mot_spenn": "innenfor",
+   "gjelder_dato": "2026-12-07",
+   "godkjent_dato": "2026-12-09",
+   "balansedag": "2026-09-30",
+   "kurs_dato": "2026-12-23"
   },
   {
    "ticker": "MOWI",
@@ -24202,7 +24230,11 @@
    "spenn_hoy": 282.8036,
    "spenn_navn": "scenarioene",
    "usikkerhet": "høy",
-   "kurs_mot_spenn": "innenfor"
+   "kurs_mot_spenn": "innenfor",
+   "gjelder_dato": "2026-12-01",
+   "godkjent_dato": "2026-12-02",
+   "balansedag": "2026-09-30",
+   "kurs_dato": "2026-12-23"
   },
   {
    "ticker": "FRO",
@@ -24217,7 +24249,11 @@
    "spenn_hoy": 367.397,
    "spenn_navn": "scenarioene",
    "usikkerhet": "middels",
-   "kurs_mot_spenn": "over"
+   "kurs_mot_spenn": "over",
+   "gjelder_dato": "2026-11-19",
+   "godkjent_dato": "2026-11-30",
+   "balansedag": "2026-09-30",
+   "kurs_dato": "2026-12-23"
   },
   {
    "ticker": "VAR",
@@ -24232,7 +24268,11 @@
    "spenn_hoy": 56.2771,
    "spenn_navn": "scenarioene",
    "usikkerhet": "svært høy",
-   "kurs_mot_spenn": "innenfor"
+   "kurs_mot_spenn": "innenfor",
+   "gjelder_dato": "2026-12-17",
+   "godkjent_dato": "2026-12-18",
+   "balansedag": "2026-09-30",
+   "kurs_dato": "2026-12-23"
   },
   {
    "ticker": "ORK",
@@ -24247,7 +24287,11 @@
    "spenn_hoy": 129.9129,
    "spenn_navn": "scenarioene",
    "usikkerhet": "lav",
-   "kurs_mot_spenn": "under"
+   "kurs_mot_spenn": "under",
+   "gjelder_dato": "2026-12-14",
+   "godkjent_dato": "2026-12-15",
+   "balansedag": "2026-09-30",
+   "kurs_dato": "2026-12-23"
   },
   {
    "ticker": "YAR",
@@ -24262,7 +24306,11 @@
    "spenn_hoy": 797.2426,
    "spenn_navn": "scenarioene",
    "usikkerhet": "høy",
-   "kurs_mot_spenn": "under"
+   "kurs_mot_spenn": "under",
+   "gjelder_dato": "2026-12-08",
+   "godkjent_dato": "2026-12-09",
+   "balansedag": "2026-09-30",
+   "kurs_dato": "2026-12-23"
   },
   {
    "ticker": "STB",
@@ -24277,7 +24325,11 @@
    "spenn_hoy": 222.9846,
    "spenn_navn": "scenarioene",
    "usikkerhet": "middels",
-   "kurs_mot_spenn": "innenfor"
+   "kurs_mot_spenn": "innenfor",
+   "gjelder_dato": "2026-12-15",
+   "godkjent_dato": "2026-12-16",
+   "balansedag": "2026-09-30",
+   "kurs_dato": "2026-12-23"
   },
   {
    "ticker": "SALM",
@@ -24285,14 +24337,18 @@
    "analysetype": "sjomat",
    "analysetype_navn": "Sjømat",
    "grunnlag_tekst": "analysert fra bunnen",
-   "verdi_per_aksje": 411.0751,
+   "verdi_per_aksje": 405.9766,
    "kurs": 557.5,
-   "verdi_mot_kurs": -0.2626,
-   "spenn_lav": 269.3587,
-   "spenn_hoy": 586.6824,
+   "verdi_mot_kurs": -0.2718,
+   "spenn_lav": 247.7867,
+   "spenn_hoy": 555.4146,
    "spenn_navn": "scenarioene",
    "usikkerhet": "høy",
-   "kurs_mot_spenn": "innenfor"
+   "kurs_mot_spenn": "innenfor",
+   "gjelder_dato": "2026-12-23",
+   "godkjent_dato": "2026-12-23",
+   "balansedag": "2026-09-30",
+   "kurs_dato": "2026-12-23"
   },
   {
    "ticker": "AKER",
@@ -24307,7 +24363,11 @@
    "spenn_hoy": 1569.5265,
    "spenn_navn": "scenarioene",
    "usikkerhet": "middels",
-   "kurs_mot_spenn": "innenfor"
+   "kurs_mot_spenn": "innenfor",
+   "gjelder_dato": "2026-12-03",
+   "godkjent_dato": "2026-12-04",
+   "balansedag": "2026-09-30",
+   "kurs_dato": "2026-12-23"
   },
   {
    "ticker": "KMAR",
@@ -24322,7 +24382,11 @@
    "spenn_hoy": 63.5641,
    "spenn_navn": "scenarioene",
    "usikkerhet": "middels",
-   "kurs_mot_spenn": "over"
+   "kurs_mot_spenn": "over",
+   "gjelder_dato": "2026-12-14",
+   "godkjent_dato": "2026-12-15",
+   "balansedag": "2026-09-30",
+   "kurs_dato": "2026-12-23"
   },
   {
    "ticker": "NOD",
@@ -24330,14 +24394,18 @@
    "analysetype": "teknologi",
    "analysetype_navn": "Teknologi",
    "grunnlag_tekst": "analysert fra bunnen",
-   "verdi_per_aksje": 86.9569,
+   "verdi_per_aksje": 73.9304,
    "kurs": 193.2,
-   "verdi_mot_kurs": -0.5499,
-   "spenn_lav": 54.2433,
-   "spenn_hoy": 116.4626,
+   "verdi_mot_kurs": -0.6173,
+   "spenn_lav": 44.097,
+   "spenn_hoy": 113.4118,
    "spenn_navn": "scenarioene",
    "usikkerhet": "høy",
-   "kurs_mot_spenn": "over"
+   "kurs_mot_spenn": "over",
+   "gjelder_dato": "2026-12-22",
+   "godkjent_dato": "2026-12-23",
+   "balansedag": "2026-09-30",
+   "kurs_dato": "2026-12-23"
   },
   {
    "ticker": "MING",
@@ -24352,7 +24420,11 @@
    "spenn_hoy": 235.6278,
    "spenn_navn": "scenarioene",
    "usikkerhet": "lav",
-   "kurs_mot_spenn": "innenfor"
+   "kurs_mot_spenn": "innenfor",
+   "gjelder_dato": "2026-12-01",
+   "godkjent_dato": "2026-12-01",
+   "balansedag": "2026-09-30",
+   "kurs_dato": "2026-12-23"
   },
   {
    "ticker": "LSG",
@@ -24360,14 +24432,18 @@
    "analysetype": "sjomat",
    "analysetype_navn": "Sjømat",
    "grunnlag_tekst": "analysert fra bunnen",
-   "verdi_per_aksje": 53.0138,
+   "verdi_per_aksje": 50.4552,
    "kurs": 43.76,
-   "verdi_mot_kurs": 0.2115,
-   "spenn_lav": 28.9074,
-   "spenn_hoy": 63.1802,
+   "verdi_mot_kurs": 0.153,
+   "spenn_lav": 35.6028,
+   "spenn_hoy": 59.631,
    "spenn_navn": "scenarioene",
-   "usikkerhet": "høy",
-   "kurs_mot_spenn": "innenfor"
+   "usikkerhet": "middels",
+   "kurs_mot_spenn": "innenfor",
+   "gjelder_dato": "2026-12-23",
+   "godkjent_dato": "2026-12-23",
+   "balansedag": "2026-09-30",
+   "kurs_dato": "2026-12-23"
   },
   {
    "ticker": "KIT",
@@ -24382,7 +24458,11 @@
    "spenn_hoy": 72.9114,
    "spenn_navn": "scenarioene",
    "usikkerhet": "middels",
-   "kurs_mot_spenn": "over"
+   "kurs_mot_spenn": "over",
+   "gjelder_dato": "2026-12-09",
+   "godkjent_dato": "2026-12-10",
+   "balansedag": "2026-09-30",
+   "kurs_dato": "2026-12-23"
   },
   {
    "ticker": "AKSO",
@@ -24397,7 +24477,11 @@
    "spenn_hoy": 43.4467,
    "spenn_navn": "scenarioene",
    "usikkerhet": "middels",
-   "kurs_mot_spenn": "innenfor"
+   "kurs_mot_spenn": "innenfor",
+   "gjelder_dato": "2026-12-01",
+   "godkjent_dato": "2026-12-08",
+   "balansedag": "2026-09-30",
+   "kurs_dato": "2026-12-23"
   },
   {
    "ticker": "NAS",
@@ -24412,7 +24496,11 @@
    "spenn_hoy": 5.73,
    "spenn_navn": "scenarioene",
    "usikkerhet": "svært høy",
-   "kurs_mot_spenn": "over"
+   "kurs_mot_spenn": "over",
+   "gjelder_dato": "2026-12-14",
+   "godkjent_dato": "2026-12-14",
+   "balansedag": "2026-09-30",
+   "kurs_dato": "2026-12-23"
   },
   {
    "ticker": "MPCC",
@@ -24423,11 +24511,15 @@
    "verdi_per_aksje": 24.1242,
    "kurs": 22.75,
    "verdi_mot_kurs": 0.06041,
-   "spenn_lav": 12.4046,
+   "spenn_lav": 15.0762,
    "spenn_hoy": 39.1011,
    "spenn_navn": "scenarioene",
    "usikkerhet": "høy",
-   "kurs_mot_spenn": "innenfor"
+   "kurs_mot_spenn": "innenfor",
+   "gjelder_dato": "2026-12-22",
+   "godkjent_dato": "2026-12-23",
+   "balansedag": "2026-09-30",
+   "kurs_dato": "2026-12-23"
   },
   {
    "ticker": "NEL",
@@ -24442,7 +24534,11 @@
    "spenn_hoy": 1.2928,
    "spenn_navn": "scenarioene",
    "usikkerhet": "svært høy",
-   "kurs_mot_spenn": "over"
+   "kurs_mot_spenn": "over",
+   "gjelder_dato": "2026-12-02",
+   "godkjent_dato": "2026-12-03",
+   "balansedag": "2026-09-30",
+   "kurs_dato": "2026-12-23"
   }
  ]
 }

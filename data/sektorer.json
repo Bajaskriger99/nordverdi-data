@@ -29,7 +29,7 @@
     "antall": 101
    },
    "investeringsgrad": {
-    "verdi": 0.06198,
+    "verdi": 0.06384,
     "antall": 92
    },
    "ev_omsetning": {
@@ -1079,7 +1079,7 @@
      "antall": 33
     },
     "investeringsgrad": {
-     "verdi": 0.04902,
+     "verdi": 0.07889,
      "antall": 26
     },
     "ev_omsetning": {
@@ -1335,7 +1335,7 @@
        "antall": 3
       },
       "investeringsgrad": {
-       "verdi": 0.04468,
+       "verdi": 0.07447,
        "antall": 4
       },
       "ev_omsetning": {
@@ -1399,7 +1399,7 @@
        "antall": 4
       },
       "investeringsgrad": {
-       "verdi": 0.04165,
+       "verdi": 0.05418,
        "antall": 6
       },
       "ev_omsetning": {
@@ -2474,7 +2474,7 @@
      "antall": 6
     },
     "p_e": {
-     "verdi": 19.23,
+     "verdi": 19.29,
      "antall": 8
     },
     "pris_bok": {
@@ -2538,7 +2538,7 @@
        "antall": 6
       },
       "p_e": {
-       "verdi": 22.72,
+       "verdi": 23.05,
        "antall": 7
       },
       "pris_bok": {
@@ -3902,7 +3902,7 @@
      "antall": 12
     },
     "investeringsgrad": {
-     "verdi": 0.02222,
+     "verdi": 0.02969,
      "antall": 10
     },
     "ev_omsetning": {
@@ -3966,7 +3966,7 @@
        "antall": 11
       },
       "investeringsgrad": {
-       "verdi": 0.01101,
+       "verdi": 0.02222,
        "antall": 8
       },
       "ev_omsetning": {
@@ -5078,7 +5078,7 @@
      "antall": 3
     },
     "investeringsgrad": {
-     "verdi": 0.04072,
+     "verdi": 0.04717,
      "antall": 7
     },
     "ev_omsetning": {
