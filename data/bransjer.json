@@ -1,5 +1,5 @@
 {
- "laget": "2026-12-23",
+ "laget": "2026-12-26",
  "typer": [
   {
    "id": "olje_gass",
@@ -790,7 +790,7 @@
    "navn": "Klimateknologi",
    "antall": 12,
    "med_tall": 7,
-   "verdsatt": 1,
+   "verdsatt": 2,
    "markedsverdi_mrd": 10.0,
    "sektor": "Energi, Forsyning",
    "regel": "Alternative Fuels, Renewable Energy Equipment; i Forsyning det som ikke er kraft",
@@ -836,7 +836,7 @@
    "navn": "Industri",
    "antall": 39,
    "med_tall": 30,
-   "verdsatt": 3,
+   "verdsatt": 5,
    "markedsverdi_mrd": 681.1,
    "sektor": "Industri",
    "regel": "resten av Industri",
@@ -845,7 +845,7 @@
    "metode": "DCF av fri kontantstrøm, per segment når segmentene er ulike (summen av delene); de første årene fra ordrereserven",
    "hviler_paa": "vekst, margin, arbeidskapital",
    "median": {
-    "ev_ebitda": 10.2,
+    "ev_ebitda": 9.874,
     "p_e": 25.29,
     "pris_bok": null,
     "ebitda_margin": 0.08819,
@@ -859,7 +859,7 @@
    "navn": "Bank",
    "antall": 33,
    "med_tall": 16,
-   "verdsatt": 2,
+   "verdsatt": 4,
    "markedsverdi_mrd": 706.6,
    "sektor": "Finans",
    "regel": "Banks",
@@ -869,7 +869,7 @@
    "hviler_paa": "egenkapitalavkastning, tap, kapitalmålet, avkastningskrav",
    "median": {
     "ev_ebitda": null,
-    "p_e": 13.2,
+    "p_e": 13.13,
     "pris_bok": 1.15,
     "ebitda_margin": null,
     "ek_avkastning": 0.098,
@@ -1336,7 +1336,7 @@
    "navn": "Forbruk",
    "antall": 17,
    "med_tall": 11,
-   "verdsatt": 1,
+   "verdsatt": 3,
    "markedsverdi_mrd": 67.1,
    "sektor": "Forbruksvarer, Forsyning",
    "regel": "Forbruksvarer",
@@ -1345,11 +1345,11 @@
    "metode": "DCF av fri kontantstrøm; boligbyggere: prosjektene og tomtebanken",
    "hviler_paa": "volum, bruttomargin, kostnader og leie",
    "median": {
-    "ev_ebitda": 7.326,
-    "p_e": 20.84,
+    "ev_ebitda": 6.037,
+    "p_e": 18.62,
     "pris_bok": null,
-    "ebitda_margin": 0.07694,
-    "ek_avkastning": 0.08379,
+    "ebitda_margin": 0.09076,
+    "ek_avkastning": 0.09552,
     "kursendring_1aar": -0.1151
    },
    "bransjetall": []
@@ -1359,7 +1359,7 @@
    "navn": "Sjømat",
    "antall": 19,
    "med_tall": 7,
-   "verdsatt": 3,
+   "verdsatt": 4,
    "markedsverdi_mrd": 283.0,
    "sektor": "Konsumvarer",
    "regel": "Farming, Fishing",
@@ -2096,10 +2096,10 @@
   {
    "id": "bioteknologi",
    "navn": "Bioteknologi",
-   "antall": 6,
-   "med_tall": 4,
+   "antall": 5,
+   "med_tall": 3,
    "verdsatt": 0,
-   "markedsverdi_mrd": 5.8,
+   "markedsverdi_mrd": 3.1,
    "sektor": "Helse",
    "regel": "Biotechnology, når selskapet utvikler legemidler i klinisk fase etter egen beskrivelse",
    "tall": "kandidatene med fase og neste milepæl, partneravtalene (milepæler og royalty), kontanter, kontantforbruk, måneder til pengene er brukt opp",
@@ -2112,17 +2112,17 @@
     "pris_bok": null,
     "ebitda_margin": null,
     "ek_avkastning": null,
-    "kursendring_1aar": 0.4551
+    "kursendring_1aar": 0.2479
    },
    "bransjetall": []
   },
   {
    "id": "helse",
    "navn": "Helse",
-   "antall": 13,
-   "med_tall": 9,
-   "verdsatt": 0,
-   "markedsverdi_mrd": 15.1,
+   "antall": 14,
+   "med_tall": 10,
+   "verdsatt": 2,
+   "markedsverdi_mrd": 17.8,
    "sektor": "Helse",
    "regel": "resten av Helse",
    "tall": "vekst per produkt og marked, bruttomargin, forskning og utvikling",
@@ -2135,7 +2135,7 @@
     "pris_bok": null,
     "ebitda_margin": 0.1046,
     "ek_avkastning": null,
-    "kursendring_1aar": -0.09559
+    "kursendring_1aar": -0.07226
    },
    "bransjetall": []
   },

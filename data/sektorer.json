@@ -1,10 +1,10 @@
 {
- "laget": "2026-12-23",
+ "laget": "2026-12-26",
  "kilde": "Euronext, ICB, hentet 20.11.2026",
  "borsen": {
   "antall": 288,
   "med_tall": 179,
-  "verdsatt": 24,
+  "verdsatt": 34,
   "markedsverdi_mrd": 5149.1,
   "andel_av_borsen": 1.0,
   "median": {
@@ -21,7 +21,7 @@
     "antall": 141
    },
    "ek_avkastning": {
-    "verdi": 0.09192,
+    "verdi": 0.09293,
     "antall": 144
    },
    "nettogjeld_ebitda": {
@@ -29,23 +29,23 @@
     "antall": 101
    },
    "investeringsgrad": {
-    "verdi": 0.06384,
-    "antall": 92
+    "verdi": 0.06301,
+    "antall": 95
    },
    "ev_omsetning": {
-    "verdi": 2.064,
-    "antall": 138
+    "verdi": 1.978,
+    "antall": 139
    },
    "ev_ebitda": {
-    "verdi": 8.661,
+    "verdi": 8.655,
     "antall": 99
    },
    "ev_ebit": {
-    "verdi": 15.01,
+    "verdi": 14.23,
     "antall": 101
    },
    "p_e": {
-    "verdi": 15.16,
+    "verdi": 14.94,
     "antall": 140
    },
    "pris_bok": {
@@ -53,7 +53,7 @@
     "antall": 30
    },
    "utbytte": {
-    "verdi": 0.0413,
+    "verdi": 0.04256,
     "antall": 104
    },
    "kursendring_1aar": {
@@ -106,7 +106,7 @@
    ],
    "antall": 57,
    "med_tall": 37,
-   "verdsatt": 5,
+   "verdsatt": 6,
    "markedsverdi_mrd": 1633.7,
    "andel_av_borsen": 0.3173,
    "median": {
@@ -135,8 +135,8 @@
      "antall": 26
     },
     "ev_omsetning": {
-     "verdi": 1.97,
-     "antall": 32
+     "verdi": 1.827,
+     "antall": 33
     },
     "ev_ebitda": {
      "verdi": 5.29,
@@ -234,7 +234,7 @@
      "navn_icb": "Alternative Energy",
      "antall": 8,
      "med_tall": 5,
-     "verdsatt": 1,
+     "verdsatt": 2,
      "markedsverdi_mrd": 7.9,
      "andel_av_borsen": 0.001542,
      "median": {
@@ -247,7 +247,7 @@
        "antall": 5
       },
       "ebit_margin": {
-       "verdi": -1.639,
+       "verdi": -1.765,
        "antall": 5
       },
       "ek_avkastning": {
@@ -263,8 +263,8 @@
        "antall": 5
       },
       "ev_omsetning": {
-       "verdi": 3.844,
-       "antall": 3
+       "verdi": 3.526,
+       "antall": 4
       },
       "ev_ebitda": {
        "verdi": null,
@@ -1054,7 +1054,7 @@
    ],
    "antall": 68,
    "med_tall": 46,
-   "verdsatt": 5,
+   "verdsatt": 7,
    "markedsverdi_mrd": 1240.6,
    "andel_av_borsen": 0.2409,
    "median": {
@@ -1080,22 +1080,22 @@
     },
     "investeringsgrad": {
      "verdi": 0.07889,
-     "antall": 26
+     "antall": 28
     },
     "ev_omsetning": {
      "verdi": 1.871,
      "antall": 41
     },
     "ev_ebitda": {
-     "verdi": 8.735,
+     "verdi": 8.328,
      "antall": 32
     },
     "ev_ebit": {
-     "verdi": 15.82,
+     "verdi": 15.05,
      "antall": 33
     },
     "p_e": {
-     "verdi": 19.43,
+     "verdi": 18.85,
      "antall": 33
     },
     "pris_bok": {
@@ -1103,7 +1103,7 @@
      "antall": 0
     },
     "utbytte": {
-     "verdi": 0.03929,
+     "verdi": 0.04098,
      "antall": 28
     },
     "kursendring_1aar": {
@@ -1246,7 +1246,7 @@
      "navn_icb": "Construction and Materials",
      "antall": 10,
      "med_tall": 9,
-     "verdsatt": 0,
+     "verdsatt": 1,
      "markedsverdi_mrd": 131.8,
      "andel_av_borsen": 0.02559,
      "median": {
@@ -1271,8 +1271,8 @@
        "antall": 7
       },
       "investeringsgrad": {
-       "verdi": 0.009361,
-       "antall": 6
+       "verdi": 0.01053,
+       "antall": 7
       },
       "ev_omsetning": {
        "verdi": 0.759,
@@ -1283,11 +1283,11 @@
        "antall": 7
       },
       "ev_ebit": {
-       "verdi": 14.14,
+       "verdi": 12.96,
        "antall": 8
       },
       "p_e": {
-       "verdi": 19.14,
+       "verdi": 18.77,
        "antall": 8
       },
       "pris_bok": {
@@ -1295,7 +1295,7 @@
        "antall": 0
       },
       "utbytte": {
-       "verdi": 0.0421,
+       "verdi": 0.04563,
        "antall": 7
       },
       "kursendring_1aar": {
@@ -1310,7 +1310,7 @@
      "navn_icb": "Industrial Engineering",
      "antall": 8,
      "med_tall": 7,
-     "verdsatt": 0,
+     "verdsatt": 1,
      "markedsverdi_mrd": 93.2,
      "andel_av_borsen": 0.0181,
      "median": {
@@ -1331,15 +1331,15 @@
        "antall": 7
       },
       "nettogjeld_ebitda": {
-       "verdi": 2.234,
+       "verdi": 2.067,
        "antall": 3
       },
       "investeringsgrad": {
-       "verdi": 0.07447,
-       "antall": 4
+       "verdi": 0.09975,
+       "antall": 5
       },
       "ev_omsetning": {
-       "verdi": 2.099,
+       "verdi": 1.974,
        "antall": 6
       },
       "ev_ebitda": {
@@ -1592,7 +1592,7 @@
    ],
    "antall": 45,
    "med_tall": 25,
-   "verdsatt": 5,
+   "verdsatt": 7,
    "markedsverdi_mrd": 1088.2,
    "andel_av_borsen": 0.2113,
    "median": {
@@ -1656,7 +1656,7 @@
      "navn_icb": "Banks",
      "antall": 31,
      "med_tall": 16,
-     "verdsatt": 2,
+     "verdsatt": 4,
      "markedsverdi_mrd": 704.7,
      "andel_av_borsen": 0.1369,
      "median": {
@@ -1697,7 +1697,7 @@
        "antall": 0
       },
       "p_e": {
-       "verdi": 13.2,
+       "verdi": 13.13,
        "antall": 28
       },
       "pris_bok": {
@@ -2433,7 +2433,7 @@
    ],
    "antall": 24,
    "med_tall": 11,
-   "verdsatt": 4,
+   "verdsatt": 5,
    "markedsverdi_mrd": 393.8,
    "andel_av_borsen": 0.07648,
    "median": {
@@ -2497,7 +2497,7 @@
      "navn_icb": "Food Producers",
      "antall": 23,
      "med_tall": 10,
-     "verdsatt": 4,
+     "verdsatt": 5,
      "markedsverdi_mrd": 393.7,
      "andel_av_borsen": 0.07646,
      "median": {
@@ -4100,7 +4100,7 @@
    ],
    "antall": 16,
    "med_tall": 11,
-   "verdsatt": 1,
+   "verdsatt": 3,
    "markedsverdi_mrd": 66.8,
    "andel_av_borsen": 0.01298,
    "median": {
@@ -4109,39 +4109,39 @@
      "antall": 11
     },
     "ebitda_margin": {
-     "verdi": 0.07694,
+     "verdi": 0.09076,
      "antall": 9
     },
     "ebit_margin": {
-     "verdi": 0.02891,
+     "verdi": 0.04408,
      "antall": 10
     },
     "ek_avkastning": {
-     "verdi": 0.08379,
+     "verdi": 0.09552,
      "antall": 9
     },
     "nettogjeld_ebitda": {
-     "verdi": 1.804,
+     "verdi": 1.545,
      "antall": 7
     },
     "investeringsgrad": {
-     "verdi": 0.02064,
-     "antall": 5
+     "verdi": 0.02051,
+     "antall": 6
     },
     "ev_omsetning": {
      "verdi": 0.9523,
      "antall": 9
     },
     "ev_ebitda": {
-     "verdi": 7.326,
+     "verdi": 6.037,
      "antall": 6
     },
     "ev_ebit": {
-     "verdi": 17.58,
+     "verdi": 12.36,
      "antall": 6
     },
     "p_e": {
-     "verdi": 20.84,
+     "verdi": 18.62,
      "antall": 8
     },
     "pris_bok": {
@@ -4149,7 +4149,7 @@
      "antall": 0
     },
     "utbytte": {
-     "verdi": 0.04098,
+     "verdi": 0.04369,
      "antall": 7
     },
     "kursendring_1aar": {
@@ -4164,7 +4164,7 @@
      "navn_icb": "Retailers",
      "antall": 5,
      "med_tall": 3,
-     "verdsatt": 0,
+     "verdsatt": 1,
      "markedsverdi_mrd": 30.5,
      "andel_av_borsen": 0.005929,
      "median": {
@@ -4173,11 +4173,11 @@
        "antall": 3
       },
       "ebitda_margin": {
-       "verdi": 0.1614,
+       "verdi": 0.1629,
        "antall": 3
       },
       "ebit_margin": {
-       "verdi": 0.08948,
+       "verdi": 0.09198,
        "antall": 3
       },
       "ek_avkastning": {
@@ -4193,7 +4193,7 @@
        "antall": 1
       },
       "ev_omsetning": {
-       "verdi": 1.244,
+       "verdi": 1.247,
        "antall": 3
       },
       "ev_ebitda": {
@@ -4420,7 +4420,7 @@
      "navn_icb": "Automobiles and Parts",
      "antall": 1,
      "med_tall": 1,
-     "verdsatt": 0,
+     "verdsatt": 1,
      "markedsverdi_mrd": 2.0,
      "andel_av_borsen": 0.0003904,
      "median": {
@@ -4446,7 +4446,7 @@
       },
       "investeringsgrad": {
        "verdi": null,
-       "antall": 0
+       "antall": 1
       },
       "ev_omsetning": {
        "verdi": null,
@@ -5053,7 +5053,7 @@
    ],
    "antall": 19,
    "med_tall": 13,
-   "verdsatt": 0,
+   "verdsatt": 2,
    "markedsverdi_mrd": 20.9,
    "andel_av_borsen": 0.004069,
    "median": {
@@ -5117,7 +5117,7 @@
      "navn_icb": "Pharmaceuticals and Biotechnology",
      "antall": 14,
      "med_tall": 11,
-     "verdsatt": 0,
+     "verdsatt": 2,
      "markedsverdi_mrd": 12.2,
      "andel_av_borsen": 0.002369,
      "median": {

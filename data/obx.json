@@ -1,10 +1,10 @@
 {
  "tittel": "OBX-indeksen",
  "ingress": "De 25 mest omsatte aksjene på Oslo Børs, veid slik Euronext gjør det. Her står hvem som bærer indeksen, hva som drev avkastningen, og hvordan indeksen er bygd. Hva OBX er priset til, står på markedssiden sammen med hele børsen.",
- "datoer": "Vektene per 30.09.2026 og medlemmene per 27.11.2026, fra Euronext. Kursene per 23.12.2026.",
+ "datoer": "Vektene per 30.09.2026 og medlemmene per 27.11.2026, fra Euronext. Kursene per 24.12.2026.",
  "vektdato": "2026-09-30",
  "medlemsdato": "2026-11-27",
- "kursdato": "2026-12-23",
+ "kursdato": "2026-12-24",
  "regnskapsaar": "2025",
  "kort_fortalt": [
   "Selskapene som rapporterer i dollar, veier 41 % av OBX og står for 38 % av overskuddet og 45 % av utbyttet i 2025. De som rapporterer i euro: 7 %, 8 % og 4 %.",
@@ -15,7 +15,7 @@
  "selskapene": {
   "tittel": "Hvem bærer indeksen",
   "ingress": "Vekten i OBX mot andelen av overskuddet og utbyttet. Et selskap som veier mindre enn det tjener, er priset lavere enn snittet i indeksen. Vår verdi mot kurs og kursen mot spennet står der vi har en godkjent verdi.",
-  "verdsatt": "18 av 25 har godkjent verdi.",
+  "verdsatt": "19 av 25 har godkjent verdi.",
   "rader": [
    {
     "ticker": "EQNR",
@@ -45,7 +45,9 @@
     "utbytte": 0.026919,
     "valuta": "NOK",
     "sektor": "Industri",
-    "engangs": null
+    "engangs": {
+     "p_e": "Resultatet siste 12 måneder har med virksomhet som er solgt eller skal selges."
+    }
    },
    {
     "ticker": "AKRBP",
@@ -95,7 +97,9 @@
     "utbytte": 0.082317,
     "valuta": "NOK",
     "sektor": "Telekommunikasjon",
-    "engangs": null
+    "engangs": {
+     "p_e": "Resultatet siste 12 måneder har med virksomhet som er solgt eller skal selges."
+    }
    },
    {
     "ticker": "SUBC",
@@ -378,11 +382,11 @@
   "ingress": "Avkastningen med utbytte er kursendringen pluss utbyttet. Kursendringen er delt i hvor mye resultatene endret seg, og hvor mye høyere eller lavere aksjene ble priset (P/E).",
   "mot_osebx": {
    "tittel": "OBX mot hovedindeksen",
-   "tekst": "Fra 31.12.2024 til 23.12.2026 ga OBX 55,4 % og hovedindeksen OSEBX 51,2 %, begge med utbytte.",
+   "tekst": "Fra 31.12.2024 til 24.12.2026 ga OBX 55,4 % og hovedindeksen OSEBX 51,2 %, begge med utbytte.",
    "enhet": "Med utbytte, 31.12.2024 = 100",
    "format": "tall",
    "fra": "2024-12-31",
-   "til": "2026-12-23",
+   "til": "2026-12-24",
    "serier": [
     {
      "navn": "OBX",
@@ -2921,6 +2925,11 @@
        2026.9753,
        155.35,
        "2026-12-23"
+      ],
+      [
+       2026.9781,
+       155.35,
+       "2026-12-24"
       ]
      ]
     },
@@ -5461,6 +5470,11 @@
        2026.9753,
        151.22,
        "2026-12-23"
+      ],
+      [
+       2026.9781,
+       151.22,
+       "2026-12-24"
       ]
      ]
     }
@@ -5469,20 +5483,20 @@
    "kilde": {
     "navn": "Euronext, OBX Total Return Index",
     "url": "https://live.euronext.com/en/product/indices/NO0000000021-XOSL",
-    "oppdatert": "2026-12-23",
+    "oppdatert": "2026-12-24",
     "side": null
    },
    "kilder": [
     {
      "navn": "Euronext, OBX Total Return Index",
      "url": "https://live.euronext.com/en/product/indices/NO0000000021-XOSL",
-     "oppdatert": "2026-12-23",
+     "oppdatert": "2026-12-24",
      "side": null
     },
     {
      "navn": "Euronext, Oslo Børs Benchmark Index_GI (OSEBX)",
      "url": "https://live.euronext.com/en/product/indices/NO0007035327-XOSL",
-     "oppdatert": "2026-12-23",
+     "oppdatert": "2026-12-24",
      "side": null
     },
     {
@@ -5609,9 +5623,9 @@
     "resultat_mangler": null
    },
    {
-    "navn": "2026 til 23.12",
+    "navn": "2026 til 24.12",
     "fra": "2025-12-31",
-    "til": "2026-12-23",
+    "til": "2026-12-24",
     "obx": {
      "med_utbytte": 0.292952,
      "uten_utbytte": 0.233182,
@@ -5726,25 +5740,25 @@
    {
     "navn": "Euronext, OBX Total Return Index",
     "url": "https://live.euronext.com/en/product/indices/NO0000000021-XOSL",
-    "oppdatert": "2026-12-23",
+    "oppdatert": "2026-12-24",
     "side": null
    },
    {
     "navn": "Euronext, OBX Price Index",
     "url": "https://live.euronext.com/en/product/indices/NO0007035376-XOSL",
-    "oppdatert": "2026-12-23",
+    "oppdatert": "2026-12-24",
     "side": null
    },
    {
     "navn": "Euronext, sluttkursene",
     "url": "https://live.euronext.com/en/markets/oslo/equities/list",
-    "oppdatert": "2026-12-23",
+    "oppdatert": "2026-12-24",
     "side": null
    },
    {
     "navn": "Norges Bank, valutakursene",
     "url": "https://www.norges-bank.no/tema/Statistikk/Valutakurser/",
-    "oppdatert": "2026-12-23",
+    "oppdatert": "2026-12-24",
     "side": null
    }
   ]
