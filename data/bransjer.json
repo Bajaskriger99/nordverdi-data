@@ -2144,7 +2144,7 @@
    "navn": "Råvarer",
    "antall": 9,
    "med_tall": 6,
-   "verdsatt": 2,
+   "verdsatt": 3,
    "markedsverdi_mrd": 271.4,
    "sektor": "Råvarer",
    "regel": "resten av Råvarer",
@@ -2156,7 +2156,7 @@
     "ev_ebitda": 5.224,
     "p_e": 9.562,
     "pris_bok": null,
-    "ebitda_margin": 0.137,
+    "ebitda_margin": 0.1231,
     "ek_avkastning": 0.1055,
     "kursendring_1aar": -0.006791
    },

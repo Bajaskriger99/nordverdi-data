@@ -4,7 +4,7 @@
  "borsen": {
   "antall": 288,
   "med_tall": 179,
-  "verdsatt": 34,
+  "verdsatt": 35,
   "markedsverdi_mrd": 5149.1,
   "andel_av_borsen": 1.0,
   "median": {
@@ -13,11 +13,11 @@
     "antall": 151
    },
    "ebitda_margin": {
-    "verdi": 0.137,
+    "verdi": 0.133,
     "antall": 125
    },
    "ebit_margin": {
-    "verdi": 0.07509,
+    "verdi": 0.07447,
     "antall": 141
    },
    "ek_avkastning": {
@@ -29,8 +29,8 @@
     "antall": 101
    },
    "investeringsgrad": {
-    "verdi": 0.06301,
-    "antall": 95
+    "verdi": 0.06384,
+    "antall": 96
    },
    "ev_omsetning": {
     "verdi": 1.978,
@@ -3303,7 +3303,7 @@
    ],
    "antall": 16,
    "med_tall": 8,
-   "verdsatt": 2,
+   "verdsatt": 3,
    "markedsverdi_mrd": 272.8,
    "andel_av_borsen": 0.05298,
    "median": {
@@ -3312,11 +3312,11 @@
      "antall": 7
     },
     "ebitda_margin": {
-     "verdi": 0.1278,
+     "verdi": 0.1208,
      "antall": 6
     },
     "ebit_margin": {
-     "verdi": 0.07904,
+     "verdi": 0.05961,
      "antall": 7
     },
     "ek_avkastning": {
@@ -3328,11 +3328,11 @@
      "antall": 4
     },
     "investeringsgrad": {
-     "verdi": null,
-     "antall": 2
+     "verdi": 0.05869,
+     "antall": 3
     },
     "ev_omsetning": {
-     "verdi": 1.06,
+     "verdi": 1.066,
      "antall": 6
     },
     "ev_ebitda": {
@@ -3431,7 +3431,7 @@
      "navn_icb": "Chemicals",
      "antall": 5,
      "med_tall": 3,
-     "verdsatt": 1,
+     "verdsatt": 2,
      "markedsverdi_mrd": 132.3,
      "andel_av_borsen": 0.0257,
      "median": {
@@ -3457,10 +3457,10 @@
       },
       "investeringsgrad": {
        "verdi": null,
-       "antall": 1
+       "antall": 2
       },
       "ev_omsetning": {
-       "verdi": 1.331,
+       "verdi": 1.343,
        "antall": 3
       },
       "ev_ebitda": {
