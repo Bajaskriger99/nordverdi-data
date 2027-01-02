@@ -1,10 +1,10 @@
 {
- "laget": "2026-12-31",
+ "laget": "2027-01-02",
  "kilde": "Euronext, ICB, hentet 20.11.2026",
  "borsen": {
   "antall": 288,
   "med_tall": 179,
-  "verdsatt": 35,
+  "verdsatt": 36,
   "markedsverdi_mrd": 5254.5,
   "andel_av_borsen": 1.0,
   "median": {
@@ -13,35 +13,35 @@
     "antall": 151
    },
    "ebitda_margin": {
-    "verdi": 0.133,
-    "antall": 125
+    "verdi": 0.135,
+    "antall": 126
    },
    "ebit_margin": {
     "verdi": 0.07447,
     "antall": 141
    },
    "ek_avkastning": {
-    "verdi": 0.09293,
+    "verdi": 0.09441,
     "antall": 144
    },
    "nettogjeld_ebitda": {
-    "verdi": 1.113,
-    "antall": 101
+    "verdi": 1.109,
+    "antall": 102
    },
    "investeringsgrad": {
-    "verdi": 0.06384,
-    "antall": 96
+    "verdi": 0.06301,
+    "antall": 97
    },
    "ev_omsetning": {
     "verdi": 2.005,
     "antall": 139
    },
    "ev_ebitda": {
-    "verdi": 8.79,
-    "antall": 99
+    "verdi": 8.439,
+    "antall": 100
    },
    "ev_ebit": {
-    "verdi": 14.34,
+    "verdi": 13.66,
     "antall": 101
    },
    "p_e": {
@@ -106,7 +106,7 @@
    ],
    "antall": 57,
    "med_tall": 37,
-   "verdsatt": 6,
+   "verdsatt": 7,
    "markedsverdi_mrd": 1683.9,
    "andel_av_borsen": 0.3205,
    "median": {
@@ -115,11 +115,11 @@
      "antall": 34
     },
     "ebitda_margin": {
-     "verdi": 0.3894,
-     "antall": 28
+     "verdi": 0.3601,
+     "antall": 29
     },
     "ebit_margin": {
-     "verdi": 0.1142,
+     "verdi": 0.1283,
      "antall": 34
     },
     "ek_avkastning": {
@@ -127,23 +127,23 @@
      "antall": 23
     },
     "nettogjeld_ebitda": {
-     "verdi": 1.109,
-     "antall": 24
+     "verdi": 1.105,
+     "antall": 25
     },
     "investeringsgrad": {
-     "verdi": 0.1236,
-     "antall": 26
+     "verdi": 0.1079,
+     "antall": 27
     },
     "ev_omsetning": {
      "verdi": 1.857,
      "antall": 33
     },
     "ev_ebitda": {
-     "verdi": 5.318,
-     "antall": 24
+     "verdi": 5.334,
+     "antall": 25
     },
     "ev_ebit": {
-     "verdi": 10.2,
+     "verdi": 10.01,
      "antall": 25
     },
     "p_e": {
@@ -170,7 +170,7 @@
      "navn_icb": "Oil, Gas and Coal",
      "antall": 49,
      "med_tall": 32,
-     "verdsatt": 4,
+     "verdsatt": 5,
      "markedsverdi_mrd": 1675.7,
      "andel_av_borsen": 0.3189,
      "median": {
@@ -179,35 +179,35 @@
        "antall": 29
       },
       "ebitda_margin": {
-       "verdi": 0.4653,
-       "antall": 23
+       "verdi": 0.4435,
+       "antall": 24
       },
       "ebit_margin": {
-       "verdi": 0.1371,
+       "verdi": 0.1536,
        "antall": 29
       },
       "ek_avkastning": {
-       "verdi": 0.09823,
+       "verdi": 0.1063,
        "antall": 18
       },
       "nettogjeld_ebitda": {
-       "verdi": 1.105,
-       "antall": 23
+       "verdi": 1.042,
+       "antall": 24
       },
       "investeringsgrad": {
-       "verdi": 0.08275,
-       "antall": 21
+       "verdi": 0.07612,
+       "antall": 22
       },
       "ev_omsetning": {
-       "verdi": 1.739,
+       "verdi": 1.579,
        "antall": 29
       },
       "ev_ebitda": {
-       "verdi": 5.302,
-       "antall": 23
+       "verdi": 5.318,
+       "antall": 24
       },
       "ev_ebit": {
-       "verdi": 10.11,
+       "verdi": 9.889,
        "antall": 24
       },
       "p_e": {

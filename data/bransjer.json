@@ -1,5 +1,5 @@
 {
- "laget": "2026-12-31",
+ "laget": "2027-01-02",
  "typer": [
   {
    "id": "olje_gass",
@@ -767,7 +767,7 @@
    "navn": "Oljeservice",
    "antall": 10,
    "med_tall": 10,
-   "verdsatt": 1,
+   "verdsatt": 2,
    "markedsverdi_mrd": 181.9,
    "sektor": "Energi",
    "regel": "Oil Equipment and Services som ikke eier rigger eller fartøy",
@@ -776,11 +776,11 @@
    "metode": "DCF av fri kontantstrøm; de første årene fra ordrereserven, så oljeselskapenes investeringer; marginen over syklusen",
    "hviler_paa": "investeringene i bransjen, margin, arbeidskapital",
    "median": {
-    "ev_ebitda": 4.288,
+    "ev_ebitda": 4.795,
     "p_e": 12.0,
     "pris_bok": null,
-    "ebitda_margin": 0.1034,
-    "ek_avkastning": 0.09256,
+    "ebitda_margin": 0.124,
+    "ek_avkastning": 0.1086,
     "kursendring_1aar": 0.07096
    },
    "bransjetall": []
